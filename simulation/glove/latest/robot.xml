@@ -1,0 +1,739 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="tactivector_latest_20261130">
+  <compiler angle="radian" boundmass="1e-08" boundinertia="1e-12" meshdir="pkg_01_full_glove/meshes" autolimits="true" />
+  <default>
+    <default class="glove">
+      <joint damping="0.01" armature="0.00005" />
+      <position kp="5" dampratio="1" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="_01_SERVO_CARRIER_DOUBLE_EAR_M3" content_type="model/stl" file="_01_SERVO_CARRIER_DOUBLE_EAR_M3.stl" />
+    <mesh name="_09_DC15_A01_reference_envelope" content_type="model/stl" file="_09_DC15_A01_reference_envelope.stl" />
+    <mesh name="AD01" content_type="model/stl" file="AD01.stl" />
+    <mesh name="AD02" content_type="model/stl" file="AD02.stl" />
+    <mesh name="AD03" content_type="model/stl" file="AD03.stl" />
+    <mesh name="B3B_EH" content_type="model/stl" file="B3B_EH.stl" />
+    <mesh name="BTS2_M2_6X8" content_type="model/stl" file="BTS2_M2_6X8.stl" />
+    <mesh name="BTS2_M2_6X8_1" content_type="model/stl" file="BTS2_M2_6X8_1.stl" />
+    <mesh name="C00_PALM_C01_INTEGRATED" content_type="model/stl" file="C00_PALM_C01_INTEGRATED.stl" />
+    <mesh name="DC15_A01_CASE_B_DUMMY" content_type="model/stl" file="DC15_A01_CASE_B_DUMMY.stl" />
+    <mesh name="DC15_A01_CASE_F_DUMMY" content_type="model/stl" file="DC15_A01_CASE_F_DUMMY.stl" />
+    <mesh name="DC15_A01_CASE_M_DUMMY" content_type="model/stl" file="DC15_A01_CASE_M_DUMMY.stl" />
+    <mesh name="DC15_A01_LED_CAP2_DUMMY" content_type="model/stl" file="DC15_A01_LED_CAP2_DUMMY.stl" />
+    <mesh name="DOGlove_Index_distal_M3" content_type="model/stl" file="DOGlove_Index_distal_M3.stl" />
+    <mesh name="DOGlove_Little_distal_M3" content_type="model/stl" file="DOGlove_Little_distal_M3.stl" />
+    <mesh name="DOGlove_lra_holder" content_type="model/stl" file="DOGlove_lra_holder.stl" />
+    <mesh name="DOGlove_Middle_distal_M3" content_type="model/stl" file="DOGlove_Middle_distal_M3.stl" />
+    <mesh name="DOGlove_Ring_distal_M3" content_type="model/stl" file="DOGlove_Ring_distal_M3.stl" />
+    <mesh name="DOGlove_Thumb_distal_M3" content_type="model/stl" file="DOGlove_Thumb_distal_M3.stl" />
+    <mesh name="Index___Coupler_BC" content_type="model/stl" file="Index___Coupler_BC.stl" />
+    <mesh name="Index___Coupler_EF" content_type="model/stl" file="Index___Coupler_EF.stl" />
+    <mesh name="Index___Input_AB___Native_Blueprint" content_type="model/stl" file="Index___Input_AB___Native_Blueprint.stl" />
+    <mesh name="Index___Motor_Carrier_ADE___Native_Blueprint" content_type="model/stl" file="Index___Motor_Carrier_ADE___Native_Blueprint.stl" />
+    <mesh name="Index___Output_FGH" content_type="model/stl" file="Index___Output_FGH.stl" />
+    <mesh name="Index___Rocker_CDG" content_type="model/stl" file="Index___Rocker_CDG.stl" />
+    <mesh name="Little___Coupler_BC___Native" content_type="model/stl" file="Little___Coupler_BC___Native.stl" />
+    <mesh name="Little___Coupler_EF___Native" content_type="model/stl" file="Little___Coupler_EF___Native.stl" />
+    <mesh name="Little___Input_AB___Native_Blueprint" content_type="model/stl" file="Little___Input_AB___Native_Blueprint.stl" />
+    <mesh name="Little___Motor_Carrier_ADE___Native_Blueprint" content_type="model/stl" file="Little___Motor_Carrier_ADE___Native_Blueprint.stl" />
+    <mesh name="Little___Output_FGH___Native_Blueprint" content_type="model/stl" file="Little___Output_FGH___Native_Blueprint.stl" />
+    <mesh name="Little___Rocker_CDG___Native_Blueprint" content_type="model/stl" file="Little___Rocker_CDG___Native_Blueprint.stl" />
+    <mesh name="M2_CYL_D2" content_type="model/stl" file="M2_CYL_D2.stl" />
+    <mesh name="M2_CYL_D2_1" content_type="model/stl" file="M2_CYL_D2_1.stl" />
+    <mesh name="M2_CYL_D2_2" content_type="model/stl" file="M2_CYL_D2_2.stl" />
+    <mesh name="M2_CYL_D2_3" content_type="model/stl" file="M2_CYL_D2_3.stl" />
+    <mesh name="M2_CYL_D2_4" content_type="model/stl" file="M2_CYL_D2_4.stl" />
+    <mesh name="M2_CYL_D2_5" content_type="model/stl" file="M2_CYL_D2_5.stl" />
+    <mesh name="M2_CYL_D2_6" content_type="model/stl" file="M2_CYL_D2_6.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW" content_type="model/stl" file="M3_LOW_HEAD_SCREW.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_1" content_type="model/stl" file="M3_LOW_HEAD_SCREW_1.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_6" content_type="model/stl" file="M3_LOW_HEAD_SCREW_6.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_5" content_type="model/stl" file="M3_LOW_HEAD_SCREW_5.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_8" content_type="model/stl" file="M3_LOW_HEAD_SCREW_8.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_7" content_type="model/stl" file="M3_LOW_HEAD_SCREW_7.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_9" content_type="model/stl" file="M3_LOW_HEAD_SCREW_9.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_10" content_type="model/stl" file="M3_LOW_HEAD_SCREW_10.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_2" content_type="model/stl" file="M3_LOW_HEAD_SCREW_2.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_3" content_type="model/stl" file="M3_LOW_HEAD_SCREW_3.stl" />
+    <mesh name="M3_LOW_HEAD_SCREW_4" content_type="model/stl" file="M3_LOW_HEAD_SCREW_4.stl" />
+    <mesh name="M3_thin_nut___Thumb_Base_Pitch" content_type="model/stl" file="M3_thin_nut___Thumb_Base_Pitch.stl" />
+    <mesh name="M3_thin_nut___Thumb_Carrier_Yaw" content_type="model/stl" file="M3_thin_nut___Thumb_Carrier_Yaw.stl" />
+    <mesh name="M3_thin_nut___Thumb_H" content_type="model/stl" file="M3_thin_nut___Thumb_H.stl" />
+    <mesh name="M3x10_low_head___Thumb_Base_Pitch" content_type="model/stl" file="M3x10_low_head___Thumb_Base_Pitch.stl" />
+    <mesh name="M3x10_low_head___Thumb_Carrier_Yaw" content_type="model/stl" file="M3x10_low_head___Thumb_Carrier_Yaw.stl" />
+    <mesh name="M3x10_low_head___Thumb_H" content_type="model/stl" file="M3x10_low_head___Thumb_H.stl" />
+    <mesh name="Middle___Coupler_BC" content_type="model/stl" file="Middle___Coupler_BC.stl" />
+    <mesh name="Middle___Coupler_EF" content_type="model/stl" file="Middle___Coupler_EF.stl" />
+    <mesh name="Middle___Input_AB___Native_Blueprint" content_type="model/stl" file="Middle___Input_AB___Native_Blueprint.stl" />
+    <mesh name="Middle___Motor_Carrier_ADE___Native_Blueprint" content_type="model/stl" file="Middle___Motor_Carrier_ADE___Native_Blueprint.stl" />
+    <mesh name="Middle___Output_FGH" content_type="model/stl" file="Middle___Output_FGH.stl" />
+    <mesh name="Middle___Rocker_CDG" content_type="model/stl" file="Middle___Rocker_CDG.stl" />
+    <mesh name="PHS_1_7X20_5_DC10" content_type="model/stl" file="PHS_1_7X20_5_DC10.stl" />
+    <mesh name="PHS_1_7X20_5_DC10_1" content_type="model/stl" file="PHS_1_7X20_5_DC10_1.stl" />
+    <mesh name="Ring___Coupler_BC___Native_Blueprint" content_type="model/stl" file="Ring___Coupler_BC___Native_Blueprint.stl" />
+    <mesh name="Ring___Coupler_EF___Native_Blueprint" content_type="model/stl" file="Ring___Coupler_EF___Native_Blueprint.stl" />
+    <mesh name="Ring___Input_AB___Native_Blueprint" content_type="model/stl" file="Ring___Input_AB___Native_Blueprint.stl" />
+    <mesh name="Ring___Motor_Carrier_ADE___Native_Blueprint" content_type="model/stl" file="Ring___Motor_Carrier_ADE___Native_Blueprint.stl" />
+    <mesh name="Ring___Output_FGH___Native_Blueprint" content_type="model/stl" file="Ring___Output_FGH___Native_Blueprint.stl" />
+    <mesh name="Ring___Rocker_CDG___Native_Blueprint" content_type="model/stl" file="Ring___Rocker_CDG___Native_Blueprint.stl" />
+    <mesh name="THUMB_SHAFT_SINGLE_EYES_M3" content_type="model/stl" file="THUMB_SHAFT_SINGLE_EYES_M3.stl" />
+    <mesh name="DC15_A01_HORN_DUMMY" content_type="model/stl" file="DC15_A01_HORN_DUMMY.stl" />
+  </asset>
+  <worldbody>
+    <body name="root" childclass="glove">
+      <body name="c00_palm_c01_integrated" childclass="glove">
+        <inertial pos="-0.00174241 0.0308829 -0.00319767" quat="-0.0845957 0.706525 0.087941 0.697088" mass="5.69883e-05" diaginertia="8.36775e-08 5.74739e-08 2.70072e-08" />
+        <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.180392 0.278431 0.521569 1" density="0" mesh="C00_PALM_C01_INTEGRATED" />
+        <body name="thumb_shaft_single_eyes_m3" pos="-0.0575 0.011 0.0135" quat="0.441534 -0.0613611 0.123218 0.886623" childclass="glove">
+          <inertial pos="0.00345051 0.0132713 0.00359697" quat="0.61945 0.376727 -0.650508 0.226269" mass="1.53632e-06" diaginertia="2.0514e-10 1.77918e-10 4.01927e-11" />
+          <joint name="thumb_base_pitch" range="-0.799778 0.24742" actuatorfrcrange="-1 1" axis="0.602567 0.798068 0" />
+          <geom pos="0.064137 -0.0164734 0.017" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="THUMB_SHAFT_SINGLE_EYES_M3" />
+          <body name="01_servo_carrier_double_ear_m3" pos="0.0169616 0.0191456 0.005" quat="0.967294 0 0 0.253659" childclass="glove">
+            <inertial pos="0.0203598 -0.0154087 0.00939152" quat="0.243877 0.599046 -0.204765 0.73467" mass="5.42672e-06" diaginertia="2.48347e-09 2.4166e-09 3.33937e-10" />
+            <joint name="thumb_carrier_yaw" range="-0.0106762 0.600189" actuatorfrcrange="-1 1" axis="0 0 -1" />
+            <geom pos="0.0471754 -0.035619 0.012" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="_01_SERVO_CARRIER_DOUBLE_EAR_M3" />
+            <body name="m3x10_low_head___thumb_carrier_yaw" pos="0.0471754 -0.035619 0.012" quat="1 0 0 0" childclass="glove">
+              <inertial pos="-0.0471754 0.035619 -0.0107391" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3x10_low_head___Thumb_Carrier_Yaw" />
+            </body>
+            <body name="m3_thin_nut___thumb_carrier_yaw" pos="0 0 -0.004" quat="1.32679e-06 0 0 -1" childclass="glove">
+              <inertial pos="0 0 -0.0009" mass="3.44316e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom pos="0.0471754 -0.035619 0.016" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3_thin_nut___Thumb_Carrier_Yaw" />
+            </body>
+            <body name="ad01" pos="0.0303266 -0.0228976 0.008" quat="1 0 0 0" childclass="glove">
+              <inertial pos="-0.000668781 -0.00032246 0.00194973" quat="-0.158359 0.685604 0.156656 0.693057" mass="6.74e-07" diaginertia="2.82561e-11 1.75086e-11 1.25192e-11" />
+              <joint name="thumb_motor" range="-0.694179 0.699885" actuatorfrcrange="-1 1" />
+              <geom pos="0.00469369 -0.0205836 0.004" quat="0.939392 0 0 -0.342844" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="AD01" />
+            </body>
+            <body name="ad03" pos="0.0565213 -0.0430788 0.008" quat="1 0 0 0" childclass="glove">
+              <inertial pos="0.0125059 -0.0129146 0.002" quat="0.226755 0.665181 -0.239541 0.669878" mass="1.59994e-06" diaginertia="3.45641e-10 3.3323e-10 1.66669e-11" />
+              <joint name="固定ad_d_摇杆固定轴" />
+              <geom pos="-0.00235808 0.0117233 0.004" quat="0.939602 0 0 -0.342268" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="AD03" />
+              <body name="ad02" pos="-0.00726551 -0.0039356 0" quat="0.999992 0 0 -0.00396247" childclass="glove">
+                <inertial pos="-0.0132766 0.0101545 -0.00193595" quat="0.226768 0.669758 -0.226768 0.669758" mass="1.13385e-06" diaginertia="1.35775e-10 1.31013e-10 7.77601e-12" />
+                <joint name="固定ad_c_连杆至摇杆" range="-0.792796 2.17426" actuatorfrcrange="-1 1" axis="0 0 -1" />
+                <geom pos="-0.00631399 0.0151465 0.004" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="AD02" />
+              </body>
+              <body name="doglove_thumb_distal_m3" pos="0.029558 -0.0278719 0.002" quat="0.664398 -0.6644 0.24202 -0.242019" childclass="glove">
+                <inertial pos="0.00130714 1.16607e-05 -0.00749501" quat="0.996274 -0.00177783 -0.0862247 -0.000153866" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="固定ad_h_doglove_m3指尖轴" axis="0 1 0" />
+                <geom pos="0.0512268 0 0.008934" quat="0.996276 0 -0.0862248 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="DOGlove_Thumb_distal_M3" />
+                <body name="m3x10_low_head___thumb_h" pos="0 0.0037 0" quat="0.0862248 1.20745e-06 0.996276 1.20745e-06" childclass="glove">
+                  <inertial pos="0 -0.00273906 0" quat="0.707107 0.707107 0 0" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+                  <geom pos="0.052 -0.0037 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3x10_low_head___Thumb_H" />
+                </body>
+                <body name="m3_thin_nut___thumb_h" pos="0 -0.0037 0" quat="0.0862248 1.20745e-06 0.996276 1.20745e-06" childclass="glove">
+                  <inertial pos="0 -0.0009 0" mass="3.44316e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom pos="0.052 0.0037 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3_thin_nut___Thumb_H" />
+                </body>
+                <body name="doglove_lra_holder_2" pos="0.00619676 0 -0.0355317" quat="0.704472 0.06097 -0.0609703 -0.704475" childclass="glove">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="DOGlove_lra_holder" />
+                </body>
+              </body>
+            </body>
+            <body name="09_dc15_a01_reference_envelope" pos="0.0471754 -0.035619 0.012" quat="1 0 0 0" childclass="glove">
+              <inertial pos="-0.0226488 0.0171006 0.014093" quat="0.612327 0.652948 0.325162 0.304933" mass="1.59364e-05" diaginertia="2.25784e-09 2.01111e-09 1.2747e-09" />
+              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.956863 0.862745 0.486275 1" density="0" mesh="_09_DC15_A01_reference_envelope" />
+            </body>
+          </body>
+        </body>
+        <body name="m3x10_low_head___thumb_base_pitch" childclass="glove">
+          <inertial pos="-0.0562391 0.011 0.0135" quat="0.5 0.5 0.5 0.5" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+          <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3x10_low_head___Thumb_Base_Pitch" />
+        </body>
+        <body name="m3_thin_nut___thumb_base_pitch" pos="-0.065 0.013 0.0077" childclass="glove">
+          <inertial pos="0.0026 -0.002 0.0058" mass="3.44316e-08" diaginertia="1e-12 1e-12 1e-12" />
+          <geom pos="0.065 -0.013 -0.0077" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.6 0.631373 0.670588 1" density="0" mesh="M3_thin_nut___Thumb_Base_Pitch" />
+        </body>
+        <body name="middle___motor_carrier_ade___native_blueprint" pos="-0.0174885 0.0080911 0.0025" childclass="glove">
+          <inertial pos="0.00278336 0.0111244 0.0110365" quat="0.719082 0.629977 -0.250567 0.15253" mass="1.03129e-05" diaginertia="9.33438e-09 9.28066e-09 1.77566e-09" />
+          <geom pos="0.101992 0.0209438 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Motor_Carrier_ADE___Native_Blueprint" />
+          <body name="finger___middle__1_" pos="0.0174885 -0.0080911 -0.0025" childclass="glove" />
+          <body name="middle___rocker_cdg" pos="0.0145 0.080349 0.004279" quat="0.707105 0 0 0.707108" childclass="glove">
+            <inertial pos="0.0369842 -0.00197093 0.034048" quat="0.63335 0.312501 0.311061 0.635965" mass="3.24426e-06" diaginertia="2.93204e-09 2.90686e-09 3.38314e-11" />
+            <joint name="joint_d___carrier_to_rocker_5" range="0 1.23744" actuatorfrcrange="-1 1" axis="0 1 0" />
+            <geom pos="-0.0480068 -0.00075 0.0234993" quat="0.94235 0 0.334629 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Rocker_CDG" />
+            <body name="m3_low_head_screw_3" quat="0.303862 0.303859 0.638491 -0.638488" childclass="glove">
+              <inertial pos="0 0 0.00111315" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_3" />
+            </body>
+            <body name="middle___coupler_bc" pos="0.0207631 0.0031 0.025549" quat="0.429723 6.27889e-07 0.902961 6.27889e-07" childclass="glove">
+              <inertial pos="0.0150578 0.00196991 -0.0334824" quat="0.69138 -0.148311 -0.148311 0.691376" mass="2.4137e-06" diaginertia="1.18072e-09 1.17084e-09 1.63108e-11" />
+              <joint name="joint_c___bc_to_rocker_4" axis="0 1 0" />
+              <geom pos="0.0393849 0.0035 0.00240507" quat="-0.543067 1.83463e-06 0.83969 1.83463e-06" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Coupler_BC" />
+              <body name="m3_low_head_screw_2" pos="0.0301155 0.004 -0.0669648" quat="0.384008 0.384005 -0.593752 0.593749" childclass="glove">
+                <inertial pos="0 0 0.00716622" mass="1.32499e-07" diaginertia="2.66424e-12 2.66424e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_2" />
+              </body>
+              <body name="m3_low_head_screw_1" quat="0.384008 0.384005 -0.593752 0.593749" childclass="glove">
+                <inertial pos="0 0 0.00251396" mass="1.18362e-07" diaginertia="1.75752e-12 1.75752e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_1" />
+              </body>
+              <body name="middle___input_ab___native_blueprint" pos="0.0301155 -0.00865 -0.0669648" quat="9.66749e-07 0.728635 9.08725e-07 -0.684903" childclass="glove">
+                <inertial pos="0 -0.00202043 -0.0261923" quat="0.707106 0.000912799 -0.000912799 0.707106" mass="1.53875e-06" diaginertia="3.35082e-10 3.22973e-10 1.62063e-11" />
+                <joint name="joint_b___input_to_bc_6" axis="0 1 0" />
+                <geom pos="0.0442811 -0.00325 -0.0665293" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Input_AB___Native_Blueprint" />
+                <body name="dc15_a01_horn_dummy" pos="0 -0.004 -0.038953" quat="0.390131 -7.04035e-07 0.920759 -7.04035e-07" childclass="glove">
+                  <joint name="middle_motor" axis="0 1 0" />
+                  <body name="b3b_eh" pos="-0.00894822 -0.01845 0.00776011" quat="1.00527e-06 -0.757671 8.65916e-07 0.652637" childclass="glove">
+                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                    <body name="phs_1_7x20_5_dc10_2" pos="0.0135 -0.0124 -0.0161" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105" childclass="glove">
+                      <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                      <body name="bts2_m2_6x8_1" pos="0.0084 0.0029 -0.0045" childclass="glove">
+                        <inertial pos="0 -0.004 0" quat="0.707107 0.707107 0 0" mass="5.40354e-05" diaginertia="3.19411e-10 3.19411e-10 6.24447e-11" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="BTS2_M2_6X8_1" />
+                      </body>
+                    </body>
+                  </body>
+                  <body name="phs_1_7x20_5_dc10_1" pos="-0.011181 -0.00605 0.0179417" quat="0.0742701 -1.22459e-06 0.997238 -1.22459e-06" childclass="glove">
+                    <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                    <body name="dc15_a01_case_b_dummy" pos="-0.0084 -0.0215 0.0194" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                      <inertial pos="1.51956e-05 -0.00769571 0.00246338" quat="0.49812 0.501359 -0.501374 0.499139" mass="2.59492e-06" diaginertia="3.38984e-10 2.6919e-10 8.08124e-11" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="DC15_A01_CASE_B_DUMMY" />
+                      <body name="dc15_a01_led_cap2_dummy" pos="0 0.0075 0.0019" quat="1.76716e-12 1.32679e-06 -1 -1.32679e-06" childclass="glove">
+                        <inertial pos="0 0.000793529 4.24314e-05" mass="3.16406e-08" diaginertia="1e-12 1e-12 1e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="DC15_A01_LED_CAP2_DUMMY" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+                <body name="middle_rotating_servo_horn" pos="0 -0.004 -0.038953" quat="0.390131 -7.04035e-07 0.920759 -7.04035e-07" childclass="glove">
+                  <inertial pos="0 -0.00255173 -3.55573e-06" quat="0.500053 0.499947 0.500053 0.499947" mass="5.77211e-07" diaginertia="1.81813e-11 9.92976e-12 9.8919e-12" />
+                  <geom pos="0 -0.00365 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="DC15_A01_HORN_DUMMY" />
+                  <body name="m2_cyl_d2" pos="0 -0.00075 0" quat="-0.499999 0.500001 0.500001 0.499999" childclass="glove">
+                    <inertial pos="0 0 0.002375" mass="1.49226e-08" diaginertia="1e-12 1e-12 1e-12" />
+                    <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="middle___coupler_ef" pos="0.0103 0.087091 0.006161" quat="0.499998 -0.5 -0.500002 0.5" childclass="glove">
+            <inertial pos="0.0334329 -0.0216267 0.00197603" quat="0.200223 0.678167 -0.200223 0.678167" mass="2.62221e-06" diaginertia="1.50586e-09 1.49516e-09 1.769e-11" />
+            <joint name="joint_e___carrier_to_ef_3" range="-1.28976 4.22217e-05" actuatorfrcrange="-1 1" axis="0 0 -1" />
+            <geom pos="0.0106755 -0.00788994 0.00075" quat="0.959073 0 0 -0.283158" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Coupler_EF" />
+            <body name="m3_low_head_screw_5" quat="1.16544e-06 0.87839 0.477944 6.34134e-07" childclass="glove">
+              <inertial pos="0 0 -0.000283957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_5" />
+            </body>
+            <body name="middle___output_fgh" pos="0.0668658 -0.0432534 -0.0001" quat="0.678166 0.678168 -0.200223 -0.200223" childclass="glove">
+              <inertial pos="-0.000192851 -0.002 -0.017645" quat="0.699605 0.128809 0.130123 0.690673" mass="2.65119e-06" diaginertia="1.25574e-09 1.2337e-09 2.91049e-11" />
+              <joint name="joint_f___ef_to_output_5" axis="0 1 0" />
+              <geom pos="0.0568682 -0.00075 0.00649455" quat="0.919282 0 0.393599 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.196078 0.560784 0.819608 1" density="0" mesh="Middle___Output_FGH" />
+              <body name="m3_low_head_screw_4" quat="-0.262841 -0.262842 -0.656442 0.65644" childclass="glove">
+                <inertial pos="0 0 -0.000383957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_4" />
+              </body>
+              <body name="m3_low_head_screw" pos="0.0131337 -0.004 0.0125257" quat="0.650029 0.650032 0.278316 -0.278317" childclass="glove">
+                <inertial pos="0 0 0.000383957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW" />
+              </body>
+              <body name="doglove_middle_distal_m3" pos="-0.0154393 -0.002 -0.051466" quat="1.17959e-06 -0.457803 -6.0741e-07 -0.889054" childclass="glove">
+                <inertial pos="0 1.16607e-05 -0.00760814" quat="0.999998 -0.00178448 0 0" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="revolute_1_3" axis="0 1 0" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="DOGlove_Middle_distal_M3" />
+                <body name="doglove_lra_holder" pos="0 0 -0.036068" quat="0.707105 0 0 0.707108" childclass="glove">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="DOGlove_lra_holder" />
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="dc15_a01_case_f_dummy" pos="0.0115 0.015 0.025" quat="0.707105 0 0.707108 0" childclass="glove">
+            <inertial pos="0.00803284 -0.0155842 -0.00183177" quat="0.499355 0.500342 -0.498869 0.50143" mass="2.0715e-06" diaginertia="2.65791e-10 1.96541e-10 7.34416e-11" />
+            <geom pos="0.008 -0.0075 -0.0035" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="DC15_A01_CASE_F_DUMMY" />
+            <body name="bts2_m2_6x8" pos="0.008 -0.0075 0.0014" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+              <inertial pos="0 -0.00220763 0" mass="6.88033e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="BTS2_M2_6X8" />
+              <body name="phs_1_7x20_5_dc10_6" pos="0.0084 -0.0029 0.0045" childclass="glove">
+                <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                <body name="phs_1_7x20_5_dc10_3" pos="-0.0133 0 -0.0274" childclass="glove">
+                  <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                </body>
+              </body>
+            </body>
+            <body name="b3b_eh_1" pos="0.0157 -0.0165 -0.0139" quat="0.499998 -0.5 0.500002 -0.5" childclass="glove">
+              <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+              <body name="phs_1_7x20_5_dc10" pos="0.0104 -0.0124 -0.0161" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" childclass="glove">
+                <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                <body name="phs_1_7x20_5_dc10_7" pos="0 0 0.0239" childclass="glove">
+                  <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                  <body name="dc15_a01_case_m_dummy" pos="-0.0084 -0.002 -0.0045" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                    <inertial pos="1.10577e-05 -0.00737527 -0.0072204" quat="0.499233 0.500886 -0.500164 0.499715" mass="9.54609e-06" diaginertia="1.21078e-09 1.09542e-09 4.70499e-10" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.972549 0.529412 0.00392157 1" density="0" mesh="DC15_A01_CASE_M_DUMMY" />
+                    <body name="phs_1_7x20_5_dc10_5" pos="0.0084 0.0045 0.002" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                      <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                      <body name="phs_1_7x20_5_dc10_4" pos="0.0035 0 -0.0274" childclass="glove">
+                        <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="little___motor_carrier_ade___native_blueprint" pos="0.0395115 0.00817583 0.0025" childclass="glove">
+          <inertial pos="0.00227189 0.00794229 0.0111357" quat="0.722479 0.619241 -0.260905 0.162767" mass="9.81116e-06" diaginertia="7.0708e-09 7.01484e-09 1.76305e-09" />
+          <geom pos="-0.014501 -0.019999 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Motor_Carrier_ADE___Native_Blueprint" />
+          <body name="little___rocker_cdg___native_blueprint" pos="0.014491 0.071349 0.004278" quat="0.499998 -0.5 -0.500002 0.5" childclass="glove">
+            <inertial pos="0.0362599 -0.0351212 -0.00199023" quat="0.251206 0.659023 -0.256024 0.661087" mass="3.21591e-06" diaginertia="2.86948e-09 2.85476e-09 2.33048e-11" />
+            <joint name="joint_d___carrier_to_rocker" range="-0.184734 1.31276" actuatorfrcrange="-1 1" />
+            <geom pos="0.0225041 -0.0316908 -0.0035" quat="0.9358 0 0 0.352532" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Rocker_CDG___Native_Blueprint" />
+            <body name="m3_low_head_screw_7" pos="0.0160377 -0.0182653 -0.002" quat="0.910988 0 0 -0.412433" childclass="glove">
+              <inertial pos="0 0 -0.00171604" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_7" />
+            </body>
+            <body name="m3_low_head_screw_6" pos="0 0 -0.002" quat="0.910988 0 0 -0.412433" childclass="glove">
+              <inertial pos="0 0 0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_6" />
+            </body>
+            <body name="m3_low_head_screw_11" pos="0.0734887 -0.0678198 0" quat="0.910988 0 0 -0.412433" childclass="glove">
+              <inertial pos="0 0 -0.000283957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_5" />
+            </body>
+            <body name="little___coupler_bc___native" pos="0.0160377 -0.0182653 -0.00681" quat="0.352533 0 0 -0.935799" childclass="glove">
+              <inertial pos="0.021299 -0.0052938 4.95659e-05" quat="0.0859569 0.701863 -0.0859569 0.701863" mass="1.4651e-06" diaginertia="2.78856e-10 2.728e-10 9.95621e-12" />
+              <joint name="joint_c___bc_to_rocker_1" />
+              <geom pos="-0.0143532 -0.00055388 -0.0015" quat="0.992594 0 0 -0.121481" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Coupler_BC___Native" />
+              <body name="little___input_ab___native_blueprint" pos="0.0425994 -0.0105859 0.002" quat="1.31697e-06 -0.992594 0.121481 -1.61181e-07" childclass="glove">
+                <inertial pos="0.0159159 0.0269931 -0.00198217" quat="0.61455 0.350422 -0.61342 0.351067" mass="1.76311e-06" diaginertia="5.52499e-10 5.40016e-10 1.71801e-11" />
+                <joint name="joint_b___input_to_bc" />
+                <geom pos="-0.00252493 0.0114667 -0.0035" quat="0.964728 0 0 -0.263247" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Input_AB___Native_Blueprint" />
+                <body name="m2_cyl_d2_1" pos="0.0245296 0.0416018 -0.002" quat="6.58131e-07 -0.496031 0.868305 -1.15206e-06" childclass="glove">
+                  <inertial pos="0 0 0" mass="1.25664e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_1" />
+                </body>
+                <body name="m3_low_head_screw_8" quat="6.58119e-07 -0.496022 0.86831 -1.15207e-06" childclass="glove">
+                  <inertial pos="0 0 0.000283957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_8" />
+                </body>
+                <body name="dc15_a01_horn_dummy_1" pos="0.0245296 0.0416018 -0.004" quat="0.321855 0.321856 0.629611 0.629609" childclass="glove">
+                  <joint name="little_motor" axis="0 1 0" />
+                  <body name="b3b_eh_2" pos="-0.00894822 -0.0177 0.00776011" quat="1.00527e-06 0.757671 8.65916e-07 -0.652637" childclass="glove">
+                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                    <body name="phs_1_7x20_5_dc10_14" pos="0.0135 -0.0124 -0.0161" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105" childclass="glove">
+                      <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                      <body name="bts2_m2_6x8_3" pos="0.0084 0.0029 -0.0045" childclass="glove">
+                        <inertial pos="0 -0.004 0" quat="0.707107 0.707107 0 0" mass="5.40354e-05" diaginertia="3.19411e-10 3.19411e-10 6.24447e-11" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="BTS2_M2_6X8_1" />
+                      </body>
+                    </body>
+                  </body>
+                  <body name="phs_1_7x20_5_dc10_11" pos="-0.011181 -0.0053 0.0179417" quat="0.0742701 1.22459e-06 0.997238 1.22459e-06" childclass="glove">
+                    <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                    <body name="dc15_a01_case_b_dummy_1" pos="-0.0084 -0.0215 0.0194" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                      <inertial pos="1.51956e-05 -0.00769571 0.00246338" quat="0.49812 0.501359 -0.501374 0.499139" mass="2.59492e-06" diaginertia="3.38984e-10 2.6919e-10 8.08124e-11" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="DC15_A01_CASE_B_DUMMY" />
+                      <body name="dc15_a01_led_cap2_dummy_1" pos="0 0.0075 0.0019" quat="1.76649e-12 -1.32679e-06 -1 1.32679e-06" childclass="glove">
+                        <inertial pos="0 0.000793529 4.24314e-05" mass="3.16406e-08" diaginertia="1e-12 1e-12 1e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="DC15_A01_LED_CAP2_DUMMY" />
+                        <body name="phs_1_7x20_5_dc10_12" pos="-0.0049 -0.0304 -0.0196" quat="0.707105 -0.707108 0 0" childclass="glove">
+                          <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                          <body name="phs_1_7x20_5_dc10_15" pos="-0.0035 0 0.0274" childclass="glove">
+                            <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                            <body name="dc15_a01_case_m_dummy_1" pos="0.0084 -0.002 -0.0045" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                              <inertial pos="1.10577e-05 -0.00737527 -0.0072204" quat="0.499233 0.500886 -0.500164 0.499715" mass="9.54609e-06" diaginertia="1.21078e-09 1.09542e-09 4.70499e-10" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.972549 0.529412 0.00392157 1" density="0" mesh="DC15_A01_CASE_M_DUMMY" />
+                              <body name="phs_1_7x20_5_dc10_9" pos="-0.0084 0.0045 0.002" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                                <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                <body name="phs_1_7x20_5_dc10_13" pos="0 0 -0.0239" childclass="glove">
+                                  <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                  <body name="b3b_eh_3" pos="-0.0161 -0.0124 0.0104" quat="9.38184e-07 -0.707108 9.38187e-07 0.707105" childclass="glove">
+                                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                                    <body name="dc15_a01_case_f_dummy_1" pos="-0.009 -0.0104 -0.0077" quat="0.499998 0.500002 -0.5 0.5" childclass="glove">
+                                      <inertial pos="3.28428e-05 -0.00808419 0.00166823" quat="0.499355 0.500342 -0.498869 0.50143" mass="2.0715e-06" diaginertia="2.65791e-10 1.96541e-10 7.34416e-11" />
+                                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="DC15_A01_CASE_F_DUMMY" />
+                                      <body name="bts2_m2_6x8_2" pos="0 0 0.0049" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                                        <inertial pos="0 -0.00220763 0" mass="6.88033e-08" diaginertia="1e-12 1e-12 1e-12" />
+                                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="BTS2_M2_6X8" />
+                                        <body name="phs_1_7x20_5_dc10_8" pos="0.0084 -0.0029 0.0045" childclass="glove">
+                                          <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          <body name="phs_1_7x20_5_dc10_10" pos="-0.0133 0 -0.0274" childclass="glove">
+                                            <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          </body>
+                                        </body>
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+                <body name="little_rotating_servo_horn" pos="0.0245296 0.0416018 -0.004" quat="0.321855 0.321856 0.629611 0.629609" childclass="glove">
+                  <inertial pos="0 -0.00180173 -3.55573e-06" quat="0.500053 0.499947 0.500053 0.499947" mass="5.77211e-07" diaginertia="1.81813e-11 9.92976e-12 9.8919e-12" />
+                  <geom pos="0 -0.0029 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="DC15_A01_HORN_DUMMY" />
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="little___coupler_ef___native" pos="0.014491 0.078237 0.003032" quat="0.58871 -0.391686 0.588713 -0.391686" childclass="glove">
+            <inertial pos="-0.0332291 4.21346e-06 -0.00593116" quat="6.02826e-05 0.705984 -0.000121824 0.708227" mass="2.26844e-06" diaginertia="9.81899e-10 9.72865e-10 1.54153e-11" />
+            <joint name="joint_e___carrier_to_ef" range="-0.207238 1.42988" actuatorfrcrange="-1 1" axis="0 0 -1" />
+            <geom pos="-0.042897 -0.003999 -0.0075" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Coupler_EF___Native" />
+            <body name="m3_low_head_screw_10" pos="0 0 -0.00602" quat="0.707105 0 0 -0.707108" childclass="glove">
+              <inertial pos="0 0 0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_6" />
+            </body>
+            <body name="m3_low_head_screw_9" pos="-0.06757 0 -0.00602" quat="0.707105 0 0 -0.707108" childclass="glove">
+              <inertial pos="0 0 0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_6" />
+            </body>
+            <body name="little___output_fgh___native_blueprint" pos="-0.06757 0 -0.004" quat="3.25594e-07 -0.245399 -0.969422 1.28622e-06" childclass="glove">
+              <inertial pos="0.00185298 4.37575e-05 -0.002" quat="0.513156 0.488867 -0.511262 0.486097" mass="3.05495e-06" diaginertia="2.08592e-09 2.06938e-09 2.46836e-11" />
+              <joint name="joint_f___ef_to_output_1" range="-1.9794 0.987664" actuatorfrcrange="-1 1" />
+              <geom pos="-0.003999 -0.047173 -0.0035" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.933333 0.596078 0.239216 1" density="0" mesh="Little___Output_FGH___Native_Blueprint" />
+              <body name="doglove_little_distal_m3" pos="0.00243214 0.0440071 -0.002" quat="0.163617 -0.163618 -0.687918 0.687915" childclass="glove">
+                <inertial pos="0 1.16607e-05 -0.00760814" quat="0.999998 -0.00178448 0 0" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="revolute_1" axis="0 1 0" />
+                <geom pos="-0.052 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="DOGlove_Little_distal_M3" />
+                <body name="doglove_lra_holder_1" pos="0 0 -0.036068" quat="0.707105 0 0 0.707108" childclass="glove">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="DOGlove_lra_holder" />
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="motor___dc15__1__1" pos="-0.011934 0.0622643 0.0281054" quat="0.707105 0 0.707108 0" childclass="glove" />
+        </body>
+        <body name="掌板_共同安装孔基准" pos="0.0315115 0.0580075 0" quat="1 0 0 0" childclass="glove">
+          <inertial pos="0 0 0" mass="1e-08" diaginertia="1e-12 1e-12 1e-12" />
+        </body>
+        <body name="ring___motor_carrier_ade___native_blueprint" pos="0.0315115 0.0580075 0.0025" childclass="glove">
+          <inertial pos="-0.000992452 0.00117699 0.00964288" quat="0.462403 0.52069 -0.419772 0.582114" mass="5.82936e-06" diaginertia="2.15333e-09 2.03045e-09 1.29789e-09" />
+          <geom pos="-0.0145 -0.02 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Motor_Carrier_ADE___Native_Blueprint" />
+          <body name="ring___coupler_ef___native_blueprint" pos="-0.0115 0.033337 0.004689" quat="0.592011 -0.38668 -0.592014 0.38668" childclass="glove">
+            <inertial pos="0.037713 0 -0.00197473" quat="0 0.707107 0 0.707107" mass="2.48749e-06" diaginertia="1.28915e-09 1.27899e-09 1.67918e-11" />
+            <joint name="joint_e___carrier_to_ef_2" range="-3.6868e-05 1.22867" actuatorfrcrange="-1 1" />
+            <geom pos="-0.00399921 -0.004 -0.0035" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Coupler_EF___Native_Blueprint" />
+            <body name="m3_low_head_screw_13" pos="0 0 -0.002" quat="0.707105 0 0 0.707108" childclass="glove">
+              <inertial pos="0 0 0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_6" />
+            </body>
+            <body name="m3_low_head_screw_17" pos="0.075426 0 -0.002" quat="0.707105 0 0 0.707108" childclass="glove">
+              <inertial pos="0 0 0.00171604" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_10" />
+            </body>
+            <body name="ring___output_fgh___native_blueprint" pos="0.075426 0 0" quat="0.846564 0 0 0.532287" childclass="glove">
+              <inertial pos="0.0107337 -0.0104189 0.002" quat="0.605911 0.361203 -0.607497 0.365174" mass="3.45108e-06" diaginertia="1.49691e-09 1.3789e-09 1.27188e-10" />
+              <joint name="joint_f___ef_to_output_3" range="-0.343472 2.58868" actuatorfrcrange="-1 1" axis="0 0 -1" />
+              <geom pos="-0.004 -0.0450797 0.0005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Output_FGH___Native_Blueprint" />
+              <body name="doglove_ring_distal_m3" pos="0.028915 0.024448 0.002" quat="0.144619 -0.14462 -0.692161 0.692159" childclass="glove">
+                <inertial pos="0 1.16607e-05 -0.00760814" quat="0.999998 -0.00178448 0 0" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="revolute_1_2" axis="0 1 0" />
+                <geom pos="-0.026 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="DOGlove_Ring_distal_M3" />
+                <body name="doglove_lra_holder_4" pos="0 0 -0.036068" quat="0.707105 0 0 0.707108" childclass="glove">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="DOGlove_lra_holder" />
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="motor___dc15__1__3" pos="0.011935 0.0622643 0.00589357" quat="0.707105 0 -0.707108 0" childclass="glove" />
+          <body name="ring___rocker_cdg___native_blueprint" pos="-0.0155 0.026349 0.004279" quat="0.192529 -0.680391 -0.192534 0.680391" childclass="glove">
+            <inertial pos="0.000445176 -0.0605219 0.00199184" quat="0.497483 0.502865 -0.49722 0.502404" mass="3.85032e-06" diaginertia="4.87153e-09 4.85566e-09 2.61357e-11" />
+            <joint name="joint_d___carrier_to_rocker_4" range="0 1.19031" actuatorfrcrange="-1 1" />
+            <geom pos="-0.004 -0.0839851 0.0005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Rocker_CDG___Native_Blueprint" />
+            <body name="m3_low_head_screw_12" pos="0 -0.028299 0.00198" quat="0.707105 0 0 -0.707108" childclass="glove">
+              <inertial pos="0 0 0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_6" />
+            </body>
+            <body name="m3_low_head_screw_14" quat="0.707105 0 0 -0.707108" childclass="glove">
+              <inertial pos="0 0 0.000283957" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_8" />
+            </body>
+            <body name="m3_low_head_screw_15" pos="0.00113954 -0.119995 0.002" quat="0.707105 0 0 -0.707108" childclass="glove">
+              <inertial pos="0 0 -0.00171604" mass="1.04225e-07" diaginertia="1.08438e-12 1.08438e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_7" />
+            </body>
+            <body name="ring___coupler_bc___native_blueprint" pos="0 -0.028299 0.004" quat="1.32679e-06 -1 0 0" childclass="glove">
+              <inertial pos="-0.0151509 -0.00654342 -0.00193518" quat="-0.143143 0.692467 0.143143 0.692467" mass="1.12033e-06" diaginertia="1.31379e-10 1.26671e-10 7.68579e-12" />
+              <joint name="joint_c___bc_to_rocker_3" />
+              <geom pos="-0.0323873 -0.0183446 -0.0035" quat="0.979296 0 0 0.202435" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Coupler_BC___Native_Blueprint" />
+              <body name="ring___input_ab___native_blueprint" pos="-0.0303018 -0.0130868 0" quat="1.30394e-06 0.982778 0.18479 2.45179e-07" childclass="glove">
+                <inertial pos="1.11739e-11 0.019012 -0.0019746" quat="0.501143 0.498854 -0.498854 0.501143" mass="1.23758e-06" diaginertia="1.45446e-10 1.33839e-10 1.49004e-11" />
+                <joint name="joint_b___input_to_bc_4" />
+                <geom pos="-0.00799939 0.005656 -0.0035" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.65098 0.419608 0.827451 1" density="0" mesh="Ring___Input_AB___Native_Blueprint" />
+                <body name="m2_cyl_d2_9" pos="1.40396e-11 0.026404 -0.002" quat="9.38184e-07 0.707105 -0.707108 -9.38187e-07" childclass="glove">
+                  <inertial pos="0 0 0.0001" mass="1.31947e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_6" />
+                </body>
+                <body name="m3_low_head_screw_16" pos="0 0 -0.00202" quat="9.38184e-07 0.707105 -0.707108 -9.38187e-07" childclass="glove">
+                  <inertial pos="0 0 -0.000886847" mass="9.00875e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M3_LOW_HEAD_SCREW_9" />
+                </body>
+                <body name="dc15_a01_horn_dummy_3" pos="1.40396e-11 0.026404 -0.004" quat="0.361093 0.361094 -0.607958 -0.607956" childclass="glove">
+                  <joint name="ring_motor" axis="0 1 0" />
+                  <body name="b3b_eh_6" pos="-0.00894822 -0.0179 0.00776011" quat="1.00527e-06 0.757671 8.65916e-07 -0.652637" childclass="glove">
+                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                    <body name="phs_1_7x20_5_dc10_25" pos="0.0135 -0.0124 -0.0161" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105" childclass="glove">
+                      <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                      <body name="bts2_m2_6x8_7" pos="0.0084 0.0029 -0.0045" childclass="glove">
+                        <inertial pos="0 -0.004 0" quat="0.707107 0.707107 0 0" mass="5.40354e-05" diaginertia="3.19411e-10 3.19411e-10 6.24447e-11" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="BTS2_M2_6X8_1" />
+                      </body>
+                    </body>
+                  </body>
+                  <body name="phs_1_7x20_5_dc10_28" pos="-0.011181 -0.0055 0.0179417" quat="-0.0742701 -1.42167e-06 -0.997238 1.42167e-06" childclass="glove">
+                    <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                    <body name="dc15_a01_case_b_dummy_3" pos="-0.0084 -0.0215 0.0194" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                      <inertial pos="1.51956e-05 -0.00769571 0.00246338" quat="0.49812 0.501359 -0.501374 0.499139" mass="2.59492e-06" diaginertia="3.38984e-10 2.6919e-10 8.08124e-11" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="DC15_A01_CASE_B_DUMMY" />
+                      <body name="dc15_a01_led_cap2_dummy_3" pos="0 0.0075 0.0019" quat="1.76594e-12 1.32679e-06 -1 -1.32679e-06" childclass="glove">
+                        <inertial pos="0 0.000793529 4.24314e-05" mass="3.16406e-08" diaginertia="1e-12 1e-12 1e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="DC15_A01_LED_CAP2_DUMMY" />
+                        <body name="phs_1_7x20_5_dc10_27" pos="-0.0049 -0.0304 -0.0196" quat="0.707105 -0.707108 0 0" childclass="glove">
+                          <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                          <body name="phs_1_7x20_5_dc10_30" pos="-0.0035 0 0.0274" childclass="glove">
+                            <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                            <body name="dc15_a01_case_m_dummy_3" pos="0.0084 -0.002 -0.0045" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                              <inertial pos="1.10577e-05 -0.00737527 -0.0072204" quat="0.499233 0.500886 -0.500164 0.499715" mass="9.54609e-06" diaginertia="1.21078e-09 1.09542e-09 4.70499e-10" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.972549 0.529412 0.00392157 1" density="0" mesh="DC15_A01_CASE_M_DUMMY" />
+                              <body name="phs_1_7x20_5_dc10_26" pos="-0.0084 0.0045 0.002" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                                <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                <body name="phs_1_7x20_5_dc10_29" pos="0 0 -0.0239" childclass="glove">
+                                  <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                  <body name="b3b_eh_7" pos="-0.0161 -0.0124 0.0104" quat="9.38184e-07 -0.707108 9.38187e-07 0.707105" childclass="glove">
+                                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                                    <body name="dc15_a01_case_f_dummy_3" pos="-0.009 -0.0104 -0.0077" quat="0.499998 0.500002 -0.5 0.5" childclass="glove">
+                                      <inertial pos="3.28428e-05 -0.00808419 0.00166823" quat="0.499355 0.500342 -0.498869 0.50143" mass="2.0715e-06" diaginertia="2.65791e-10 1.96541e-10 7.34416e-11" />
+                                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="DC15_A01_CASE_F_DUMMY" />
+                                      <body name="bts2_m2_6x8_6" pos="0 0 0.0049" quat="9.38184e-07 9.38187e-07 0.707108 0.707105" childclass="glove">
+                                        <inertial pos="0 -0.00220763 0" mass="6.88033e-08" diaginertia="1e-12 1e-12 1e-12" />
+                                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="BTS2_M2_6X8" />
+                                        <body name="phs_1_7x20_5_dc10_31" pos="0.0084 -0.0029 0.0045" childclass="glove">
+                                          <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          <body name="phs_1_7x20_5_dc10_24" pos="-0.0133 0 -0.0274" childclass="glove">
+                                            <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          </body>
+                                        </body>
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+                <body name="ring_rotating_servo_horn" pos="1.40396e-11 0.026404 -0.004" quat="0.361093 0.361094 -0.607958 -0.607956" childclass="glove">
+                  <inertial pos="0 -0.00200173 -3.55573e-06" quat="0.500053 0.499947 0.500053 0.499947" mass="5.77211e-07" diaginertia="1.81813e-11 9.92976e-12 9.8919e-12" />
+                  <geom pos="0 -0.0031 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="DC15_A01_HORN_DUMMY" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="index___motor_carrier_ade___native_blueprint" pos="-0.0254885 0.0580075 0.0025" quat="1 0 0 0" childclass="glove">
+          <inertial pos="-0.000880393 0.000872855 0.00967876" quat="0.465354 0.518009 -0.42365 0.579338" mass="5.77546e-06" diaginertia="2.08514e-09 1.96331e-09 1.29622e-09" />
+          <geom pos="-0.101992 0.0209438 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Motor_Carrier_ADE___Native_Blueprint" />
+          <body name="index___coupler_ef" pos="-0.0115 0.031312 0.005" quat="0.707105 0 0.707108 0" childclass="glove">
+            <inertial pos="-0.0126981 0.0224439 0.00196354" quat="0.356221 0.610825 -0.356221 0.610825" mass="1.72423e-06" diaginertia="4.42542e-10 4.35433e-10 1.17026e-11" />
+            <joint name="joint_e___carrier_to_ef_1" range="0 1.42244" actuatorfrcrange="-1 1" axis="0 0 -1" />
+            <geom pos="-0.039524 0.025563 0.00075" quat="0.863837 0 0 -0.503772" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Coupler_EF" />
+            <body name="m2_cyl_d2_8" quat="0.967046 0 0 0.254602" childclass="glove">
+              <inertial pos="0 0 0.0005" mass="2.19911e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_5" />
+            </body>
+            <body name="index___output_fgh" pos="-0.0253963 0.0448877 0" quat="0.356221 -0.356222 -0.610825 0.610823" childclass="glove">
+              <inertial pos="0.0208103 0.002 -0.00412138" quat="0.689143 0.15144 0.151456 0.692249" mass="3.57885e-06" diaginertia="1.57151e-09 1.33024e-09 2.50794e-10" />
+              <joint name="joint_f___ef_to_output_2" axis="0 -1 0" />
+              <geom pos="0.0184939 0.00325 -0.00878486" quat="0.848824 0 0.528676 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Output_FGH" />
+              <body name="m2_cyl_d2_3" quat="0.160076 0.160074 0.688751 -0.688748" childclass="glove">
+                <inertial pos="0 0 0" mass="2.51327e-08" diaginertia="1e-12 1e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_2" />
+              </body>
+              <body name="m2_cyl_d2_2" pos="0.0405358 0.004 0.019918" quat="0.160076 0.160074 0.688751 -0.688748" childclass="glove">
+                <inertial pos="0 0 0" mass="2.51327e-08" diaginertia="1e-12 1e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_2" />
+              </body>
+              <body name="doglove_index_distal_m3" pos="0.00617307 0.002 -0.040633" quat="1.28487e-06 0.249401 -3.30904e-07 0.9684" childclass="glove">
+                <inertial pos="0 1.16607e-05 -0.00760814" quat="0.999998 -0.00178448 0 0" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="revolute_1_1" axis="0 1 0" />
+                <geom pos="0.026 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="DOGlove_Index_distal_M3" />
+                <body name="doglove_lra_holder_3" pos="0 0 -0.036068" quat="0.707105 0 0 -0.707108" childclass="glove">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="DOGlove_lra_holder" />
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="motor___dc15__1__2" pos="0.011935 0.0622643 0.00589357" quat="0.707105 0 -0.707108 0" childclass="glove" />
+          <body name="index___rocker_cdg" pos="-0.0155 0.024349 0.004279" quat="0.707105 0 0 0.707108" childclass="glove">
+            <inertial pos="0.0389136 0.00199021 0.0322912" quat="0.639354 0.303238 0.30362 0.638035" mass="3.21064e-06" diaginertia="2.85076e-09 2.8374e-09 2.1929e-11" />
+            <joint name="joint_d___carrier_to_rocker_2" axis="0 -1 0" />
+            <geom pos="0.0229796 0.00325 -0.0452965" quat="0.909949 0 0.414721 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Rocker_CDG" />
+            <body name="m2_cyl_d2_4" quat="-0.247614 -0.247615 -0.662336 0.662334" childclass="glove">
+              <inertial pos="0 0 0" mass="2.51327e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_2" />
+            </body>
+            <body name="index___coupler_bc" pos="0.0160799 0.004 0.0139764" quat="1.20732e-06 -0.909949 5.50249e-07 0.414721" childclass="glove">
+              <inertial pos="-0.013347 -0.00192114 -0.00103432" quat="0.518956 0.480296 0.480296 0.518956" mass="9.20871e-07" diaginertia="7.75043e-11 7.35935e-11 6.35506e-12" />
+              <joint name="joint_c___bc_to_rocker_2" axis="0 1 0" />
+              <geom pos="0.0268346 -0.0005 -0.053569" quat="0.999252 0 -0.0386603 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Coupler_BC" />
+              <body name="m2_cyl_d2_6" quat="-0.480297 0.480297 0.518956 0.518955" childclass="glove">
+                <inertial pos="0 0 0" mass="2.51327e-08" diaginertia="1e-12 1e-12 1e-12" />
+                <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_2" />
+              </body>
+              <body name="index___input_ab___native_blueprint" pos="-0.026694 0.0002 -0.00206863" quat="1.31918e-06 0.994263 1.41919e-07 -0.106964" childclass="glove">
+                <inertial pos="0 -0.00197555 -0.0201795" quat="0.707105 -0.00146119 0.00146119 0.707105" mass="1.28536e-06" diaginertia="1.68581e-10 1.56894e-10 1.51076e-11" />
+                <joint name="joint_b___input_to_bc_2" axis="0 1 0" />
+                <geom pos="-0.0345325 -0.00325 -0.0551545" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.207843 0.709804 0.415686 1" density="0" mesh="Index___Input_AB___Native_Blueprint" />
+                <body name="m2_cyl_d2_5" pos="0 -0.0061 -0.028395" quat="0.499998 0.500002 -0.5 0.5" childclass="glove">
+                  <inertial pos="0 0 -0.0041" mass="1.25664e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_3" />
+                </body>
+                <body name="m2_cyl_d2_7" pos="0 -0.002 0" quat="0.499998 0.500002 -0.5 0.5" childclass="glove">
+                  <inertial pos="0 0 -0.0021" mass="2.57611e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="M2_CYL_D2_4" />
+                </body>
+                <body name="dc15_a01_horn_dummy_2" pos="0 -0.004 -0.028395" quat="0.707105 0 0.707108 0" childclass="glove">
+                  <joint name="index_motor" axis="0 1 0" />
+                  <body name="b3b_eh_4" pos="0.0115533 -0.0177 -0.00260967" quat="1.18596e-06 0.448362 -5.94884e-07 0.893852" childclass="glove">
+                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                    <body name="phs_1_7x20_5_dc10_19" pos="0.0135 -0.0124 -0.0161" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105" childclass="glove">
+                      <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                      <body name="bts2_m2_6x8_4" pos="0.0084 0.0029 -0.0045" childclass="glove">
+                        <inertial pos="0 -0.004 0" quat="0.707107 0.707107 0 0" mass="5.40354e-05" diaginertia="3.19411e-10 3.19411e-10 6.24447e-11" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="BTS2_M2_6X8_1" />
+                      </body>
+                    </body>
+                  </body>
+                  <body name="phs_1_7x20_5_dc10_16" pos="0.018333 -0.0053 -0.0105271" quat="0.949088 0 -0.31501 0" childclass="glove">
+                    <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                    <body name="dc15_a01_case_b_dummy_2" pos="-0.0084 -0.0215 0.0194" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                      <inertial pos="1.51956e-05 -0.00769571 0.00246338" quat="0.49812 0.501359 -0.501374 0.499139" mass="2.59492e-06" diaginertia="3.38984e-10 2.6919e-10 8.08124e-11" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="DC15_A01_CASE_B_DUMMY" />
+                      <body name="dc15_a01_led_cap2_dummy_2" pos="0 0.0075 0.0019" quat="1.75623e-12 -1.32679e-06 -1 1.32679e-06" childclass="glove">
+                        <inertial pos="0 0.000793529 4.24314e-05" mass="3.16406e-08" diaginertia="1e-12 1e-12 1e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="DC15_A01_LED_CAP2_DUMMY" />
+                        <body name="phs_1_7x20_5_dc10_17" pos="-0.0049 -0.0304 -0.0196" quat="0.707105 -0.707108 0 0" childclass="glove">
+                          <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                          <body name="phs_1_7x20_5_dc10_21" pos="-0.0035 0 0.0274" childclass="glove">
+                            <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                            <body name="dc15_a01_case_m_dummy_2" pos="0.0084 -0.002 -0.0045" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                              <inertial pos="1.10577e-05 -0.00737527 -0.0072204" quat="0.499233 0.500886 -0.500164 0.499715" mass="9.54609e-06" diaginertia="1.21078e-09 1.09542e-09 4.70499e-10" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.972549 0.529412 0.00392157 1" density="0" mesh="DC15_A01_CASE_M_DUMMY" />
+                              <body name="phs_1_7x20_5_dc10_23" pos="-0.0084 0.0045 0.002" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                                <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                <body name="phs_1_7x20_5_dc10_18" pos="0 0 -0.0239" childclass="glove">
+                                  <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="PHS_1_7X20_5_DC10" />
+                                  <body name="b3b_eh_5" pos="-0.0161 -0.0124 0.0104" quat="9.38184e-07 0.707108 9.38187e-07 -0.707105" childclass="glove">
+                                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="B3B_EH" />
+                                    <body name="dc15_a01_case_f_dummy_2" pos="-0.009 -0.0104 -0.0077" quat="0.499998 0.500002 -0.5 0.5" childclass="glove">
+                                      <inertial pos="3.28428e-05 -0.00808419 0.00166823" quat="0.499355 0.500342 -0.498869 0.50143" mass="2.0715e-06" diaginertia="2.65791e-10 1.96541e-10 7.34416e-11" />
+                                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="DC15_A01_CASE_F_DUMMY" />
+                                      <body name="bts2_m2_6x8_5" pos="0 0 0.0049" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105" childclass="glove">
+                                        <inertial pos="0 -0.00220763 0" mass="6.88033e-08" diaginertia="1e-12 1e-12 1e-12" />
+                                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="BTS2_M2_6X8" />
+                                        <body name="phs_1_7x20_5_dc10_22" pos="0.0084 -0.0029 0.0045" childclass="glove">
+                                          <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          <body name="phs_1_7x20_5_dc10_20" pos="-0.0133 0 -0.0274" childclass="glove">
+                                            <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="PHS_1_7X20_5_DC10_1" />
+                                          </body>
+                                        </body>
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+                <body name="index_rotating_servo_horn" pos="0 -0.004 -0.028395" quat="0.707105 0 0.707108 0" childclass="glove">
+                  <inertial pos="-1.68049e-06 -0.00180173 3.13355e-06" quat="0.606693 0.363145 0.363067 0.606821" mass="5.77211e-07" diaginertia="1.81813e-11 9.92976e-12 9.8919e-12" />
+                  <geom pos="0 -0.0029 0" quat="0.243651 9.63534e-07 0.969863 9.63534e-07" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="DC15_A01_HORN_DUMMY" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <option timestep="0.001" integrator="implicitfast" solver="Newton" iterations="100" tolerance="1e-10" gravity="0 0 0">
+    <flag contact="disable" />
+  </option>
+  <equality>
+    <connect name="joint_g___rocker_to_output_1" body1="little___rocker_cdg___native_blueprint" body2="little___output_fgh___native_blueprint" anchor="0.0734887 -0.0678198 -3.46945e-17" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_2" body1="little___rocker_cdg___native_blueprint" body2="little___output_fgh___native_blueprint" anchor="0.0734887 -0.0678198 -0.01" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_1_1" body1="index___rocker_cdg" body2="index___output_fgh" anchor="0.0773231 0 0.0634138" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_1_2" body1="index___rocker_cdg" body2="index___output_fgh" anchor="0.0773231 0.01 0.0634138" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_2_1" body1="ring___rocker_cdg___native_blueprint" body2="ring___output_fgh___native_blueprint" anchor="0.00113954 -0.119995 1.04083e-16" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_2_2" body1="ring___rocker_cdg___native_blueprint" body2="ring___output_fgh___native_blueprint" anchor="0.00113954 -0.119995 -0.01" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_3_1" body1="middle___rocker_cdg" body2="middle___output_fgh" anchor="0.0778322 0.0001 0.0627859" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="joint_g___rocker_to_output_3_2" body1="middle___rocker_cdg" body2="middle___output_fgh" anchor="0.0778322059428 -0.00989999999998 0.0627859167355" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="固定ad_b_曲柄至连杆_1" body1="ad01" body2="ad02" anchor="-0.00746224 -0.003598 1.2837e-16" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="固定ad_b_曲柄至连杆_2" body1="ad01" body2="ad02" anchor="-0.00746224 -0.003598 0.01" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <weld name="little_motor_housing_mount" body1="dc15_a01_horn_dummy_1" body2="little___motor_carrier_ade___native_blueprint" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <weld name="index_motor_housing_mount" body1="dc15_a01_horn_dummy_2" body2="index___motor_carrier_ade___native_blueprint" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <weld name="ring_motor_housing_mount" body1="dc15_a01_horn_dummy_3" body2="ring___motor_carrier_ade___native_blueprint" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <weld name="middle_motor_housing_mount" body1="dc15_a01_horn_dummy" body2="middle___motor_carrier_ade___native_blueprint" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+  </equality>
+  <actuator>
+    <position name="index_motor" joint="index_motor" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.90 0" />
+    <position name="middle_motor" joint="middle_motor" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="0 0.70" />
+    <position name="ring_motor" joint="ring_motor" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.90 0" />
+    <position name="little_motor" joint="little_motor" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.09 0.55" />
+    <position name="thumb_base_pitch" joint="thumb_base_pitch" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.799778 0.24742" />
+    <position name="thumb_carrier_yaw" joint="thumb_carrier_yaw" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.0106762 0.600189" />
+    <position name="thumb_motor" joint="thumb_motor" class="glove" kp="5" dampratio="1" forcerange="-0.5 0.5" ctrlrange="-0.694179 0.699885" />
+  </actuator>
+  <keyframe>
+    <key name="cad_reference" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" ctrl="0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

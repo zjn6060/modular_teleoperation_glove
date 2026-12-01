@@ -80,6 +80,19 @@ project are introduced.
 
 ## MuJoCo glove preview
 
+The default viewer now loads the latest Onshape five-finger assembly from
+`simulation/glove/latest/scene.xml`: redesigned palm/finger linkages plus the
+thumb, with 4 finger-motor controls and 3 thumb-axis controls. It resets to the
+CAD assembly reference; four finger-abduction axes are locked as exported.
+This is a contact-free mechanism preview with uncalibrated mass/inertia.
+
+The physical servo bridge, calibration script, and haptic demo deliberately
+retain the original calibrated four-finger model. Existing servo zeros and
+limits must not be reused for the new geometry without recalibration. Use
+`python3 simulation/glove/view_glove.py --legacy` to preview that model.
+The historical model description below applies to this **legacy** selection;
+see the simulation README for the latest-model details.
+
 From the repository root, use an environment with MuJoCo and NumPy installed:
 
 ```bash
@@ -91,7 +104,7 @@ The viewer starts running with a closer, centered camera. Press **Space** to pau
 use the right **Control** panel to adjust joint targets in radians.
 **Backspace** resets the model, and **Shift+Tab** toggles the right sidebar.
 Each finger has two controls: MCP abduction and the servo-horn joint
-(`j2`, `j10`, `j26`, `j18`); the remaining linkage joints are passive.
+(`index_motor`, `middle_motor`, `ring_motor`, `little_motor`); the remaining linkage joints are passive.
 
 The repaired assembly contains 24 hinge joints, 8 position actuators, and
 16 equality constraints for eight closed revolute connections. Gravity and

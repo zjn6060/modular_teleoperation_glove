@@ -1,0 +1,8 @@
+<mujoco model="TactiVector latest five-finger mechanism preview">
+  <include file="robot.xml"/>
+  <visual>
+    <global azimuth="145" elevation="-25" offwidth="1280" offheight="960"/>
+    <headlight diffuse="0.8 0.8 0.8" ambient="0.4 0.4 0.4" specular="0.2 0.2 0.2"/>
+    <rgba haze="0.12 0.16 0.20 1"/>
+  </visual>
+</mujoco>

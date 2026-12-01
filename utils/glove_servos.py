@@ -12,10 +12,10 @@ CONFIG_PATH = Path(__file__).resolve().parents[1] / "config" / "servos.json"
 
 # (finger, motor ID, MuJoCo joint/actuator driven by the servo horn)
 DEFAULT_SERVOS = (
-    ("index", 2, "j2"),
-    ("middle", 3, "j10"),
-    ("ring", 4, "j26"),
-    ("little", 5, "j18"),
+    ("index", 2, "index_motor"),
+    ("middle", 3, "middle_motor"),
+    ("ring", 4, "ring_motor"),
+    ("little", 5, "little_motor"),
 )
 
 

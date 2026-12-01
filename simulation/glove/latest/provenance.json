@@ -1,0 +1,40 @@
+{
+  "revision": "tactivector_latest_20261130",
+  "import_date": "2026-12-01",
+  "source_url": "https://cad.onshape.com/documents/1142f5b2eafb3feca857af3d/w/90f9cf10db2a176711614e51/e/85ef939dee2377ce687d473a",
+  "document": "TactiVector",
+  "assembly": "01 Full Glove - 双轴拇指 + 参数化四指",
+  "workspace_label": "拇指固定AD_三运动件_20261130",
+  "configuration": {"锁定四指左右旋转": true},
+  "export": {
+    "format": "URDF",
+    "geometry": "STL",
+    "resolution": "Fine",
+    "merge_rigid_subassemblies": false,
+    "archive_name": "tactivector_latest_20261130_unmerged.zip",
+    "archive_sha256": "039447b4deccf2228ce7d282d5f1b0855164c0b0e084e1813ab533529a99bb65",
+    "source_urdf_sha256": "1ac7dbf5b3b130eec0b216af21afbe986aeb3ed4c820d6887fbabbe2feb40310"
+  },
+  "mujoco_version_tested": "3.15.0",
+  "reference_pose": "cad_reference",
+  "joint_count": 34,
+  "actuator_count": 7,
+  "mesh_count": 71,
+  "equality_counts": {"connect": 10, "weld": 4},
+  "modeling_repairs": [
+    "Lock the 8 cylindrical-mate translation helpers at CAD reference, preserving their revolute pins.",
+    "Lock the 4 zero-range abduction axes, matching the exported assembly configuration.",
+    "Restore 4 finger G closures and the thumb B closure using paired connect constraints.",
+    "Restore each motor housing mount with a CAD-reference weld to the finger carrier.",
+    "Move each rotating horn and the middle horn retaining screw onto input AB without changing reference transforms.",
+    "Floor mass at 1e-8 kg and principal inertias at 1e-12 kg*m^2 for numerical conditioning; retain exported inertia orientation and anisotropy.",
+    "Use conservatively swept preview ranges for the 4 continuous finger inputs; preserve the 3 thumb CAD ranges."
+  ],
+  "limitations": [
+    "Motion preview only: exported mass is implausibly low and dynamics/force response are not calibrated.",
+    "Gravity and contacts are disabled. Mesh geometry is visual, not validated collision geometry.",
+    "The existing hardware zero offsets and haptic demo belong to the legacy model and are not migrated.",
+    "The workspace URL is mutable; the bundled raw source URDF and export hashes identify this snapshot.",
+    "Preview ranges are not hardware safety limits."
+  ]
+}

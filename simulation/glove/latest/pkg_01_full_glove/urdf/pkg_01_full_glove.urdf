@@ -1,0 +1,3158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="pkg_01_full_glove">
+    <link name="01_servo_carrier_double_ear_m3">
+        <inertial>
+            <mass value="5.42672e-06" />
+            <origin xyz="0.0203598 -0.0154087 0.00939152" rpy="0 -0 0" />
+            <inertia ixx="1.15023e-09" ixy="9.62575e-10" ixz="-3.33187e-10" iyy="1.68495e-09" iyz="2.52496e-10" izz="2.39883e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0471754 -0.035619 0.012" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/_01_SERVO_CARRIER_DOUBLE_EAR_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.850980_0.356863_0.356863_0.000000_0.000000">
+                <color rgba="0.85098 0.356863 0.356863 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="09_dc15_a01_reference_envelope">
+        <inertial>
+            <mass value="1.59364e-05" />
+            <origin xyz="-0.0226488 0.0171006 0.014093" rpy="0 -0 0" />
+            <inertia ixx="1.6336e-09" ixy="4.71324e-10" ixz="3.76194e-11" iyy="1.90197e-09" iyz="-2.84039e-11" izz="2.00808e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/_09_DC15_A01_reference_envelope.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.956863_0.862745_0.486275_0.000000_0.000000">
+                <color rgba="0.956863 0.862745 0.486275 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ad01">
+        <inertial>
+            <mass value="6.74e-07" />
+            <origin xyz="-0.000668781 -0.00032246 0.00194973" rpy="0 0 -0.699885" />
+            <inertia ixx="1.66732e-11" ixy="-1.8624e-12" ixz="-6.96292e-14" iyy="1.33564e-11" iyz="-1.55236e-13" izz="2.82543e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.00469369 -0.0205836 0.004" rpy="0 0 -0.699885" />
+            <geometry>
+                <mesh filename="../meshes/AD01.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.850980_0.356863_0.356863_0.000000_0.000000">
+                <color rgba="0.85098 0.356863 0.356863 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ad02">
+        <inertial>
+            <mass value="1.13385e-06" />
+            <origin xyz="-0.0132766 0.0101545 -0.00193595" rpy="0 -0 0" />
+            <inertia ixx="5.32605e-11" ixy="5.94689e-11" ixz="0" iyy="8.55289e-11" iyz="0" izz="1.35775e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.00631399 0.0151465 0.004" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/AD02.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.850980_0.356863_0.356863_0.000000_0.000000">
+                <color rgba="0.85098 0.356863 0.356863 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ad03">
+        <inertial>
+            <mass value="1.59994e-06" />
+            <origin xyz="0.0125059 -0.0129146 0.002" rpy="0 0 -0.698659" />
+            <inertia ixx="1.6891e-11" ixy="-8.41871e-12" ixz="-9.52977e-14" iyy="3.33011e-10" iyz="-2.41603e-13" izz="3.45636e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.00235808 0.0117233 0.004" rpy="0 0 -0.698659" />
+            <geometry>
+                <mesh filename="../meshes/AD03.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.850980_0.356863_0.356863_0.000000_0.000000">
+                <color rgba="0.85098 0.356863 0.356863 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_1">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_2">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_3">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_4">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_5">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_6">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="b3b_eh_7">
+        <inertial>
+            <mass value="1.0703e-07" />
+            <origin xyz="3.22272e-18 0.001894 -4.96048e-06" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.22543e-12" iyz="5.85421e-14" izz="1.42412e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/B3B_EH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8">
+        <inertial>
+            <mass value="6.88033e-08" />
+            <origin xyz="2.75157e-19 -0.00220763 -1.16206e-17" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_1">
+        <inertial>
+            <mass value="5.40354e-05" />
+            <origin xyz="4.19053e-20 -0.004 0" rpy="0 -0 0" />
+            <inertia ixx="3.19411e-10" ixy="0" ixz="0" iyy="6.24447e-11" iyz="0" izz="3.19411e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_2">
+        <inertial>
+            <mass value="6.88033e-08" />
+            <origin xyz="2.75157e-19 -0.00220763 -1.16206e-17" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_3">
+        <inertial>
+            <mass value="5.40354e-05" />
+            <origin xyz="4.19053e-20 -0.004 0" rpy="0 -0 0" />
+            <inertia ixx="3.19411e-10" ixy="0" ixz="0" iyy="6.24447e-11" iyz="0" izz="3.19411e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_4">
+        <inertial>
+            <mass value="5.40354e-05" />
+            <origin xyz="4.19053e-20 -0.004 0" rpy="0 -0 0" />
+            <inertia ixx="3.19411e-10" ixy="0" ixz="0" iyy="6.24447e-11" iyz="0" izz="3.19411e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_5">
+        <inertial>
+            <mass value="6.88033e-08" />
+            <origin xyz="2.75157e-19 -0.00220763 -1.16206e-17" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_6">
+        <inertial>
+            <mass value="6.88033e-08" />
+            <origin xyz="2.75157e-19 -0.00220763 -1.16206e-17" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="bts2_m2_6x8_7">
+        <inertial>
+            <mass value="5.40354e-05" />
+            <origin xyz="4.19053e-20 -0.004 0" rpy="0 -0 0" />
+            <inertia ixx="3.19411e-10" ixy="0" ixz="0" iyy="6.24447e-11" iyz="0" izz="3.19411e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/BTS2_M2_6X8_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="c00_palm_c01_integrated">
+        <inertial>
+            <mass value="5.69883e-05" />
+            <origin xyz="-0.00174241 0.0308829 -0.00319767" rpy="0 -0 0" />
+            <inertia ixx="2.88036e-08" ixy="-7.15494e-09" ixz="7.40529e-10" iyy="5.56886e-08" iyz="2.67672e-10" izz="8.36664e-08" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/C00_PALM_C01_INTEGRATED.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.180392_0.278431_0.521569_0.000000_0.000000">
+                <color rgba="0.180392 0.278431 0.521569 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_b_dummy">
+        <inertial>
+            <mass value="2.59492e-06" />
+            <origin xyz="1.51956e-05 -0.00769571 0.00246338" rpy="0 -0 0" />
+            <inertia ixx="2.6919e-10" ixy="1.90018e-13" ixz="-7.09848e-14" iyy="8.08203e-11" iyz="-1.41333e-12" izz="3.38976e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_B_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_b_dummy_1">
+        <inertial>
+            <mass value="2.59492e-06" />
+            <origin xyz="1.51956e-05 -0.00769571 0.00246338" rpy="0 -0 0" />
+            <inertia ixx="2.6919e-10" ixy="1.90018e-13" ixz="-7.09848e-14" iyy="8.08203e-11" iyz="-1.41333e-12" izz="3.38976e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_B_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_b_dummy_2">
+        <inertial>
+            <mass value="2.59492e-06" />
+            <origin xyz="1.51956e-05 -0.00769571 0.00246338" rpy="0 -0 0" />
+            <inertia ixx="2.6919e-10" ixy="1.90018e-13" ixz="-7.09848e-14" iyy="8.08203e-11" iyz="-1.41333e-12" izz="3.38976e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_B_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_b_dummy_3">
+        <inertial>
+            <mass value="2.59492e-06" />
+            <origin xyz="1.51956e-05 -0.00769571 0.00246338" rpy="0 -0 0" />
+            <inertia ixx="2.6919e-10" ixy="1.90018e-13" ixz="-7.09848e-14" iyy="8.08203e-11" iyz="-1.41333e-12" izz="3.38976e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_B_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.917647_0.917647_0.917647_0.000000_0.000000">
+                <color rgba="0.917647 0.917647 0.917647 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_f_dummy">
+        <inertial>
+            <mass value="2.0715e-06" />
+            <origin xyz="0.00803284 -0.0155842 -0.00183177" rpy="0 -0 0" />
+            <inertia ixx="1.96539e-10" ixy="4.36493e-13" ixz="-4.25482e-14" iyy="7.34436e-11" iyz="3.02812e-13" izz="2.6579e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0.008 -0.0075 -0.0035" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_F_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_f_dummy_1">
+        <inertial>
+            <mass value="2.0715e-06" />
+            <origin xyz="3.28428e-05 -0.00808419 0.00166823" rpy="0 -0 0" />
+            <inertia ixx="1.96539e-10" ixy="4.36493e-13" ixz="-4.25482e-14" iyy="7.34436e-11" iyz="3.02812e-13" izz="2.6579e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_F_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_f_dummy_2">
+        <inertial>
+            <mass value="2.0715e-06" />
+            <origin xyz="3.28428e-05 -0.00808419 0.00166823" rpy="0 -0 0" />
+            <inertia ixx="1.96539e-10" ixy="4.36493e-13" ixz="-4.25482e-14" iyy="7.34436e-11" iyz="3.02812e-13" izz="2.6579e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_F_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_f_dummy_3">
+        <inertial>
+            <mass value="2.0715e-06" />
+            <origin xyz="3.28428e-05 -0.00808419 0.00166823" rpy="0 -0 0" />
+            <inertia ixx="1.96539e-10" ixy="4.36493e-13" ixz="-4.25482e-14" iyy="7.34436e-11" iyz="3.02812e-13" izz="2.6579e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_F_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.768627_0.886275_0.952941_0.000000_0.000000">
+                <color rgba="0.768627 0.886275 0.952941 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_m_dummy">
+        <inertial>
+            <mass value="9.54609e-06" />
+            <origin xyz="1.10577e-05 -0.00737527 -0.0072204" rpy="0 -0 0" />
+            <inertia ixx="1.09542e-09" ixy="7.52069e-13" ixz="2.95137e-14" iyy="4.70503e-10" iyz="-1.55585e-12" izz="1.21078e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_M_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_m_dummy_1">
+        <inertial>
+            <mass value="9.54609e-06" />
+            <origin xyz="1.10577e-05 -0.00737527 -0.0072204" rpy="0 -0 0" />
+            <inertia ixx="1.09542e-09" ixy="7.52069e-13" ixz="2.95137e-14" iyy="4.70503e-10" iyz="-1.55585e-12" izz="1.21078e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_M_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_m_dummy_2">
+        <inertial>
+            <mass value="9.54609e-06" />
+            <origin xyz="1.10577e-05 -0.00737527 -0.0072204" rpy="0 -0 0" />
+            <inertia ixx="1.09542e-09" ixy="7.52069e-13" ixz="2.95137e-14" iyy="4.70503e-10" iyz="-1.55585e-12" izz="1.21078e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_M_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_case_m_dummy_3">
+        <inertial>
+            <mass value="9.54609e-06" />
+            <origin xyz="1.10577e-05 -0.00737527 -0.0072204" rpy="0 -0 0" />
+            <inertia ixx="1.09542e-09" ixy="7.52069e-13" ixz="2.95137e-14" iyy="4.70503e-10" iyz="-1.55585e-12" izz="1.21078e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_CASE_M_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.972549_0.529412_0.003922_0.000000_0.000000">
+                <color rgba="0.972549 0.529412 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_horn_dummy">
+        </link>
+    <link name="dc15_a01_horn_dummy_1">
+        </link>
+    <link name="dc15_a01_horn_dummy_2">
+        </link>
+    <link name="dc15_a01_horn_dummy_3">
+        </link>
+    <link name="dc15_a01_led_cap2_dummy">
+        <inertial>
+            <mass value="3.16406e-08" />
+            <origin xyz="-4.64856e-20 0.000793529 4.24314e-05" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="6.39670218524e-30" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_LED_CAP2_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_led_cap2_dummy_1">
+        <inertial>
+            <mass value="3.16406e-08" />
+            <origin xyz="-4.64856e-20 0.000793529 4.24314e-05" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="6.39670218524e-30" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_LED_CAP2_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_led_cap2_dummy_2">
+        <inertial>
+            <mass value="3.16406e-08" />
+            <origin xyz="-4.64856e-20 0.000793529 4.24314e-05" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="6.39670218524e-30" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_LED_CAP2_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="dc15_a01_led_cap2_dummy_3">
+        <inertial>
+            <mass value="3.16406e-08" />
+            <origin xyz="-4.64856e-20 0.000793529 4.24314e-05" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="6.39670218524e-30" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_LED_CAP2_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+                <color rgba="0.647059 0.647059 0.647059 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_index_distal_m3">
+        <inertial>
+            <mass value="1.96612e-06" />
+            <origin xyz="-3.43475e-16 1.16607e-05 -0.00760814" rpy="0 -0 0" />
+            <inertia ixx="1.16306e-10" ixy="0" ixz="0" iyy="1.06658e-10" iyz="-1.74427e-13" izz="5.77855e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.026 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_Index_distal_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.290196_0.490196_0.639216_0.000000_0.000000">
+                <color rgba="0.290196 0.490196 0.639216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_little_distal_m3">
+        <inertial>
+            <mass value="1.96612e-06" />
+            <origin xyz="-3.46945e-16 1.16607e-05 -0.00760814" rpy="0 -0 0" />
+            <inertia ixx="1.16306e-10" ixy="0" ixz="0" iyy="1.06658e-10" iyz="-1.74427e-13" izz="5.77855e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.052 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_Little_distal_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.290196_0.490196_0.639216_0.000000_0.000000">
+                <color rgba="0.290196 0.490196 0.639216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_lra_holder">
+        <inertial>
+            <mass value="7.11351e-07" />
+            <origin xyz="1.90899e-09 -0.000146366 -0.00275499" rpy="0 -0 0" />
+            <inertia ixx="1.12813e-11" ixy="0" ixz="0" iyy="2.08499e-11" iyz="1.31532e-13" izz="2.93539e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_lra_holder.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.796078_0.823529_0.937255_0.000000_0.000000">
+                <color rgba="0.796078 0.823529 0.937255 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_lra_holder_1">
+        <inertial>
+            <mass value="7.11351e-07" />
+            <origin xyz="1.90899e-09 -0.000146366 -0.00275499" rpy="0 -0 0" />
+            <inertia ixx="1.12813e-11" ixy="0" ixz="0" iyy="2.08499e-11" iyz="1.31532e-13" izz="2.93539e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_lra_holder.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.796078_0.823529_0.937255_0.000000_0.000000">
+                <color rgba="0.796078 0.823529 0.937255 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_lra_holder_2">
+        <inertial>
+            <mass value="7.11351e-07" />
+            <origin xyz="1.90899e-09 -0.000146366 -0.00275499" rpy="0 -0 0" />
+            <inertia ixx="1.12813e-11" ixy="0" ixz="0" iyy="2.08499e-11" iyz="1.31532e-13" izz="2.93539e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_lra_holder.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.796078_0.823529_0.937255_0.000000_0.000000">
+                <color rgba="0.796078 0.823529 0.937255 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_lra_holder_3">
+        <inertial>
+            <mass value="7.11351e-07" />
+            <origin xyz="1.90899e-09 -0.000146366 -0.00275499" rpy="0 -0 0" />
+            <inertia ixx="1.12813e-11" ixy="0" ixz="0" iyy="2.08499e-11" iyz="1.31532e-13" izz="2.93539e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_lra_holder.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.796078_0.823529_0.937255_0.000000_0.000000">
+                <color rgba="0.796078 0.823529 0.937255 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_lra_holder_4">
+        <inertial>
+            <mass value="7.11351e-07" />
+            <origin xyz="1.90899e-09 -0.000146366 -0.00275499" rpy="0 -0 0" />
+            <inertia ixx="1.12813e-11" ixy="0" ixz="0" iyy="2.08499e-11" iyz="1.31532e-13" izz="2.93539e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 -0.005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_lra_holder.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.796078_0.823529_0.937255_0.000000_0.000000">
+                <color rgba="0.796078 0.823529 0.937255 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_middle_distal_m3">
+        <inertial>
+            <mass value="1.96612e-06" />
+            <origin xyz="-3.46424e-16 1.16607e-05 -0.00760814" rpy="0 -0 0" />
+            <inertia ixx="1.16306e-10" ixy="0" ixz="0" iyy="1.06658e-10" iyz="-1.74427e-13" izz="5.77855e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_Middle_distal_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.290196_0.490196_0.639216_0.000000_0.000000">
+                <color rgba="0.290196 0.490196 0.639216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_ring_distal_m3">
+        <inertial>
+            <mass value="1.96612e-06" />
+            <origin xyz="-3.50414e-16 1.16607e-05 -0.00760814" rpy="0 -0 0" />
+            <inertia ixx="1.16306e-10" ixy="0" ixz="0" iyy="1.06658e-10" iyz="-1.74427e-13" izz="5.77855e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.026 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_Ring_distal_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.290196_0.490196_0.639216_0.000000_0.000000">
+                <color rgba="0.290196 0.490196 0.639216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="doglove_thumb_distal_m3">
+        <inertial>
+            <mass value="1.96612e-06" />
+            <origin xyz="0.00130714 1.16607e-05 -0.00749501" rpy="0 -0.172664 0" />
+            <inertia ixx="1.16306e-10" ixy="0" ixz="0" iyy="1.06658e-10" iyz="-1.74427e-13" izz="5.77855e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0512268 0 0.008934" rpy="0 -0.172664 0" />
+            <geometry>
+                <mesh filename="../meshes/DOGlove_Thumb_distal_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.290196_0.490196_0.639216_0.000000_0.000000">
+                <color rgba="0.290196 0.490196 0.639216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="finger___middle__1_" />
+    <link name="index___coupler_bc">
+        <inertial>
+            <mass value="9.20871e-07" />
+            <origin xyz="-0.013347 -0.00192114 -0.00103432" rpy="0 -0.0773398 0" />
+            <inertia ixx="6.35506e-12" ixy="0" ixz="0" iyy="7.75043e-11" iyz="0" izz="7.35935e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0268346 -0.0005 -0.053569" rpy="0 -0.0773398 0" />
+            <geometry>
+                <mesh filename="../meshes/Index___Coupler_BC.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="index___coupler_ef">
+        <inertial>
+            <mass value="1.72423e-06" />
+            <origin xyz="-0.0126981 0.0224439 0.00196354" rpy="0 0 -1.05592" />
+            <inertia ixx="1.17026e-11" ixy="0" ixz="0" iyy="4.35433e-10" iyz="0" izz="4.42542e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.039524 0.025563 0.00075" rpy="0 0 -1.05592" />
+            <geometry>
+                <mesh filename="../meshes/Index___Coupler_EF.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="index___input_ab___native_blueprint">
+        <inertial>
+            <mass value="1.28536e-06" />
+            <origin xyz="-1.38778e-17 -0.00197555 -0.0201795" rpy="0 -0 0" />
+            <inertia ixx="1.56894e-10" ixy="0" ixz="0" iyy="1.68578e-10" iyz="-6.34276e-13" izz="1.51102e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.0345325 -0.00325 -0.0551545" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Index___Input_AB___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="index___motor_carrier_ade___native_blueprint">
+        <inertial>
+            <mass value="5.77546e-06" />
+            <origin xyz="-0.000880393 0.000872855 0.00967876" rpy="0 -0 0" />
+            <inertia ixx="1.93514e-09" ixy="1.33281e-10" ixz="-1.79988e-11" iyy="1.333e-09" iyz="7.9897e-11" izz="2.07654e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.101992 0.0209438 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Index___Motor_Carrier_ADE___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="index___output_fgh">
+        <inertial>
+            <mass value="3.57885e-06" />
+            <origin xyz="0.0208103 0.002 -0.00412138" rpy="0 1.11408 0" />
+            <inertia ixx="9.0094e-10" ixy="5.30958475696e-26" ixz="5.28309e-10" iyy="1.5715e-09" iyz="-1.63992e-12" izz="6.80101e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0184939 0.00325 -0.00878486" rpy="0 1.11408 0" />
+            <geometry>
+                <mesh filename="../meshes/Index___Output_FGH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="index___rocker_cdg">
+        <inertial>
+            <mass value="3.21064e-06" />
+            <origin xyz="0.0389136 0.00199021 0.0322912" rpy="0 0.855272 0" />
+            <inertia ixx="2.83456e-09" ixy="5.36672e-14" ixz="-8.93309e-11" iyy="2.85076e-09" iyz="8.83272000001e-13" izz="2.47665e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0229796 0.00325 -0.0452965" rpy="0 0.855272 0" />
+            <geometry>
+                <mesh filename="../meshes/Index___Rocker_CDG.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.207843_0.709804_0.415686_0.000000_0.000000">
+                <color rgba="0.207843 0.709804 0.415686 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___coupler_bc___native">
+        <inertial>
+            <mass value="1.4651e-06" />
+            <origin xyz="0.021299 -0.0052938 4.95659e-05" rpy="0 0 -0.243564" />
+            <inertia ixx="9.95622e-12" ixy="4.2448e-14" ixz="0" iyy="2.728e-10" iyz="0" izz="2.78856e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.0143532 -0.00055388 -0.0015" rpy="0 0 -0.243564" />
+            <geometry>
+                <mesh filename="../meshes/Little___Coupler_BC___Native.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___coupler_ef___native">
+        <inertial>
+            <mass value="2.26844e-06" />
+            <origin xyz="-0.0332291 4.21346e-06 -0.00593116" rpy="0 -0 0" />
+            <inertia ixx="1.54251e-11" ixy="2.46712e-13" ixz="-3.06551e-12" iyy="9.72865e-10" iyz="1.11131591344e-26" izz="9.81889e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.042897 -0.003999 -0.0075" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Little___Coupler_EF___Native.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___input_ab___native_blueprint">
+        <inertial>
+            <mass value="1.76311e-06" />
+            <origin xyz="0.0159159 0.0269931 -0.00198217" rpy="0 0 -0.532773" />
+            <inertia ixx="5.40016e-10" ixy="7.25023e-15" ixz="1.64567443953e-29" iyy="1.71819e-11" iyz="9.84942e-13" izz="5.52497e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.00252493 0.0114667 -0.0035" rpy="0 0 -0.532773" />
+            <geometry>
+                <mesh filename="../meshes/Little___Input_AB___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___motor_carrier_ade___native_blueprint">
+        <inertial>
+            <mass value="9.81116e-06" />
+            <origin xyz="0.00227189 0.00794229 0.0111357" rpy="0 -0 0" />
+            <inertia ixx="6.89004e-09" ixy="-9.0653e-10" ixz="1.1556e-10" iyy="1.97443e-09" iyz="4.95927e-10" izz="6.98422e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.014501 -0.019999 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Little___Motor_Carrier_ADE___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___output_fgh___native_blueprint">
+        <inertial>
+            <mass value="3.05495e-06" />
+            <origin xyz="0.00185298 4.37575e-05 -0.002" rpy="0 -0 0" />
+            <inertia ixx="2.06438e-09" ixy="-1.00966e-10" ixz="1.79370881235e-27" iyy="2.96827e-11" iyz="-1.56763e-12" izz="2.08592e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.003999 -0.047173 -0.0035" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Little___Output_FGH___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="little___rocker_cdg___native_blueprint">
+        <inertial>
+            <mass value="3.21591e-06" />
+            <origin xyz="0.0362599 -0.0351212 -0.00199023" rpy="0 -0 0.72055" />
+            <inertia ixx="2.81646e-09" ixy="3.27065e-10" ixz="-2.01187e-13" iyy="6.16028e-11" iyz="7.80371e-13" izz="2.86948e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0225041 -0.0316908 -0.0035" rpy="0 -0 0.72055" />
+            <geometry>
+                <mesh filename="../meshes/Little___Rocker_CDG___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.933333_0.596078_0.239216_0.000000_0.000000">
+                <color rgba="0.933333 0.596078 0.239216 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2">
+        <inertial>
+            <mass value="1.49226e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 0.002375" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_1">
+        <inertial>
+            <mass value="1.25664e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -9.64233e-20" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_2">
+        <inertial>
+            <mass value="2.51327e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -1.92847e-19" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_3">
+        <inertial>
+            <mass value="2.51327e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -1.92847e-19" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_4">
+        <inertial>
+            <mass value="2.51327e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -1.92847e-19" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_5">
+        <inertial>
+            <mass value="1.25664e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -0.0041" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_6">
+        <inertial>
+            <mass value="2.51327e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -1.92847e-19" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_7">
+        <inertial>
+            <mass value="2.57611e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 -0.0021" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_4.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_8">
+        <inertial>
+            <mass value="2.19911e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 0.0005" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_5.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m2_cyl_d2_9">
+        <inertial>
+            <mass value="1.31947e-08" />
+            <origin xyz="2.98778e-20 6.12323e-20 0.0001" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M2_CYL_D2_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="-2.05281e-20 1.26824e-19 0.000383957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_1">
+        <inertial>
+            <mass value="1.18362e-07" />
+            <origin xyz="-1.80739e-20 1.22647e-19 0.00251396" rpy="0 -0 0" />
+            <inertia ixx="1.75752e-12" ixy="0" ixz="0" iyy="1.75752e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_10">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="4.21165e-20 1.32313e-19 0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_11">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="4.03694e-20 1.26824e-19 -0.000283957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_5.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_12">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="4.21165e-20 1.32313e-19 0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_13">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="4.21165e-20 1.32313e-19 0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_14">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="-2.05281e-20 1.26824e-19 0.000283957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_15">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="-2.05281e-20 1.26824e-19 -0.00171604" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_7.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_16">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="-2.37525e-20 1.32313e-19 -0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_9.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_17">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="4.03694e-20 1.26824e-19 0.00171604" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_2">
+        <inertial>
+            <mass value="1.32499e-07" />
+            <origin xyz="-1.61434e-20 1.19361e-19 0.00716622" rpy="0 -0 0" />
+            <inertia ixx="2.66424e-12" ixy="0" ixz="0" iyy="2.66424e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_2.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_3">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="-2.37525e-20 1.32313e-19 0.00111315" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_4">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="4.03694e-20 1.26824e-19 -0.000383957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_4.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_5">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="4.03694e-20 1.26824e-19 -0.000283957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_5.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_6">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="4.21165e-20 1.32313e-19 0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_7">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="-2.05281e-20 1.26824e-19 -0.00171604" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_7.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_8">
+        <inertial>
+            <mass value="1.04225e-07" />
+            <origin xyz="-2.05281e-20 1.26824e-19 0.000283957" rpy="0 -0 0" />
+            <inertia ixx="1.08438e-12" ixy="0" ixz="0" iyy="1.08438e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_8.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_low_head_screw_9">
+        <inertial>
+            <mass value="9.00875e-08" />
+            <origin xyz="4.21165e-20 1.32313e-19 0.000886847" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_LOW_HEAD_SCREW_6.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_thin_nut___thumb_base_pitch">
+        <inertial>
+            <mass value="3.44316e-08" />
+            <origin xyz="0.0026 -0.002 0.0058" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0.065 -0.013 -0.0077" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_thin_nut___Thumb_Base_Pitch.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_thin_nut___thumb_carrier_yaw">
+        <inertial>
+            <mass value="3.44316e-08" />
+            <origin xyz="-1.38778e-17 1.38778e-17 -0.0009" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0471754 -0.035619 0.016" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_thin_nut___Thumb_Carrier_Yaw.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3_thin_nut___thumb_h">
+        <inertial>
+            <mass value="3.44316e-08" />
+            <origin xyz="-2.08167e-17 -0.0009 -4.21368e-19" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0.052 0.0037 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3_thin_nut___Thumb_H.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3x10_low_head___thumb_base_pitch">
+        <inertial>
+            <mass value="1.13873e-07" />
+            <origin xyz="-0.0562391 0.011 0.0135" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1.68414e-12" iyz="0" izz="1.68414e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3x10_low_head___Thumb_Base_Pitch.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3x10_low_head___thumb_carrier_yaw">
+        <inertial>
+            <mass value="1.13873e-07" />
+            <origin xyz="-0.0471754 0.035619 -0.0107391" rpy="0 -0 0" />
+            <inertia ixx="1.68414e-12" ixy="0" ixz="0" iyy="1.68414e-12" iyz="0" izz="1e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3x10_low_head___Thumb_Carrier_Yaw.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="m3x10_low_head___thumb_h">
+        <inertial>
+            <mass value="1.13873e-07" />
+            <origin xyz="6.93889e-18 -0.00273906 -3.19222e-20" rpy="0 -0 0" />
+            <inertia ixx="1.68414e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.68414e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0.052 -0.0037 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/M3x10_low_head___Thumb_H.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.600000_0.631373_0.670588_0.000000_0.000000">
+                <color rgba="0.6 0.631373 0.670588 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___coupler_bc">
+        <inertial>
+            <mass value="2.4137e-06" />
+            <origin xyz="0.0150578 0.00196991 -0.0334824" rpy="3.14159 -1.14817 3.14159" />
+            <inertia ixx="1.63108e-11" ixy="0" ixz="0" iyy="1.18072e-09" iyz="0" izz="1.17084e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0393849 0.0035 0.00240507" rpy="3.14159 -1.14817 3.14159" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Coupler_BC.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___coupler_ef">
+        <inertial>
+            <mass value="2.62221e-06" />
+            <origin xyz="0.0334329 -0.0216267 0.00197603" rpy="0 0 -0.574171" />
+            <inertia ixx="1.769e-11" ixy="0" ixz="0" iyy="1.49516e-09" iyz="0" izz="1.50586e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0106755 -0.00788994 0.00075" rpy="0 0 -0.574171" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Coupler_EF.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___input_ab___native_blueprint">
+        <inertial>
+            <mass value="1.53875e-06" />
+            <origin xyz="0 -0.00202043 -0.0261923" rpy="0 -0 0" />
+            <inertia ixx="3.22973e-10" ixy="0" ixz="0" iyy="3.3508e-10" iyz="8.23266e-13" izz="1.62084e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0442811 -0.00325 -0.0665293" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Input_AB___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___motor_carrier_ade___native_blueprint">
+        <inertial>
+            <mass value="1.03129e-05" />
+            <origin xyz="0.00278336 0.0111244 0.0110365" rpy="0 -0 0" />
+            <inertia ixx="9.10522e-09" ixy="-1.24429e-09" ixz="1.26417e-10" iyy="2.03729e-09" iyz="5.9209e-10" izz="9.2482e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0.101992 0.0209438 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Motor_Carrier_ADE___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___output_fgh">
+        <inertial>
+            <mass value="2.65119e-06" />
+            <origin xyz="-0.000192851 -0.002 -0.017645" rpy="0 0.809087 0" />
+            <inertia ixx="1.0144e-09" ixy="-5.64747246033e-26" ixz="4.64846e-10" iyy="1.25574e-09" iyz="6.58983000001e-13" izz="2.48412e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0.0568682 -0.00075 0.00649455" rpy="0 0.809087 0" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Output_FGH.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="middle___rocker_cdg">
+        <inertial>
+            <mass value="3.24426e-06" />
+            <origin xyz="0.0369842 -0.00197093 0.034048" rpy="0 0.682424 0" />
+            <inertia ixx="2.75647e-09" ixy="2.76834999998e-14" ixz="-6.39892e-10" iyy="2.93204e-09" iyz="5.81793e-13" izz="1.84223e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.0480068 -0.00075 0.0234993" rpy="0 0.682424 0" />
+            <geometry>
+                <mesh filename="../meshes/Middle___Rocker_CDG.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.196078_0.560784_0.819608_0.000000_0.000000">
+                <color rgba="0.196078 0.560784 0.819608 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="motor___dc15__1__1" />
+    <link name="motor___dc15__1__2" />
+    <link name="motor___dc15__1__3" />
+    <link name="phs_1_7x20_5_dc10">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_1">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_10">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_11">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_12">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_13">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_14">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_15">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_16">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_17">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_18">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_19">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_2">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_20">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_21">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_22">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_23">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_24">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_25">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_26">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_27">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_28">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_29">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_3">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_30">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_31">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_4">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_5">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_6">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_7">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_8">
+        <inertial>
+            <mass value="4.03885e-08" />
+            <origin xyz="-2.08555e-18 -0.00924728 -4.93847e-18" rpy="0 -0 0" />
+            <inertia ixx="1.95687e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1.95687e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10_1.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.615686_0.811765_0.929412_0.000000_0.000000">
+                <color rgba="0.615686 0.811765 0.929412 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="phs_1_7x20_5_dc10_9">
+        <inertial>
+            <mass value="1.83233e-05" />
+            <origin xyz="2.61995e-20 -0.0184203 1.70737e-36" rpy="0 -0 0" />
+            <inertia ixx="3.07941e-11" ixy="0" ixz="0" iyy="9.06335e-12" iyz="0" izz="3.07941e-11" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/PHS_1_7X20_5_DC10.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+                <color rgba="0.980392 0.713726 0.00392157 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___coupler_bc___native_blueprint">
+        <inertial>
+            <mass value="1.12033e-06" />
+            <origin xyz="-0.0151509 -0.00654342 -0.00193518" rpy="0 -0 0.407687" />
+            <inertia ixx="7.68579e-12" ixy="0" ixz="0" iyy="1.26671e-10" iyz="0" izz="1.31379e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.0323873 -0.0183446 -0.0035" rpy="0 -0 0.407687" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Coupler_BC___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___coupler_ef___native_blueprint">
+        <inertial>
+            <mass value="2.48749e-06" />
+            <origin xyz="0.037713 -2.30978e-15 -0.00197473" rpy="0 -0 0" />
+            <inertia ixx="1.67918e-11" ixy="0" ixz="0" iyy="1.27899e-09" iyz="0" izz="1.28915e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.00399921 -0.004 -0.0035" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Coupler_EF___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___input_ab___native_blueprint">
+        <inertial>
+            <mass value="1.23758e-06" />
+            <origin xyz="1.11739e-11 0.019012 -0.0019746" rpy="0 -0 0" />
+            <inertia ixx="1.33839e-10" ixy="0" ixz="0" iyy="1.49031e-11" iyz="5.97579e-13" izz="1.45443e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.00799939 0.005656 -0.0035" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Input_AB___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___motor_carrier_ade___native_blueprint">
+        <inertial>
+            <mass value="5.82936e-06" />
+            <origin xyz="-0.000992452 0.00117699 0.00964288" rpy="0 -0 0" />
+            <inertia ixx="1.99575e-09" ixy="1.54569e-10" ixz="-2.05052e-11" iyy="1.34209e-09" iyz="8.72435e-11" izz="2.14383e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.0145 -0.02 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Motor_Carrier_ADE___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___output_fgh___native_blueprint">
+        <inertial>
+            <mass value="3.45108e-06" />
+            <origin xyz="0.0107337 -0.0104189 0.002" rpy="0 -0 0" />
+            <inertia ixx="1.0996e-09" ixy="-5.21152e-10" ixz="1.59471032307e-26" iyy="4.06494e-10" iyz="1.4916e-12" izz="1.4969e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.004 -0.0450797 0.0005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Output_FGH___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="ring___rocker_cdg___native_blueprint">
+        <inertial>
+            <mass value="3.85032e-06" />
+            <origin xyz="0.000445176 -0.0605219 0.00199184" rpy="0 -0 0" />
+            <inertia ixx="4.85512e-09" ixy="5.10306e-11" ixz="2.1825e-14" iyy="2.66752e-11" iyz="-9.7985e-13" izz="4.87153e-09" />
+        </inertial>
+        <visual>
+            <origin xyz="-0.004 -0.0839851 0.0005" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/Ring___Rocker_CDG___Native_Blueprint.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.650980_0.419608_0.827451_0.000000_0.000000">
+                <color rgba="0.65098 0.419608 0.827451 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="root" />
+    <link name="thumb_shaft_single_eyes_m3">
+        <inertial>
+            <mass value="1.53632e-06" />
+            <origin xyz="0.00345051 0.0132713 0.00359697" rpy="0 -0 0" />
+            <inertia ixx="1.2238e-10" ixy="-6.69012e-11" ixz="-1.00285e-11" iyy="9.93343e-11" iyz="-1.92211e-11" izz="2.01537e-10" />
+        </inertial>
+        <visual>
+            <origin xyz="0.064137 -0.0164734 0.017" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/THUMB_SHAFT_SINGLE_EYES_M3.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.850980_0.356863_0.356863_0.000000_0.000000">
+                <color rgba="0.85098 0.356863 0.356863 1" />
+            </material>
+        </visual>
+    </link>
+    <link name="掌板_共同安装孔基准">
+        <inertial>
+            <mass value="1e-08" />
+            <origin xyz="0 0 0" rpy="0 -0 0" />
+            <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+        </inertial>
+    </link>
+    <joint name="12_m3螺丝固定至红色载架_fastened_joint" type="fixed">
+        <origin xyz="0.0471754 -0.035619 0.012" rpy="-1.38778e-16 5.68989e-16 1.0044e-15" />
+        <axis xyz="0 0 1" />
+        <parent link="01_servo_carrier_double_ear_m3" />
+        <child link="m3x10_low_head___thumb_carrier_yaw" />
+    </joint>
+    <joint name="thumb_carrier_yaw" type="revolute">
+        <origin xyz="0.0169616 0.0191456 0.005" rpy="-6.21272e-16 -6.15767e-16 0.512923" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="thumb_shaft_single_eyes_m3" />
+        <child link="01_servo_carrier_double_ear_m3" />
+        <limit effort="1" velocity="1" lower="-0.0106762" upper="0.600189" />
+    </joint>
+    <joint name="thumb_base_pitch" type="revolute">
+        <origin xyz="-0.0575 0.011 0.0135" rpy="0.169149 0.219373 2.23618" />
+        <axis xyz="0.602567 0.798068 -0" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="thumb_shaft_single_eyes_m3" />
+        <limit effort="1" velocity="1" lower="-0.799778" upper="0.24742" />
+    </joint>
+    <joint name="c04_轴销固定至掌板_fastened_joint" type="fixed">
+        <origin xyz="0 0 0" rpy="0 -0 0" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="m3x10_low_head___thumb_base_pitch" />
+    </joint>
+    <joint name="fastened_1" type="fixed">
+        <origin xyz="0.0245296 0.0416018 -0.002" rpy="-3.14159 3.34127e-15 -2.10355" />
+        <axis xyz="0 0 1" />
+        <parent link="little___input_ab___native_blueprint" />
+        <child link="m2_cyl_d2_1" />
+    </joint>
+    <joint name="fastened_11" type="fixed">
+        <origin xyz="-2.77556e-17 0.0037 -2.77556e-17" rpy="3.14159 0.172664 3.14159" />
+        <axis xyz="-0 -1 -0" />
+        <parent link="doglove_thumb_distal_m3" />
+        <child link="m3x10_low_head___thumb_h" />
+    </joint>
+    <joint name="fastened_12" type="fixed">
+        <origin xyz="0 -0.0037 -2.77556e-17" rpy="3.14159 0.172664 3.14159" />
+        <axis xyz="0 -1 0" />
+        <parent link="doglove_thumb_distal_m3" />
+        <child link="m3_thin_nut___thumb_h" />
+    </joint>
+    <joint name="fastened_1_1" type="fixed">
+        <origin xyz="1.38778e-17 -0.0061 -0.028395" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="index___input_ab___native_blueprint" />
+        <child link="m2_cyl_d2_5" />
+    </joint>
+    <joint name="fastened_1_2" type="fixed">
+        <origin xyz="1.40396e-11 0.026404 -0.002" rpy="3.14159 9.12452e-16 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___input_ab___native_blueprint" />
+        <child link="m2_cyl_d2_9" />
+    </joint>
+    <joint name="fastened_1_3" type="fixed">
+        <origin xyz="-3.46945e-18 -0.00075 -3.46945e-18" rpy="0 -1.5708 4.71239" />
+        <axis xyz="0 0 1" />
+        <parent link="middle_rotating_servo_horn" />
+        <child link="m2_cyl_d2" />
+    </joint>
+    <joint name="fastened_1_4" type="fixed">
+        <origin xyz="-0.065 0.013 0.0077" rpy="0 -0 0" />
+        <axis xyz="0 0 -1" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="m3_thin_nut___thumb_base_pitch" />
+    </joint>
+    <joint name="fastened_2" type="fixed">
+        <origin xyz="1.38778e-17 -4.51028e-17 -0.004" rpy="-6.93889e-17 2.77556e-17 -3.14159" />
+        <axis xyz="0 0 -1" />
+        <parent link="01_servo_carrier_double_ear_m3" />
+        <child link="m3_thin_nut___thumb_carrier_yaw" />
+    </joint>
+    <joint name="fastened_2_1" type="fixed">
+        <origin xyz="-3.46945e-18 0 0" rpy="-3.14159 3.17132e-15 -2.10357" />
+        <axis xyz="0 0 1" />
+        <parent link="little___input_ab___native_blueprint" />
+        <child link="m3_low_head_screw_8" />
+    </joint>
+    <joint name="fastened_2_2" type="fixed">
+        <origin xyz="0 -0.002 0" rpy="0 -1.5708 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="index___input_ab___native_blueprint" />
+        <child link="m2_cyl_d2_7" />
+    </joint>
+    <joint name="fastened_2_3" type="fixed">
+        <origin xyz="1.38778e-17 0 -0.00202" rpy="3.14159 -1.90733e-15 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___input_ab___native_blueprint" />
+        <child link="m3_low_head_screw_16" />
+    </joint>
+    <joint name="fastened_2_4" type="fixed">
+        <origin xyz="0.0301155 0.004 -0.0669648" rpy="-1.5708 -1.14817 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___coupler_bc" />
+        <child link="m3_low_head_screw_2" />
+    </joint>
+    <joint name="fastened_3" type="fixed">
+        <origin xyz="0.0160377 -0.0182653 -0.002" rpy="-1.3831e-16 1.73148e-16 -0.850246" />
+        <axis xyz="0 0 1" />
+        <parent link="little___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_7" />
+    </joint>
+    <joint name="fastened_3_1" type="fixed">
+        <origin xyz="6.93889e-18 6.93889e-18 -1.38778e-17" rpy="1.5708 -1.49346 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="index___coupler_bc" />
+        <child link="m2_cyl_d2_6" />
+    </joint>
+    <joint name="fastened_3_2" type="fixed">
+        <origin xyz="-2.06085e-15 -0.028299 0.00198" rpy="1.82873e-15 1.80703e-15 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_12" />
+    </joint>
+    <joint name="fastened_3_3" type="fixed">
+        <origin xyz="0 -8.67362e-19 1.38778e-17" rpy="-1.5708 -1.14817 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___coupler_bc" />
+        <child link="m3_low_head_screw_1" />
+    </joint>
+    <joint name="fastened_4" type="fixed">
+        <origin xyz="0 3.46945e-18 -0.002" rpy="-1.3831e-16 1.73148e-16 -0.850246" />
+        <axis xyz="0 0 1" />
+        <parent link="little___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_6" />
+    </joint>
+    <joint name="fastened_4_1" type="fixed">
+        <origin xyz="0.00619676 6.93889e-18 -0.0355317" rpy="0.172664 -1.249e-15 -1.5708" />
+        <axis xyz="1 0 0" />
+        <parent link="doglove_thumb_distal_m3" />
+        <child link="doglove_lra_holder_2" />
+    </joint>
+    <joint name="fastened_4_2" type="fixed">
+        <origin xyz="-1.38778e-17 -6.93889e-18 -1.12757e-17" rpy="-1.5708 0.715525 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="index___rocker_cdg" />
+        <child link="m2_cyl_d2_4" />
+    </joint>
+    <joint name="fastened_4_3" type="fixed">
+        <origin xyz="0 0 0" rpy="1.88042e-15 1.86618e-15 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_14" />
+    </joint>
+    <joint name="fastened_4_4" type="fixed">
+        <origin xyz="0 0 -5.20417e-18" rpy="-1.5708 0.888373 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___rocker_cdg" />
+        <child link="m3_low_head_screw_3" />
+    </joint>
+    <joint name="fastened_5" type="fixed">
+        <origin xyz="0.0734887 -0.0678198 -6.93889e-18" rpy="-1.3831e-16 1.73148e-16 -0.850246" />
+        <axis xyz="0 0 1" />
+        <parent link="little___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_11" />
+    </joint>
+    <joint name="fastened_5_1" type="fixed">
+        <origin xyz="6.07153e-18 -2.77556e-17 6.93889e-18" rpy="1.34471e-15 6.03107e-16 0.514872" />
+        <axis xyz="0 0 1" />
+        <parent link="index___coupler_ef" />
+        <child link="m2_cyl_d2_8" />
+    </joint>
+    <joint name="fastened_5_2" type="fixed">
+        <origin xyz="0.00113954 -0.119995 0.002" rpy="1.82873e-15 1.80703e-15 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___rocker_cdg___native_blueprint" />
+        <child link="m3_low_head_screw_15" />
+    </joint>
+    <joint name="fastened_5_3" type="fixed">
+        <origin xyz="1.38778e-17 5.20417e-18 1.73472e-18" rpy="3.14159 9.48178e-16 0.996625" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___coupler_ef" />
+        <child link="m3_low_head_screw_5" />
+    </joint>
+    <joint name="fastened_6" type="fixed">
+        <origin xyz="-2.77556e-17 3.46945e-18 -0.00602" rpy="1.92897e-16 5.92615e-16 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="little___coupler_ef___native" />
+        <child link="m3_low_head_screw_10" />
+    </joint>
+    <joint name="fastened_6_1" type="fixed">
+        <origin xyz="2.77556e-17 -6.93889e-18 -1.38778e-17" rpy="-1.5708 0.45672 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="index___output_fgh" />
+        <child link="m2_cyl_d2_3" />
+    </joint>
+    <joint name="fastened_6_2" type="fixed">
+        <origin xyz="1.38778e-17 -3.46945e-18 -0.002" rpy="8.71224e-17 -7.80356e-17 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___coupler_ef___native_blueprint" />
+        <child link="m3_low_head_screw_13" />
+    </joint>
+    <joint name="fastened_6_3" type="fixed">
+        <origin xyz="0 2.60209e-18 0" rpy="-1.5708 0.761709 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___output_fgh" />
+        <child link="m3_low_head_screw_4" />
+    </joint>
+    <joint name="fastened_7" type="fixed">
+        <origin xyz="-0.06757 3.46945e-18 -0.00602" rpy="1.92897e-16 5.92615e-16 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="little___coupler_ef___native" />
+        <child link="m3_low_head_screw_9" />
+    </joint>
+    <joint name="fastened_7_1" type="fixed">
+        <origin xyz="0.0405358 0.004 0.019918" rpy="-1.5708 0.45672 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="index___output_fgh" />
+        <child link="m2_cyl_d2_2" />
+    </joint>
+    <joint name="fastened_7_2" type="fixed">
+        <origin xyz="0.075426 -4.61783e-15 -0.002" rpy="8.71224e-17 -7.80356e-17 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___coupler_ef___native_blueprint" />
+        <child link="m3_low_head_screw_17" />
+    </joint>
+    <joint name="fastened_7_3" type="fixed">
+        <origin xyz="0.0131337 -0.004 0.0125257" rpy="1.5708 0.809087 1.28692e-15" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___output_fgh" />
+        <child link="m3_low_head_screw" />
+    </joint>
+    <joint name="fastened_8" type="fixed">
+        <origin xyz="-2.77556e-17 -6.93889e-18 -0.036068" rpy="-9.26758e-17 1.11154e-16 1.5708" />
+        <axis xyz="1 0 0" />
+        <parent link="doglove_little_distal_m3" />
+        <child link="doglove_lra_holder_1" />
+    </joint>
+    <joint name="fastened_8_1" type="fixed">
+        <origin xyz="-2.77556e-17 6.93889e-18 -0.036068" rpy="3.26929e-16 -9.7474e-16 -1.5708" />
+        <axis xyz="1 0 0" />
+        <parent link="doglove_index_distal_m3" />
+        <child link="doglove_lra_holder_3" />
+    </joint>
+    <joint name="fastened_8_2" type="fixed">
+        <origin xyz="-2.77556e-17 0 -0.036068" rpy="-2.37325e-15 -8.72949e-15 1.5708" />
+        <axis xyz="1 0 0" />
+        <parent link="doglove_ring_distal_m3" />
+        <child link="doglove_lra_holder_4" />
+    </joint>
+    <joint name="fastened_8_3" type="fixed">
+        <origin xyz="2.77556e-17 8.67362e-19 -0.036068" rpy="6.87733e-17 7.38377e-16 1.5708" />
+        <axis xyz="1 0 0" />
+        <parent link="doglove_middle_distal_m3" />
+        <child link="doglove_lra_holder" />
+    </joint>
+    <joint name="fastened_9" type="fixed">
+        <origin xyz="0.0174885 -0.0080911 -0.0025" rpy="3.6143e-17 2.24636e-17 1.73472e-17" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___motor_carrier_ade___native_blueprint" />
+        <child link="finger___middle__1_" />
+    </joint>
+    <joint name="fixed_node_to_root_joint" type="fixed">
+        <origin xyz="0 0 0" rpy="0 -0 0" />
+        <axis xyz="0 0 1" />
+        <parent link="root" />
+        <child link="c00_palm_c01_integrated" />
+    </joint>
+    <joint name="little_motor" type="continuous">
+        <origin xyz="0.0245296 0.0416018 -0.004" rpy="1.5708 2.78111e-14 2.19646" />
+        <axis xyz="-0 1 -0" />
+        <parent link="little___input_ab___native_blueprint" />
+        <child link="dc15_a01_horn_dummy_1" />
+    </joint>
+    <joint name="index_motor" type="continuous">
+        <origin xyz="2.08167e-17 -0.004 -0.028395" rpy="0 1.5708 -3.55935e-16" />
+        <axis xyz="0 1 0" />
+        <parent link="index___input_ab___native_blueprint" />
+        <child link="dc15_a01_horn_dummy_2" />
+    </joint>
+    <joint name="ring_motor" type="continuous">
+        <origin xyz="1.40396e-11 0.026404 -0.004" rpy="1.5708 1.55431e-15 -2.06968" />
+        <axis xyz="-0 1 -0" />
+        <parent link="ring___input_ab___native_blueprint" />
+        <child link="dc15_a01_horn_dummy_3" />
+    </joint>
+    <joint name="middle_motor" type="continuous">
+        <origin xyz="-1.06252e-17 -0.004 -0.038953" rpy="-3.14159 0.801548 -3.14159" />
+        <axis xyz="-0 1 -0" />
+        <parent link="middle___input_ab___native_blueprint" />
+        <child link="dc15_a01_horn_dummy" />
+    </joint>
+    <joint name="joint_b___input_to_bc" type="continuous">
+        <origin xyz="0.0425994 -0.0105859 0.002" rpy="-3.14159 -4.47406e-15 -0.243564" />
+        <axis xyz="0 0 1" />
+        <parent link="little___coupler_bc___native" />
+        <child link="little___input_ab___native_blueprint" />
+    </joint>
+    <joint name="joint_c___bc_to_rocker_2" type="continuous">
+        <origin xyz="0.0160799 0.004 0.0139764" rpy="-3.14159 0.855272 4.69417e-14" />
+        <axis xyz="0 1 0" />
+        <parent link="index___rocker_cdg" />
+        <child link="index___coupler_bc" />
+    </joint>
+    <joint name="joint_c___bc_to_rocker_3" type="continuous">
+        <origin xyz="-2.04697e-15 -0.028299 0.004" rpy="-3.14159 1.89516e-17 -4.41314e-14" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___rocker_cdg___native_blueprint" />
+        <child link="ring___coupler_bc___native_blueprint" />
+    </joint>
+    <joint name="joint_c___bc_to_rocker_4" type="continuous">
+        <origin xyz="0.0207631 0.0031 0.025549" rpy="3.14159 0.888373 3.14159" />
+        <axis xyz="0 1 0" />
+        <parent link="middle___rocker_cdg" />
+        <child link="middle___coupler_bc" />
+    </joint>
+    <joint name="joint_d___carrier_to_rocker" type="revolute">
+        <origin xyz="0.014491 0.071349 0.004278" rpy="-1.5708 5.55112e-17 1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="little___motor_carrier_ade___native_blueprint" />
+        <child link="little___rocker_cdg___native_blueprint" />
+        <limit effort="1" velocity="1" lower="-0.184734" upper="1.31276" />
+    </joint>
+    <joint name="joint_d___carrier_to_rocker_5" type="revolute">
+        <origin xyz="0.0145 0.080349 0.004279" rpy="-1.21013e-15 7.70316e-16 1.5708" />
+        <axis xyz="0 1 0" />
+        <parent link="middle___motor_carrier_ade___native_blueprint" />
+        <child link="middle___rocker_cdg" />
+        <limit effort="1" velocity="1" lower="0" upper="1.23744" />
+    </joint>
+    <joint name="joint_e___carrier_to_ef" type="revolute">
+        <origin xyz="0.014491 0.078237 0.003032" rpy="-1.5708 0.396646 -1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="little___motor_carrier_ade___native_blueprint" />
+        <child link="little___coupler_ef___native" />
+        <limit effort="1" velocity="1" lower="-0.207238" upper="1.42988" />
+    </joint>
+    <joint name="joint_e___carrier_to_ef_1" type="revolute">
+        <origin xyz="-0.0115 0.031312 0.005" rpy="0 1.5708 -7.1655e-16" />
+        <axis xyz="0 0 -1" />
+        <parent link="index___motor_carrier_ade___native_blueprint" />
+        <child link="index___coupler_ef" />
+        <limit effort="1" velocity="1" lower="0" upper="1.42244" />
+    </joint>
+    <joint name="joint_e___carrier_to_ef_2" type="revolute">
+        <origin xyz="-0.0115 0.033337 0.004689" rpy="-1.5708 -0.413606 1.5708" />
+        <axis xyz="-0 -0 1" />
+        <parent link="ring___motor_carrier_ade___native_blueprint" />
+        <child link="ring___coupler_ef___native_blueprint" />
+        <limit effort="1" velocity="1" lower="-3.6868e-05" upper="1.22867" />
+    </joint>
+    <joint name="joint_e___carrier_to_ef_3" type="revolute">
+        <origin xyz="0.0103 0.087091 0.006161" rpy="-1.5708 9.99201e-16 1.5708" />
+        <axis xyz="0 0 -1" />
+        <parent link="middle___motor_carrier_ade___native_blueprint" />
+        <child link="middle___coupler_ef" />
+        <limit effort="1" velocity="1" lower="-1.28976" upper="4.22217e-05" />
+    </joint>
+    <joint name="joint_f___ef_to_output_2" type="continuous">
+        <origin xyz="-0.0253963 0.0448877 0" rpy="-1.5708 3.44169e-15 2.08567" />
+        <axis xyz="0 -1 0" />
+        <parent link="index___coupler_ef" />
+        <child link="index___output_fgh" />
+    </joint>
+    <joint name="joint_f___ef_to_output_3" type="revolute">
+        <origin xyz="0.075426 -4.47212e-15 -3.46945e-18" rpy="-8.79371e-17 -1.81595e-16 1.1226" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="ring___coupler_ef___native_blueprint" />
+        <child link="ring___output_fgh___native_blueprint" />
+        <limit effort="1" velocity="1" lower="-0.343472" upper="2.58868" />
+    </joint>
+    <joint name="motor___case_mount" type="fixed">
+        <origin xyz="0.0115 0.015 0.025" rpy="0 1.5708 4.94067e-17" />
+        <axis xyz="0 0 1" />
+        <parent link="middle___motor_carrier_ade___native_blueprint" />
+        <child link="dc15_a01_case_f_dummy" />
+    </joint>
+    <joint name="motor___rigid_group_fastened_joint" type="fixed">
+        <origin xyz="-0.011934 0.0622643 0.0281054" rpy="0 1.5708 1.08685e-14" />
+        <axis xyz="0 0 1" />
+        <parent link="little___motor_carrier_ade___native_blueprint" />
+        <child link="motor___dc15__1__1" />
+    </joint>
+    <joint name="motor___rigid_group_fastened_joint_1" type="fixed">
+        <origin xyz="0.011935 0.0622643 0.00589357" rpy="0 -1.5708 -2.3824e-18" />
+        <axis xyz="0 0 1" />
+        <parent link="index___motor_carrier_ade___native_blueprint" />
+        <child link="motor___dc15__1__2" />
+    </joint>
+    <joint name="motor___rigid_group_fastened_joint_2" type="fixed">
+        <origin xyz="0.011935 0.0622643 0.00589357" rpy="0 -1.5708 8.93383e-16" />
+        <axis xyz="0 0 1" />
+        <parent link="ring___motor_carrier_ade___native_blueprint" />
+        <child link="motor___dc15__1__3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint" type="fixed">
+        <origin xyz="3.46945e-18 7.63278e-17 0.0049" rpy="1.5708 -1.62093e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_f_dummy_1" />
+        <child link="bts2_m2_6x8_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_1" type="fixed">
+        <origin xyz="-0.0133 4.71845e-16 -0.0274" rpy="-2.47767e-32 -1.57772e-30 7.88861e-31" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_8" />
+        <child link="phs_1_7x20_5_dc10_10" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_10" type="fixed">
+        <origin xyz="0.0084 -0.002 -0.0045" rpy="1.5708 -2.43507e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_15" />
+        <child link="dc15_a01_case_m_dummy_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_11" type="fixed">
+        <origin xyz="-0.0084 0.0045 0.002" rpy="1.5708 -1.62093e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_m_dummy_1" />
+        <child link="phs_1_7x20_5_dc10_9" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_12" type="fixed">
+        <origin xyz="-0.0035 -2.22045e-16 0.0274" rpy="-2.47767e-32 -1.57772e-30 7.88861e-31" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_12" />
+        <child link="phs_1_7x20_5_dc10_15" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_13" type="fixed">
+        <origin xyz="-0.0084 -0.0215 0.0194" rpy="1.5708 -2.43507e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_11" />
+        <child link="dc15_a01_case_b_dummy_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_14" type="fixed">
+        <origin xyz="-0.009 -0.0104 -0.0077" rpy="0 -1.5708 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="b3b_eh_3" />
+        <child link="dc15_a01_case_f_dummy_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_15" type="fixed">
+        <origin xyz="0.0135 -0.0124 -0.0161" rpy="0 -1.5708 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="b3b_eh_2" />
+        <child link="phs_1_7x20_5_dc10_14" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_16" type="fixed">
+        <origin xyz="-2.42861e-17 -6.93889e-17 0.0049" rpy="1.5708 9.6057e-15 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_f_dummy_2" />
+        <child link="bts2_m2_6x8_5" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_17" type="fixed">
+        <origin xyz="-0.0133 -1.17961e-16 -0.0274" rpy="-6.48237e-32 3.15544e-30 -1.02274e-61" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_22" />
+        <child link="phs_1_7x20_5_dc10_20" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_18" type="fixed">
+        <origin xyz="0.0084 0.0029 -0.0045" rpy="-6.48237e-32 3.15544e-30 -1.02274e-61" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_19" />
+        <child link="bts2_m2_6x8_4" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_19" type="fixed">
+        <origin xyz="0.0084 -0.0029 0.0045" rpy="-6.48237e-32 3.15544e-30 -1.02274e-61" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="bts2_m2_6x8_5" />
+        <child link="phs_1_7x20_5_dc10_22" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_2" type="fixed">
+        <origin xyz="0.0084 0.0029 -0.0045" rpy="-2.47767e-32 -1.57772e-30 7.88861e-31" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_14" />
+        <child link="bts2_m2_6x8_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_20" type="fixed">
+        <origin xyz="0.0115533 -0.0177 -0.00260967" rpy="5.56164e-15 -0.929863 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_horn_dummy_2" />
+        <child link="b3b_eh_4" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_21" type="fixed">
+        <origin xyz="-0.0161 -0.0124 0.0104" rpy="0 1.5708 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_18" />
+        <child link="b3b_eh_5" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_22" type="fixed">
+        <origin xyz="0.018333 -0.0053 -0.0105271" rpy="5.97898e-16 -0.640934 -4.56394e-15" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_horn_dummy_2" />
+        <child link="phs_1_7x20_5_dc10_16" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_23" type="fixed">
+        <origin xyz="1.12063e-15 -1.38778e-16 -0.0239" rpy="-6.48237e-32 3.15544e-30 -1.02274e-61" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_23" />
+        <child link="phs_1_7x20_5_dc10_18" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_24" type="fixed">
+        <origin xyz="3.1225e-17 0.0075 0.0019" rpy="-3.14159 8.31422e-15 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_b_dummy_2" />
+        <child link="dc15_a01_led_cap2_dummy_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_25" type="fixed">
+        <origin xyz="-0.0049 -0.0304 -0.0196" rpy="-1.5708 -1.41499e-15 -4.59864e-14" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_led_cap2_dummy_2" />
+        <child link="phs_1_7x20_5_dc10_17" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_26" type="fixed">
+        <origin xyz="0.0084 -0.002 -0.0045" rpy="1.5708 4.52844e-14 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_21" />
+        <child link="dc15_a01_case_m_dummy_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_27" type="fixed">
+        <origin xyz="-0.0084 0.0045 0.002" rpy="1.5708 9.6057e-15 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_m_dummy_2" />
+        <child link="phs_1_7x20_5_dc10_23" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_28" type="fixed">
+        <origin xyz="-0.0035 -6.93889e-18 0.0274" rpy="-6.48237e-32 3.15544e-30 -1.02274e-61" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_17" />
+        <child link="phs_1_7x20_5_dc10_21" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_29" type="fixed">
+        <origin xyz="-0.0084 -0.0215 0.0194" rpy="1.5708 4.52844e-14 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_16" />
+        <child link="dc15_a01_case_b_dummy_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_3" type="fixed">
+        <origin xyz="0.0084 -0.0029 0.0045" rpy="-2.47767e-32 -1.57772e-30 7.88861e-31" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="bts2_m2_6x8_2" />
+        <child link="phs_1_7x20_5_dc10_8" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_30" type="fixed">
+        <origin xyz="-0.009 -0.0104 -0.0077" rpy="0 -1.5708 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="b3b_eh_5" />
+        <child link="dc15_a01_case_f_dummy_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_31" type="fixed">
+        <origin xyz="0.0135 -0.0124 -0.0161" rpy="0 -1.5708 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="b3b_eh_4" />
+        <child link="phs_1_7x20_5_dc10_19" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_32" type="fixed">
+        <origin xyz="3.1225e-17 1.80411e-16 0.0049" rpy="1.5708 -1.04361e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_f_dummy_3" />
+        <child link="bts2_m2_6x8_6" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_33" type="fixed">
+        <origin xyz="-0.0133 -1.08247e-15 -0.0274" rpy="6.19392e-30 -1.57772e-30 -4.88614e-60" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_31" />
+        <child link="phs_1_7x20_5_dc10_24" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_34" type="fixed">
+        <origin xyz="0.0084 0.0029 -0.0045" rpy="6.19392e-30 -1.57772e-30 -4.88614e-60" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_25" />
+        <child link="bts2_m2_6x8_7" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_35" type="fixed">
+        <origin xyz="0.0084 -0.0029 0.0045" rpy="6.19392e-30 -1.57772e-30 -4.88614e-60" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="bts2_m2_6x8_6" />
+        <child link="phs_1_7x20_5_dc10_31" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_36" type="fixed">
+        <origin xyz="-0.00894822 -0.0179 0.00776011" rpy="3.14159 1.42212 -5.78965e-13" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_horn_dummy_3" />
+        <child link="b3b_eh_6" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_37" type="fixed">
+        <origin xyz="-0.0161 -0.0124 0.0104" rpy="0 1.5708 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_29" />
+        <child link="b3b_eh_7" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_38" type="fixed">
+        <origin xyz="-0.011181 -0.0055 0.0179417" rpy="-3.14159 0.148677 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_horn_dummy_3" />
+        <child link="phs_1_7x20_5_dc10_28" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_39" type="fixed">
+        <origin xyz="-1.89085e-16 -1.0443e-15 -0.0239" rpy="6.19392e-30 -1.57772e-30 -4.88614e-60" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_26" />
+        <child link="phs_1_7x20_5_dc10_29" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_4" type="fixed">
+        <origin xyz="-0.00894822 -0.0177 0.00776011" rpy="3.14159 1.42212 -1.55166e-13" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_horn_dummy_1" />
+        <child link="b3b_eh_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_40" type="fixed">
+        <origin xyz="-1.04083e-17 0.0075 0.0019" rpy="3.14159 -1.11022e-14 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_b_dummy_3" />
+        <child link="dc15_a01_led_cap2_dummy_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_41" type="fixed">
+        <origin xyz="-0.0049 -0.0304 -0.0196" rpy="-1.5708 -6.66134e-16 8.5227e-15" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_led_cap2_dummy_3" />
+        <child link="phs_1_7x20_5_dc10_27" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_42" type="fixed">
+        <origin xyz="0.0084 -0.002 -0.0045" rpy="1.5708 -7.13145e-15 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_30" />
+        <child link="dc15_a01_case_m_dummy_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_43" type="fixed">
+        <origin xyz="-0.0084 0.0045 0.002" rpy="1.5708 -1.04361e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_m_dummy_3" />
+        <child link="phs_1_7x20_5_dc10_26" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_44" type="fixed">
+        <origin xyz="-0.0035 1.1692e-15 0.0274" rpy="6.19392e-30 -1.57772e-30 -4.88614e-60" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_27" />
+        <child link="phs_1_7x20_5_dc10_30" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_45" type="fixed">
+        <origin xyz="-0.0084 -0.0215 0.0194" rpy="1.5708 -7.13145e-15 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_28" />
+        <child link="dc15_a01_case_b_dummy_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_46" type="fixed">
+        <origin xyz="-0.009 -0.0104 -0.0077" rpy="0 -1.5708 1.5708" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="b3b_eh_7" />
+        <child link="dc15_a01_case_f_dummy_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_47" type="fixed">
+        <origin xyz="0.0135 -0.0124 -0.0161" rpy="0 -1.5708 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="b3b_eh_6" />
+        <child link="phs_1_7x20_5_dc10_25" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_48" type="fixed">
+        <origin xyz="0.008 -0.0075 0.0014" rpy="1.5708 5.55112e-16 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_f_dummy" />
+        <child link="bts2_m2_6x8" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_49" type="fixed">
+        <origin xyz="-0.0133 -1.5439e-16 -0.0274" rpy="-1.14787e-31 6.31089e-30 -4.93038e-32" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_6" />
+        <child link="phs_1_7x20_5_dc10_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_5" type="fixed">
+        <origin xyz="-0.0161 -0.0124 0.0104" rpy="0 1.5708 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_13" />
+        <child link="b3b_eh_3" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_50" type="fixed">
+        <origin xyz="0.0084 0.0029 -0.0045" rpy="-1.14787e-31 6.31089e-30 -4.93038e-32" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_2" />
+        <child link="bts2_m2_6x8_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_51" type="fixed">
+        <origin xyz="0.0084 -0.0029 0.0045" rpy="-1.14787e-31 6.31089e-30 -4.93038e-32" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="bts2_m2_6x8" />
+        <child link="phs_1_7x20_5_dc10_6" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_52" type="fixed">
+        <origin xyz="-0.00894822 -0.01845 0.00776011" rpy="-3.14159 1.42212 5.37966e-14" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_horn_dummy" />
+        <child link="b3b_eh" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_53" type="fixed">
+        <origin xyz="0.0157 -0.0165 -0.0139" rpy="-1.5708 -3.10862e-15 -1.5708" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_case_f_dummy" />
+        <child link="b3b_eh_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_54" type="fixed">
+        <origin xyz="-0.011181 -0.00605 0.0179417" rpy="-3.14159 0.148677 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_horn_dummy" />
+        <child link="phs_1_7x20_5_dc10_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_55" type="fixed">
+        <origin xyz="0.0104 -0.0124 -0.0161" rpy="0 1.5708 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="b3b_eh_1" />
+        <child link="phs_1_7x20_5_dc10" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_56" type="fixed">
+        <origin xyz="1.73472e-17 0.0075 0.0019" rpy="3.14159 -1.35447e-14 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_b_dummy" />
+        <child link="dc15_a01_led_cap2_dummy" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_57" type="fixed">
+        <origin xyz="0.0035 -5.0307e-17 -0.0274" rpy="-1.14787e-31 6.31089e-30 -4.93038e-32" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_5" />
+        <child link="phs_1_7x20_5_dc10_4" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_58" type="fixed">
+        <origin xyz="-0.0084 -0.002 -0.0045" rpy="1.5708 8.36414e-14 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10_7" />
+        <child link="dc15_a01_case_m_dummy" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_59" type="fixed">
+        <origin xyz="-2.00187e-15 3.1225e-17 0.0239" rpy="-1.14787e-31 6.31089e-30 -4.93038e-32" />
+        <axis xyz="0 0 1" />
+        <parent link="phs_1_7x20_5_dc10" />
+        <child link="phs_1_7x20_5_dc10_7" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_6" type="fixed">
+        <origin xyz="-0.011181 -0.0053 0.0179417" rpy="3.14159 0.148677 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_horn_dummy_1" />
+        <child link="phs_1_7x20_5_dc10_11" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_60" type="fixed">
+        <origin xyz="0.0084 0.0045 0.002" rpy="1.5708 5.55112e-16 -3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="dc15_a01_case_m_dummy" />
+        <child link="phs_1_7x20_5_dc10_5" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_61" type="fixed">
+        <origin xyz="-0.0084 -0.0215 0.0194" rpy="1.5708 8.36414e-14 -3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_1" />
+        <child link="dc15_a01_case_b_dummy" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_62" type="fixed">
+        <origin xyz="0.0135 -0.0124 -0.0161" rpy="0 -1.5708 3.14159" />
+        <axis xyz="0 0 1" />
+        <parent link="b3b_eh" />
+        <child link="phs_1_7x20_5_dc10_2" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_7" type="fixed">
+        <origin xyz="-6.10623e-16 2.35922e-16 -0.0239" rpy="-2.47767e-32 -1.57772e-30 7.88861e-31" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="phs_1_7x20_5_dc10_9" />
+        <child link="phs_1_7x20_5_dc10_13" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_8" type="fixed">
+        <origin xyz="3.46945e-18 0.0075 0.0019" rpy="-3.14159 -1.22125e-14 3.14159" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_case_b_dummy_1" />
+        <child link="dc15_a01_led_cap2_dummy_1" />
+    </joint>
+    <joint name="motor_dc15___rigid_library_definition_fastened_joint_9" type="fixed">
+        <origin xyz="-0.0049 -0.0304 -0.0196" rpy="-1.5708 4.10783e-15 2.32861e-14" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="dc15_a01_led_cap2_dummy_1" />
+        <child link="phs_1_7x20_5_dc10_12" />
+    </joint>
+    <joint name="revolute_1" type="continuous">
+        <origin xyz="0.00243214 0.0440071 -0.002" rpy="-1.5708 1.38778e-15 2.67458" />
+        <axis xyz="-0 1 -0" />
+        <parent link="little___output_fgh___native_blueprint" />
+        <child link="doglove_little_distal_m3" />
+    </joint>
+    <joint name="revolute_1_1" type="continuous">
+        <origin xyz="0.00617307 0.002 -0.040633" rpy="1.49473e-16 -0.504124 3.14159" />
+        <axis xyz="-0 1 -0" />
+        <parent link="index___output_fgh" />
+        <child link="doglove_index_distal_m3" />
+    </joint>
+    <joint name="revolute_1_2" type="continuous">
+        <origin xyz="0.028915 0.024448 0.002" rpy="-1.5708 -2.63678e-15 2.72964" />
+        <axis xyz="-0 1 -0" />
+        <parent link="ring___output_fgh___native_blueprint" />
+        <child link="doglove_ring_distal_m3" />
+    </joint>
+    <joint name="revolute_1_3" type="continuous">
+        <origin xyz="-0.0154393 -0.002 -0.051466" rpy="-1.69597e-15 -0.951044 -3.14159" />
+        <axis xyz="-0 1 -0" />
+        <parent link="middle___output_fgh" />
+        <child link="doglove_middle_distal_m3" />
+    </joint>
+    <joint name="中指_底座对手掌_转动" type="fixed">
+        <origin xyz="-0.0174885 0.0080911 0.0025" rpy="1.12678e-28 -1.32133e-28 -7.44428e-57" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="middle___motor_carrier_ade___native_blueprint" />
+        </joint>
+    <joint name="thumb_motor" type="revolute">
+        <origin xyz="0.0303266 -0.0228976 0.008" rpy="-1.44329e-15 -5.96745e-16 1.4988e-15" />
+        <axis xyz="0 0 1" />
+        <parent link="01_servo_carrier_double_ear_m3" />
+        <child link="ad01" />
+        <limit effort="1" velocity="1" lower="-0.694179" upper="0.699885" />
+    </joint>
+    <joint name="固定ad_c_连杆至摇杆" type="revolute">
+        <origin xyz="-0.00726551 -0.0039356 3.81639e-16" rpy="1.70433e-15 6.72898e-16 -0.00792497" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="ad03" />
+        <child link="ad02" />
+        <limit effort="1" velocity="1" lower="-0.792796" upper="2.17426" />
+    </joint>
+    <joint name="固定ad_d_摇杆固定轴" type="continuous">
+        <origin xyz="0.0565213 -0.0430788 0.008" rpy="6.93889e-17 -5.55112e-17 4.50161e-15" />
+        <axis xyz="0 0 1" />
+        <parent link="01_servo_carrier_double_ear_m3" />
+        <child link="ad03" />
+    </joint>
+    <joint name="固定ad_h_doglove_m3指尖轴" type="continuous">
+        <origin xyz="0.029558 -0.0278719 0.002" rpy="-1.5708 6.60583e-15 -0.698659" />
+        <axis xyz="0 1 0" />
+        <parent link="ad03" />
+        <child link="doglove_thumb_distal_m3" />
+    </joint>
+    <joint name="小指_底座对手掌_转动" type="fixed">
+        <origin xyz="0.0395115 0.00817583 0.0025" rpy="0 -0 0" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="little___motor_carrier_ade___native_blueprint" />
+        </joint>
+    <joint name="拇指_固定支架与舵机_fastened_joint" type="fixed">
+        <origin xyz="0.0471754 -0.035619 0.012" rpy="6.245e-16 1.42247e-15 -3.86843e-16" />
+        <axis xyz="-0 -0 -1" />
+        <parent link="01_servo_carrier_double_ear_m3" />
+        <child link="09_dc15_a01_reference_envelope" />
+    </joint>
+    <joint name="掌板_共同安装孔基准" type="fixed">
+        <origin xyz="0.0315115 0.0580075 0" rpy="0 -0 3.89567e-15" />
+        <axis xyz="0 0 1" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="掌板_共同安装孔基准" />
+    </joint>
+    <joint name="无名指_底座对手掌_转动" type="fixed">
+        <origin xyz="0.0315115 0.0580075 0.0025" rpy="-9.9708e-18 9.21756e-20 -3.1225e-17" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="ring___motor_carrier_ade___native_blueprint" />
+        </joint>
+    <joint name="食指_底座对手掌_转动" type="fixed">
+        <origin xyz="-0.0254885 0.0580075 0.0025" rpy="-1.15059e-16 -1.15887e-16 1.46411e-15" />
+        <parent link="c00_palm_c01_integrated" />
+        <child link="index___motor_carrier_ade___native_blueprint" />
+        </joint>
+<joint name="joint_b___input_to_bc_2" type="continuous"><parent link="index___coupler_bc" /><child link="index___input_ab___native_blueprint" /><origin xyz="-0.026694 0.0002 -0.00206863" rpy="3.14159 0.214338 1.64573e-14" /><axis xyz="-0 1 -0" /></joint><joint name="joint_b___input_to_bc_4" type="continuous"><parent link="ring___coupler_bc___native_blueprint" /><child link="ring___input_ab___native_blueprint" /><origin xyz="-0.0303018 -0.0130868 -8.96852e-16" rpy="3.14159 3.12717e-14 0.371717" /><axis xyz="-0 -0 1" /></joint><joint name="joint_b___input_to_bc_6" type="continuous"><parent link="middle___coupler_bc" /><child link="middle___input_ab___native_blueprint" /><origin xyz="0.0301155 -0.00865 -0.0669648" rpy="3.14159 1.50894 -6.91689e-16" /><axis xyz="-0 1 -0" /></joint><joint name="joint_c___bc_to_rocker_1" type="continuous"><parent link="little___rocker_cdg___native_blueprint" /><child link="little___coupler_bc___native" /><origin xyz="0.0160377 -0.0182653 -0.00681" rpy="-3.4427e-15 1.05247e-14 -2.42104" /><axis xyz="0 0 1" /></joint><joint name="joint_d___carrier_to_rocker_2" type="continuous"><parent link="index___motor_carrier_ade___native_blueprint" /><child link="index___rocker_cdg" /><origin xyz="-0.0155 0.024349 0.004279" rpy="8.43065e-16 -7.94387e-17 1.5708" /><axis xyz="0 -1 0" /></joint><joint name="joint_d___carrier_to_rocker_4" type="revolute"><parent link="ring___motor_carrier_ade___native_blueprint" /><child link="ring___rocker_cdg___native_blueprint" /><origin xyz="-0.0155 0.026349 0.004279" rpy="-1.5708 1.01927 1.5708" /><axis xyz="-0 -0 1" /><limit effort="1" velocity="1" lower="0" upper="1.19031" /></joint><joint name="joint_f___ef_to_output_1" type="revolute"><parent link="little___coupler_ef___native" /><child link="little___output_fgh___native_blueprint" /><origin xyz="-0.06757 1.38778e-17 -0.004" rpy="-3.14159 -6.45766e-18 2.64573" /><axis xyz="-0 -0 1" /><limit effort="1" velocity="1" lower="-1.9794" upper="0.987664" /></joint><joint name="joint_f___ef_to_output_5" type="continuous"><parent link="middle___coupler_ef" /><child link="middle___output_fgh" /><origin xyz="0.0668658 -0.0432534 -0.0001" rpy="1.5708 8.32667e-16 -0.574171" /><axis xyz="0 1 0" /></joint><link name="little_rotating_servo_horn"><inertial>
+            <mass value="5.77211e-07" />
+            <origin xyz="-3.5623e-13 -0.00180173 -3.55573e-06" rpy="0 -0 0" />
+            <inertia ixx="9.8919e-12" ixy="0" ixz="0" iyy="1.81813e-11" iyz="-1.74562e-15" izz="9.92976e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -0.0029 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_HORN_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link><joint name="little_horn_to_input" type="fixed"><origin xyz="0.0245296 0.0416018 -0.004" rpy="1.5708 2.78111e-14 2.19646" />
+        <parent link="little___input_ab___native_blueprint" />
+        <child link="little_rotating_servo_horn" /></joint><link name="index_rotating_servo_horn"><inertial>
+            <mass value="5.77211e-07" />
+            <origin xyz="-1.68049e-06 -0.00180173 3.13355e-06" rpy="3.14159 0.492257 3.14159" />
+            <inertia ixx="9.8919e-12" ixy="0" ixz="0" iyy="1.81813e-11" iyz="-1.74562e-15" izz="9.92976e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -0.0029 0" rpy="3.14159 0.492257 3.14159" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_HORN_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link><joint name="index_horn_to_input" type="fixed"><origin xyz="2.08167e-17 -0.004 -0.028395" rpy="0 1.5708 -3.55935e-16" />
+        <parent link="index___input_ab___native_blueprint" />
+        <child link="index_rotating_servo_horn" /></joint><link name="ring_rotating_servo_horn"><inertial>
+            <mass value="5.77211e-07" />
+            <origin xyz="-3.5623e-13 -0.00200173 -3.55573e-06" rpy="0 -0 0" />
+            <inertia ixx="9.8919e-12" ixy="0" ixz="0" iyy="1.81813e-11" iyz="-1.74562e-15" izz="9.92976e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -0.0031 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_HORN_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link><joint name="ring_horn_to_input" type="fixed"><origin xyz="1.40396e-11 0.026404 -0.004" rpy="1.5708 1.55431e-15 -2.06968" />
+        <parent link="ring___input_ab___native_blueprint" />
+        <child link="ring_rotating_servo_horn" /></joint><link name="middle_rotating_servo_horn"><inertial>
+            <mass value="5.77211e-07" />
+            <origin xyz="-3.5623e-13 -0.00255173 -3.55573e-06" rpy="0 -0 0" />
+            <inertia ixx="9.8919e-12" ixy="0" ixz="0" iyy="1.81813e-11" iyz="-1.74562e-15" izz="9.92976e-12" />
+        </inertial>
+        <visual>
+            <origin xyz="0 -0.00365 0" rpy="0 -0 0" />
+            <geometry>
+                <mesh filename="../meshes/DC15_A01_HORN_DUMMY.stl" scale="1 1 1" />
+            </geometry>
+            <material name="0.231373_0.380392_0.705882_0.000000_0.000000">
+                <color rgba="0.231373 0.380392 0.705882 1" />
+            </material>
+        </visual>
+    </link><joint name="middle_horn_to_input" type="fixed"><origin xyz="-1.06252e-17 -0.004 -0.038953" rpy="-3.14159 0.801548 -3.14159" />
+        <parent link="middle___input_ab___native_blueprint" />
+        <child link="middle_rotating_servo_horn" /></joint><mujoco><compiler discardvisual="false" fusestatic="false" balanceinertia="true" boundmass="1e-8" boundinertia="1e-12" /></mujoco></robot>

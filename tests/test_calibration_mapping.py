@@ -23,8 +23,8 @@ def test_recalibration_preserves_configured_mapping(ids, tmp_path):
          "direction": sign, "offset": offset,
          "zero_position": 2000, "min_position": 1800, "max_position": 2200}
         for motor_id, (finger, joint, sign, offset) in zip(ids, (
-            ("index", "j2", 1, 0.12), ("middle", "j10", -1, -0.31),
-            ("ring", "j26", 1, 0.27), ("little", "j18", -1, -0.51)))
+            ("index", "index_motor", 1, 0.12), ("middle", "middle_motor", -1, -0.31),
+            ("ring", "ring_motor", 1, 0.27), ("little", "little_motor", -1, -0.51)))
     ]
     driver = XL330Driver(SimulatedBus(ids), [MotorConfig(motor_id=i) for i in ids])
     zeros = {i: 1900 + i * 10 for i in ids}

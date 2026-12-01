@@ -29,6 +29,8 @@ class Register(IntEnum):
     TORQUE_ENABLE = 64
     LED = 65
     HARDWARE_ERROR = 70
+    POSITION_D_GAIN = 80
+    POSITION_I_GAIN = 82
     POSITION_P_GAIN = 84
     BUS_WATCHDOG = 98
     GOAL_PWM = 100
@@ -54,6 +56,8 @@ REGISTER_SIZE = {
     Register.TORQUE_ENABLE: 1,
     Register.LED: 1,
     Register.HARDWARE_ERROR: 1,
+    Register.POSITION_D_GAIN: 2,
+    Register.POSITION_I_GAIN: 2,
     Register.POSITION_P_GAIN: 2,
     Register.BUS_WATCHDOG: 1,
     Register.GOAL_PWM: 2,
@@ -551,6 +555,7 @@ class XL330Driver:
         operating_mode: OperatingMode | None = None,
         current_limit: int | None = None,
         position_p_gain: int | None = None,
+        position_d_gain: int | None = None,
         profile_velocity: int | None = None,
         profile_acceleration: int | None = None,
         watchdog: int | None = None,
@@ -561,7 +566,10 @@ class XL330Driver:
         The method changes only values supplied by the caller.
         """
         self._require_open()
-        if self._torque_enabled:
+        torque_states = self.bus.sync_read(
+            self.motor_ids, int(Register.TORQUE_ENABLE), REGISTER_SIZE[Register.TORQUE_ENABLE]
+        )
+        if self._torque_enabled or any(torque_states.values()):
             raise SafetyError("Disable torque before changing control settings.")
         if operating_mode not in (None, OperatingMode.POSITION, OperatingMode.CURRENT_BASED_POSITION):
             raise ConfigurationError("This driver supports position modes 3 and 5.")
@@ -569,15 +577,22 @@ class XL330Driver:
             (Register.OPERATING_MODE, operating_mode),
             (Register.CURRENT_LIMIT, current_limit),
             (Register.POSITION_P_GAIN, position_p_gain),
+            (Register.POSITION_D_GAIN, position_d_gain),
             (Register.PROFILE_VELOCITY, profile_velocity),
             (Register.PROFILE_ACCELERATION, profile_acceleration),
             (Register.BUS_WATCHDOG, watchdog),
         )
+        # Validate the whole request before applying any of its settings.
         for register, value in settings:
             if value is None:
                 continue
             if int(value) < 0:
                 raise ConfigurationError(f"{register.name} must be nonnegative.")
+            if register in (Register.POSITION_P_GAIN, Register.POSITION_D_GAIN) and int(value) > 16383:
+                raise ConfigurationError(f"{register.name} must be in 0..16383 (raw register units).")
+        for register, value in settings:
+            if value is None:
+                continue
             for motor_id in self.motor_ids:
                 self._write(motor_id, register, int(value))
 

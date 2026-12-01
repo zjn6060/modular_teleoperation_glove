@@ -60,7 +60,7 @@
         <geom type="mesh" class="visual" pos="-0.01 -0.012 -0.0254" quat="0.5 0.5 -0.5 0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <geom type="mesh" class="collision" pos="-0.01 -0.012 -0.0254" quat="0.5 0.5 -0.5 0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <body name="short_ab__19_248mm" pos="-0.0153 -0.0075 -0.017" quat="0.622037 0.336259 0.622037 0.336259">
-          <joint axis="0 0 1" name="j2" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
+          <joint axis="0 0 1" name="index_motor" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
           <inertial pos="6.56514831804e-08 -0.00439863107987 -0.00125000002794" mass="0.000825334020509" fullinertia="5.11580016355e-08 1.01463564149e-08 6.04446351508e-08 2.5114947068e-14 -4.03896783473e-24 0" />
           <geom type="mesh" class="visual" pos="-0.0345325 0.0267595 -0.0025" quat="0.707107 0.707107 0 0" mesh="short_ab__19_248mm" material="short_ab__19_248mm_material" />
           <geom type="mesh" class="collision" pos="-0.0345325 0.0267595 -0.0025" quat="0.707107 0.707107 0 0" mesh="short_ab__19_248mm" material="short_ab__19_248mm_material" />
@@ -130,7 +130,7 @@
         <geom type="mesh" class="visual" pos="0.01 -0.012 -0.0086" quat="0.5 0.5 0.5 -0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <geom type="mesh" class="collision" pos="0.01 -0.012 -0.0086" quat="0.5 0.5 0.5 -0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <body name="lang_ab_34_531mm" pos="0.0153 -0.0075 -0.017" quat="0.407188 -0.578098 -0.407188 0.578098">
-          <joint axis="0 0 1" name="j10" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
+          <joint axis="0 0 1" name="middle_motor" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
           <inertial pos="6.43766851424e-08 0.0106546680478 -0.00124999997206" mass="0.00111189047027" fullinertia="1.83891371231e-07 1.11552757315e-08 1.93888427775e-07 9.27992887816e-14 1.61558713389e-23 -1.61558713389e-23" />
           <geom type="mesh" class="visual" pos="0.0442811 -0.0275763 0" quat="0.707107 -0.707107 0 -0" mesh="lang_ab_34_531mm" material="lang_ab_34_531mm_material" />
           <geom type="mesh" class="collision" pos="0.0442811 -0.0275763 0" quat="0.707107 -0.707107 0 -0" mesh="lang_ab_34_531mm" material="lang_ab_34_531mm_material" />
@@ -200,7 +200,7 @@
         <geom type="mesh" class="visual" pos="0.010001 -0.012 -0.008599" quat="0.5 0.5 0.5 -0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <geom type="mesh" class="collision" pos="0.010001 -0.012 -0.008599" quat="0.5 0.5 0.5 -0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <body name="part_1_2" pos="0.015301 -0.0075 -0.016999" quat="0.323166 -0.628939 -0.323166 0.628939">
-          <joint axis="0 0 1" name="j18" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
+          <joint axis="0 0 1" name="little_motor" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
           <inertial pos="-2.37369088517e-07 0.0115981493563 -0.00150000001304" mass="0.0013830811789" fullinertia="2.54989177025e-07 1.38754908774e-08 2.66790046098e-07 4.55542413836e-12 2.01948391737e-24 -8.07793566946e-24" />
           <geom type="mesh" class="visual" pos="-0.00799845 0.0397 0" quat="0 1 0 0" mesh="part_1__2" material="part_1__2_material" />
           <geom type="mesh" class="collision" pos="-0.00799845 0.0397 0" quat="0 1 0 0" mesh="part_1__2" material="part_1__2_material" />
@@ -270,7 +270,7 @@
         <geom type="mesh" class="visual" pos="-0.01 -0.012 -0.0254" quat="0.5 0.5 -0.5 0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <geom type="mesh" class="collision" pos="-0.01 -0.012 -0.0254" quat="0.5 0.5 -0.5 0.5" mesh="phs_1_7x20_5_dc10" material="phs_1_7x20_5_dc10_material" />
         <body name="part_1_12" pos="-0.0153 -0.0075 -0.017" quat="0.324349 -0.628329 0.324349 -0.628329">
-          <joint axis="0 0 1" name="j26" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
+          <joint axis="0 0 1" name="ring_motor" type="hinge" damping="0.002" frictionloss="0" armature="0.00001" />
           <inertial pos="2.00052412275e-08 0.00383824444467 -0.00150000001304" mass="0.000956651016084" fullinertia="5.2573829423e-08 1.22760349674e-08 6.34148878413e-08 -4.27646484967e-14 4.03896783473e-24 -4.03896783473e-24" />
           <geom type="mesh" class="visual" pos="-0.00799939 0.020748 0" quat="0 1 0 0" mesh="part_1__8" material="part_1__8_material" />
           <geom type="mesh" class="collision" pos="-0.00799939 0.020748 0" quat="0 1 0 0" mesh="part_1__8" material="part_1__8_material" />
@@ -378,13 +378,13 @@
   </asset>
   <actuator>
     <position name="index_mcp_abduction" joint="index_mcp_abduction" class="glove_mujoco" kp="0.5" dampratio="1" ctrllimited="true" ctrlrange="-1.57079632679 1.57079632679" forcelimited="true" forcerange="-0.05 0.05" />
-    <position name="j2" joint="j2" gear="-1" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.20764309993034558 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
+    <position name="index_motor" joint="index_motor" gear="-1" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.20764309993034558 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
     <position name="middle_mcp_abduction" joint="middle_mcp_abduction" class="glove_mujoco" kp="0.5" dampratio="1" ctrllimited="true" ctrlrange="-1.57079632679 1.57079632679" forcelimited="true" forcerange="-0.05 0.05" />
-    <position name="j10" joint="j10" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.20967165061746315 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
+    <position name="middle_motor" joint="middle_motor" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.20967165061746315 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
     <position name="ring_mcp_abduction" joint="ring_mcp_abduction" class="glove_mujoco" kp="0.5" dampratio="1" ctrllimited="true" ctrlrange="-1.57079632679 1.57079632679" forcelimited="true" forcerange="-0.05 0.05" />
-    <position name="j26" joint="j26" gear="-1" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.1476192242566341 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
+    <position name="ring_motor" joint="ring_motor" gear="-1" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="0.1476192242566341 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
     <position name="little_mcp_abduction" joint="little_mcp_abduction" class="glove_mujoco" kp="0.5" dampratio="1" ctrllimited="true" ctrlrange="-1.57079632679 1.57079632679" forcelimited="true" forcerange="-0.05 0.05" />
-    <position name="j18" joint="j18" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="-0.033190154891506264 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
+    <position name="little_motor" joint="little_motor" class="glove_mujoco" kp="5" dampratio="1" ctrllimited="true" ctrlrange="-0.033190154891506264 1.57079632679" forcelimited="true" forcerange="-0.5 0.5" />
   </actuator>
   <equality>
     <connect name="closing_j4_1" body1="short_bc_17_285" body2="short_ab__19_248mm" anchor="-0.017285 -6.93889390391e-18 6.93889390391e-18" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
