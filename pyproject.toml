@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teleglove-deployment"
+version = "0.1.0"
+description = "Modular teleoperation glove drivers and simulation tools"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pyserial", "dynamixel-sdk", "mujoco", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

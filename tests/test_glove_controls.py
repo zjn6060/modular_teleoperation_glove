@@ -6,8 +6,8 @@ import pytest
 
 from driver import MotorConfig, Register, SimulatedBus, XL330Driver
 from driver.errors import SafetyError
-from simulation.glove.reference_pose import SCENE_PATH, reference_angles, reset_reference_pose
-from simulation.glove.servo_bridge import HOME_SPEED, MAX_DT, make_bridge, temporary_current_test
+from simulation.teleglove.reference_pose import SCENE_PATH, reference_angles, reset_reference_pose
+from simulation.teleglove.servo_bridge import HOME_SPEED, MAX_DT, make_bridge, temporary_current_test
 
 FINGERS = (
     ("index", 2, "index_motor", "short_ef_28_045", "short_fgh"),

@@ -8,12 +8,12 @@ from unittest.mock import patch
 import pytest
 
 from driver import MotorConfig, SimulatedBus, XL330Driver
-from simulation.glove.reference_pose import reference_angles
+from simulation.teleglove.reference_pose import reference_angles
 
 
 @pytest.mark.parametrize("ids", [(2, 3, 5, 4), (12, 13, 15, 14)])
 def test_recalibration_preserves_configured_mapping(ids, tmp_path):
-    script = Path(__file__).resolve().parents[1] / "scripts" / "calibration.py"
+    script = Path(__file__).resolve().parents[1] / "src" / "servo" / "calibration.py"
     spec = importlib.util.spec_from_file_location("calibration_under_test", script)
     calibration = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(calibration)

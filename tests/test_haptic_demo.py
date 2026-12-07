@@ -7,11 +7,11 @@ import pytest
 
 from driver import SimulatedBus, XL330Driver, Register
 from driver.errors import SafetyError
-from simulation.glove.haptic_demo import (
+from simulation.teleglove.haptic_feedback import (
     RESTORE, VirtualWall, KinematicWall, ramp_current, build_scene, check_state, current_session,
     signed_current,
 )
-from utils.glove_servos import load_config, motor_configs
+from servo import load_config, motor_configs
 
 
 @pytest.fixture
@@ -129,7 +129,7 @@ def test_preview_viewer_loop_slider_and_close(monkeypatch, finger, capsys, close
     """Exercise the actual run loop with GUI input; no GL or hardware involved."""
     import contextlib
     import mujoco.viewer
-    from simulation.glove import haptic_demo as demo
+    from tests.simulation import haptic_demo as demo
     servo, motor = finger
     model, data, aid, gear, lo, hi = build_scene(servo, motor)
 
@@ -232,7 +232,7 @@ def test_restore_mismatch_preserves_original_and_restores_watchdog(finger, activ
 def test_hardware_loop_travel_off_blocks_arming_on_keeps_torque(monkeypatch, finger, arm_before_violation, retreat_raw):
     import contextlib
     import mujoco.viewer
-    from simulation.glove import haptic_demo as demo
+    from tests.simulation import haptic_demo as demo
     servo, motor = finger
     model, data, aid, gear, lo, hi = build_scene(servo, motor)
     mid = motor.motor_id
@@ -296,7 +296,7 @@ def test_default_seventy_ma_keeps_proportional_feedback_and_release():
 def test_hardware_loop_reaches_cap_resumes_after_outside_and_releases(monkeypatch, finger, outside_raw):
     import contextlib
     import mujoco.viewer
-    from simulation.glove import haptic_demo as demo
+    from tests.simulation import haptic_demo as demo
     servo, motor = finger
     model, data, aid, gear, lo, hi = build_scene(servo, motor)
     proxy = KinematicWall(model, data, aid, gear, lo, hi)

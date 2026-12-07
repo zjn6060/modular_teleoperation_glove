@@ -3,7 +3,7 @@
 import mujoco
 import numpy as np
 
-from simulation.glove.reference_pose import SCENE_PATH, reset_reference_pose
+from simulation.teleglove.reference_pose import SCENE_PATH, reset_reference_pose
 
 
 def test_horizontal_reference_is_closed_stable_and_resettable():

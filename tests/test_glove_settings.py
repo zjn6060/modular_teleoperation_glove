@@ -3,8 +3,8 @@
 import pytest
 
 from driver import MotorConfig, Register, SafetyError, SimulatedBus, XL330Driver
-from simulation.glove import servo_bridge
-from utils.glove_servos import load_config, motor_configs
+from tests.simulation import servo_bridge
+from servo import load_config, motor_configs
 
 
 @pytest.mark.parametrize('mode', (0, 5))
@@ -245,7 +245,7 @@ def test_sim2real_main_applies_uniform_current_without_changing_gains(monkeypatc
 
     def fake_viewer(hook):
         import mujoco
-        from simulation.glove.reference_pose import SCENE_PATH, reset_reference_pose
+        from simulation.teleglove.reference_pose import SCENE_PATH, reset_reference_pose
         model = mujoco.MjModel.from_xml_path(str(SCENE_PATH))
         data = mujoco.MjData(model)
         reset_reference_pose(model, data)
