@@ -4,10 +4,34 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "teleglove-deployment"
-version = "0.1.0"
-description = "Modular teleoperation glove drivers and simulation tools"
+version = "0.2.0"
+description = "Extensible XL330 force-feedback glove hardware and simulation library"
+readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["numpy", "pyserial", "dynamixel-sdk", "mujoco", "matplotlib"]
+dependencies = ["pyserial", "dynamixel-sdk"]
+
+[project.optional-dependencies]
+simulation = ["mujoco", "numpy"]
+visualization = ["matplotlib"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+xl330 = "xl330.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+xl330 = ["LICENSE.DOGlove", "README.md"]
+teleglove = ["README.md"]
+simulation = ["README.md"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "RUF022"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["E402"]

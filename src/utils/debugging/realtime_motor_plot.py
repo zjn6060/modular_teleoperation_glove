@@ -7,7 +7,7 @@ import time
 from collections import deque
 from collections.abc import Iterable, Mapping
 
-from driver import MotorConfig, MotorTelemetry
+from xl330 import MotorConfig, MotorTelemetry
 
 
 class RealtimeMotorPlot:
@@ -28,16 +28,16 @@ class RealtimeMotorPlot:
 
         import matplotlib.pyplot as plt
 
+        ids = [motor.motor_id for motor in motor_list]
+        if len(ids) != len(set(ids)):
+            raise ValueError("Telemetry plot motor IDs must be unique.")
         self._plt = plt
         self.motors = motor_list
         self.window_seconds = float(window_seconds)
         self._started = time.monotonic()
         self._closed_ids: set[int] = set()
         self._history = {
-            motor.motor_id: {
-                key: deque()
-                for key in ("time", "position", "velocity", "torque")
-            }
+            motor.motor_id: {key: deque() for key in ("time", "position", "velocity", "torque")}
             for motor in motor_list
         }
         self.figures = {}
@@ -54,15 +54,9 @@ class RealtimeMotorPlot:
             )
 
             position_axis, velocity_axis, torque_axis = axes
-            position_line, = position_axis.plot(
-                [], [], color="tab:blue", linewidth=1.5
-            )
-            velocity_line, = velocity_axis.plot(
-                [], [], color="tab:orange", linewidth=1.5
-            )
-            torque_line, = torque_axis.plot(
-                [], [], color="tab:purple", linewidth=1.5
-            )
+            (position_line,) = position_axis.plot([], [], color="tab:blue", linewidth=1.5)
+            (velocity_line,) = velocity_axis.plot([], [], color="tab:orange", linewidth=1.5)
+            (torque_line,) = torque_axis.plot([], [], color="tab:purple", linewidth=1.5)
 
             position_axis.set_ylabel("position [deg]")
             velocity_axis.set_ylabel("velocity [rpm]")
@@ -95,11 +89,16 @@ class RealtimeMotorPlot:
 
         plt.show(block=False)
 
+    def __enter__(self) -> RealtimeMotorPlot:
+        return self
+
+    def __exit__(self, exc_type, exc, traceback) -> None:
+        self.close()
+
     @property
     def is_open(self) -> bool:
         return any(
-            motor_id not in self._closed_ids
-            and self._plt.fignum_exists(figure.number)
+            motor_id not in self._closed_ids and self._plt.fignum_exists(figure.number)
             for motor_id, figure in self.figures.items()
         )
 
@@ -159,9 +158,7 @@ class RealtimeMotorPlot:
                 f"moving {'yes' if sample.moving else 'no'}  "
                 f"HW error {sample.hardware_error:#04x}"
             )
-            panel["status"].set_color(
-                "darkred" if sample.hardware_error else "black"
-            )
+            panel["status"].set_color("darkred" if sample.hardware_error else "black")
             for axis in panel["axes"]:
                 axis.relim()
                 axis.autoscale_view(scalex=False, scaley=True)
@@ -179,4 +176,3 @@ class RealtimeMotorPlot:
             if self._plt.fignum_exists(figure.number):
                 self._plt.close(figure)
             self._closed_ids.add(motor_id)
-

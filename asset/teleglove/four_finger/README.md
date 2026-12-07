@@ -6,7 +6,7 @@
 
 ```bash
 conda activate teleglove_deployment
-python3 tests/simulation/view_teleglove_four_finger.py
+python3 tests/simulation/view_teleglove.py --fingers 4
 ```
 
 - 启动后四根 EF 杆的端点连线与手掌平面平行，初始视角自动居中并拉近；空格切换暂停/运行。
@@ -52,14 +52,14 @@ ID 4 无名指 `ring_motor`、ID 5 小指 `little_motor`。外展／内收关节
 旧配置不会被预览程序自动重写；使用新参考姿态前需要完成一次这种水平姿态标定：
 
 ```bash
-python3 tests/calibration.py
+python3 tests/hardware/glove_zero_calibration.py
 ```
 
 然后选择方向启动：
 
 ```bash
-python3 tests/simulation/servo_bridge.py real2sim   # 扭矩关闭，动实物手指，MuJoCo 跟随
-python3 tests/simulation/servo_bridge.py sim2real   # 扭矩开启，拖 sidebar 滑块，舵机跟随
+python3 tests/hardware/teleglove_bridge.py real2sim   # 扭矩关闭，动实物手指，MuJoCo 跟随
+python3 tests/hardware/teleglove_bridge.py sim2real   # 扭矩开启，拖 sidebar 滑块，舵机跟随
 ```
 
 - sim2real 默认把四个已配置电机的 Goal Current 统一设为 **70 mA**，上下运动使用相同上限，
@@ -83,7 +83,7 @@ python3 tests/simulation/servo_bridge.py sim2real   # 扭矩开启，拖 sidebar
 可调整正常目标限速、回位速度和回位超时，并每秒查看实物反馈：
 
 ```bash
-python3 tests/simulation/servo_bridge.py sim2real --diagnostics
+python3 tests/hardware/teleglove_bridge.py sim2real --diagnostics
 # 可选：--max-speed 1.0 --home-speed 0.2 --home-timeout 20
 # 到位判定容差：--home-tolerance-ticks 13
 ```
@@ -103,7 +103,7 @@ python3 tests/simulation/servo_bridge.py sim2real --diagnostics
 首先关闭占用串口的 viewer 或 Wizard，读取四个已配置 ID 的基线参数：
 
 ```bash
-python3 tests/simulation/servo_bridge.py sim2real --settings-only
+python3 tests/hardware/teleglove_bridge.py sim2real --settings-only
 ```
 
 该命令只读取并打印设置后退出，不打开 viewer、不写寄存器、不改变 Torque Enable。
@@ -127,9 +127,9 @@ XL330 的反馈电流是输入端电流，适合结合位置误差观察趋势�
 
 ```bash
 # 基线：保持原参数，记录相同小幅度的下放和抬起
-python3 tests/simulation/servo_bridge.py sim2real --diagnostics --current-ma 20
+python3 tests/hardware/teleglove_bridge.py sim2real --diagnostics --current-ma 20
 # 关闭基线窗口后，只调整 ID 2 的电流，PID、速度和其他 ID 的参数保持不变
-python3 tests/simulation/servo_bridge.py sim2real --diagnostics --test-id 2 --test-current-ma 25
+python3 tests/hardware/teleglove_bridge.py sim2real --diagnostics --test-id 2 --test-current-ma 25
 ```
 
 显式指定这两个测试选项时，只临时调整该测试 ID，跳过四指默认 70 mA 设置。
@@ -164,7 +164,7 @@ XML 中的关节名称、驱动器名称及其 joint 引用使用相同名称：
 `config.json` 和验证报告保留导出时的原始编号。重新导出会覆盖 XML 中的命名；
 若在 Onshape 中使用新名称，需要给配合名称加 `dof_`，并在导出配置中
 为这些新名称设置 `actuated: true`（原来的 `j*` 规则不匹配新名称）。
-舵机映射在 `src/servo/config.py` 的 `DEFAULT_SERVOS` 和 `asset/config/servos.json` 中，后续改控制器名称时也应同步更新。
+舵机映射在 `src/teleglove/config.py` 的 `DEFAULT_SERVOS` 和 `asset/config/servos.json` 中，后续改控制器名称时也应同步更新。
 
 ## 修正内容
 
@@ -219,7 +219,7 @@ ring_mcp_abduction, ring_motor。
 ## 食指力反馈 demo（实验）
 
 `tests/simulation/haptic_demo.py` 默认仅预览，`--hardware` 只连接 index（当前 ID 2）。原 real2sim / sim2real
-仍使用 `servo_bridge.py`。绿色球是食指末端连杆上的简化接触代理，橙色方块是固定物体；
+仍使用 `teleglove_bridge.py`。绿色球是食指末端连杆上的简化接触代理，橙色方块是固定物体；
 蓝色连杆等其他网格不参与碰撞，其他三指保持参考姿态。
 
 ```bash
@@ -271,7 +271,7 @@ python tests/simulation/haptic_demo.py --hardware
 
 正常退出、Python 异常、Ctrl+C 时恢复原模式、电流上限/目标电流、PID、速度增益、前馈、PWM 和运动参数，
 最终保持 Torque OFF。不保存或重放旧 Goal Position（116）；随后用位置控制时必须先初始化新位置目标。
-现有 `servo_bridge.py` 驱动已在启用 Torque 前设置当前位置保持目标。
+现有 `teleglove_bridge.py` 驱动已在启用 Torque 前设置当前位置保持目标。
 恢复某项失败会继续尝试后续设置，并报告期望值、读回值；Torque OFF 无法确认时不继续写 EEPROM。
 强制杀进程、断电或断开串口时不能保证参数恢复。启动打印的 `/tmp/teleglove-haptic-crash-<进程号>.log`
 记录未处理 Python 异常与原生崩溃堆栈。
@@ -280,7 +280,7 @@ python tests/simulation/haptic_demo.py --hardware
 这不等于实物力度验证；应在远离物理限位的位置确认阻力方向和感受。
 
 ```bash
-python -B -m pytest -q -p no:cacheprovider tests/test_haptic_demo.py
+python -B -m pytest -q -p no:cacheprovider tests/simulation/test_haptic_demo.py
 ```
 
 寄存器行为参考 [ROBOTIS XL330 手册](https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/)，

@@ -1,5 +1,5 @@
 > Preserved five-finger assembly preview from main commit f301c4e.
-> The calibrated four-finger bridge and haptic demo are in `../../../tests/simulation/`; reusable helpers are in `../../../src/simulation/teleglove/`.
+> The calibrated four-finger bridge is in `../../../tests/hardware/`; the haptic demo is in `../../../tests/simulation/`. Reusable helpers are in `../../../src/simulation/teleglove/`.
 
 # TeleGlove 五指 MuJoCo 模型
 
@@ -11,10 +11,10 @@
 
 ```bash
 conda activate teleglove_deployment
-python tests/simulation/view_teleglove_five_finger.py
+python tests/simulation/view_teleglove.py --fingers 5
 ```
 
-viewer 和主循环位于 `tests/simulation/view_teleglove_five_finger.py`；可复用联动助手位于 `src/simulation/teleglove/`。本文件夹只保存模型、网格和导出记录。
+viewer 和主循环位于 `tests/simulation/view_teleglove.py --fingers 5`；可复用联动助手位于 `src/simulation/teleglove/`。本文件夹只保存模型、网格和导出记录。
 
 两侧面板默认显示。在右侧展开 **Control**，拖动滑块控制。**Shift+Tab** 显示或隐藏右侧面板，**空格**暂停或继续，**Backspace**恢复初始姿态。
 

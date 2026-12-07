@@ -1,190 +1,186 @@
 # TeleGlove
 
-Deployment software for a modular teleoperation glove using ROBOTIS DYNAMIXEL
-XL330 motors. The project provides reusable motor and calibrated servo APIs,
-MuJoCo glove previews, a real-to-simulation / simulation-to-real bridge, and an
-experimental single-index-finger feedback demo.
+An XL330-based force-feedback glove hardware library with optional MuJoCo
+integration. Motor transport, calibrated glove coordinates, control policies, and
+simulation adapters have separate responsibilities. Interactive programs and
+scenario-specific geometry live under `tests/`.
 
-## Repository structure
+## Layout
 
 ```text
-.
-├── asset/
-│   ├── config/servos.json       # Motor IDs, calibration, directions and limits
-│   ├── teleglove/
-│   │   ├── four_finger/          # Calibrated model and meshes
-│   │   └── five_finger/          # Model with thumb; preview only
-│   ├── robots/tiangong/         # TG2 robot models and meshes
-│   └── doglove/                 # Downloaded DOGlove models; meshes in meshes/
-├── src/
-│   ├── driver/                  # DYNAMIXEL bus and XL330 motor driver API
-│   ├── servo/                   # Calibrated servo configuration and calibration
-│   ├── simulation/              # Reference pose, linkage, bridge and feedback helpers
-│   └── utils/                   # Shared paths and diagnostic plotting
-├── tests/
-│   ├── simulation/              # Actual viewer loops, bridge and feedback experiments
-│   ├── calibration.py           # Interactive hardware calibration entry point
-│   ├── test_motor_connection.py # Runnable read-only connection diagnostic
-│   ├── test_state_feedback.py   # Runnable read-only live motor plots
-│   └── test_*.py                # Automated offline tests, including driver tests
-├── environment.yml
-├── pyproject.toml
-└── pytest.ini
+asset/
+  config/servos.json              Calibrated motor/joint mapping
+  teleglove/four_finger/          Calibrated mechanism
+  teleglove/five_finger/          Full mechanism preview with thumb
+  doglove/meshes/                 Downloaded DOGlove model meshes
+  robots/tiangong/meshes/         Single Tiangong mesh set
+src/
+  xl330/                         Bus, registers, motor data, driver, hardware sessions
+  teleglove/                     Typed config, glove API, calibration, controllers
+  simulation/                    Model loading, joint mapping, linkage/contact adapters
+  utils/                         Asset paths and optional telemetry plots
+tests/
+  hardware/                      Bus/motor tests, diagnostics, calibration, bridge
+  simulation/                    Viewers, virtual-wall scenario, model/motion tests
 ```
 
-Reusable drivers and simulation helpers live in `src/`. The actual simulation
-programs and viewer loops live in `tests/simulation/`, alongside diagnostics and
-automated tests under `tests/`; model data stays in `asset/`. Asset paths resolve
-relative to the checkout, independently of the current working directory.
+The hardware packages do not import MuJoCo, NumPy, Matplotlib, or experiment code.
+Importing a library never connects to a serial port or enables motor torque.
 
-## Environment setup
+## Environment and installation
 
-Run these commands from the repository root:
+From the repository root:
 
 ```bash
 conda env create -f environment.yml
 conda activate teleglove_deployment
-python -c "import driver, servo, mujoco; print('TeleGlove imports OK')"
 ```
 
-The environment uses Python 3.11 and includes NumPy, pyserial, DYNAMIXEL SDK,
-MuJoCo, Matplotlib, and pytest. It installs this checkout in editable mode, so
-`driver`, `servo`, `simulation` helpers, and `utils` are directly importable. Keep the
-checkout available; its models and calibration files are loaded from `asset/`.
-For an existing environment:
+For an existing environment after pulling changes:
 
 ```bash
-conda env update -n teleglove_deployment -f environment.yml --prune
+python -m pip install -e '.[simulation,visualization,dev]'
 ```
 
-## Callable driver and servo APIs
+The core installation is `pip install .`; extras provide MuJoCo/NumPy
+(`simulation`), Matplotlib (`visualization`), and pytest/Ruff (`dev`). Wheels
+include the model and calibration assets. Editable installs load them from the
+checkout; installed wheels use `share/teleglove/asset` beneath the environment.
+Set `TELEGLOVE_ASSET_DIR` to use an external deployment asset directory.
 
-`driver` exposes `DynamixelBus`, `XL330Driver`, `MotorConfig`, `OperatingMode`,
-`Register`, and `SimulatedBus`. `servo` exposes `load_config`, `save_config`,
-`motor_configs`, and `open_driver` for the calibrated glove mapping.
+## Hardware API
 
-This example runs entirely offline:
+`xl330` exposes the motor transport and control API. `teleglove` adds validated
+configuration and logical joint coordinates:
 
 ```python
-from servo import load_config, motor_configs, open_driver
+from teleglove import Glove
 
-config = load_config()
-motors = motor_configs(config)
-with open_driver(motors, config["device"], config["baudrate"], simulate=True) as driver:
-    print(driver.read_angles())
+with Glove.from_file(simulate=True) as glove:
+    print(glove.read_joint_angles())
 ```
 
-Use `simulate=False` to connect to the configured serial device. Opening the
-driver does not enable torque. Position control uses explicit configuration,
-`enable_torque()`, and `command_angles({motor_id: radians})`; closing the driver
-attempts to disable the motors it enabled. See the [driver API](src/driver/README.md)
-and [servo API](src/servo/README.md) for details.
+`GloveConfig` and `ServoConfig` validate motor IDs, joint names, direction,
+encoder limits, finite offsets, and schema version. Several motors may belong to
+one finger; motor IDs and logical joint names remain unique. Additional JSON
+fields survive round trips for extensions such as sensor or mounting metadata.
+Configuration writes use an atomic replacement.
+
+`Glove.command_joint_angles()` takes calibrated joint radians, independent of
+MuJoCo actuator gear signs. `Glove.command_joint_currents()` takes signed motor
+milliamps. The caller explicitly configures and enables motor torque through
+`glove.driver`; opening a glove only validates the connection. Context exit
+releases owned torque and reports cleanup failures.
+
+See the [XL330 API](src/xl330/README.md) and
+[TeleGlove API](src/teleglove/README.md).
+
+## Controllers and extension points
+
+- **Transport:** implement `xl330.RegisterBus`, or inject `SimulatedBus` for
+  offline work. `XL330Driver` provides position/current commands and telemetry.
+- **Glove layout:** supply a `GloveConfig` with any nonempty calibrated joint
+  set. Joint offsets and motor directions are hardware coordinates.
+- **Position control:** `PositionController` owns explicit IDLE, HOMING, READY,
+  STOPPED, and FAULT states. `PositionControlOptions` sets homing, arrival
+  tolerance, and slew limits. Faults attempt torque release.
+- **Force feedback:** `ForceFeedbackController` accepts a `FeedbackLaw` and
+  `FeedbackOptions`. Its output is capped, slew-limited motor current. The
+  bundled `VirtualWall` is a spring-current law; replace it with another law
+  implementing `update(requested, boundary, enabled)`.
+- **Calibration:** `ZeroCalibration` accumulates encoder samples and returns a
+  new configuration. It has no user-input, serial, file-writing, or simulation
+  dependencies; applications choose the reference pose and offsets.
+- **Simulation:** `ModelSpec` loads/resets an explicit model;
+  `GloveSimulationBridge` maps its actuators to the hardware controller.
+  `LinkageContactModel` takes explicit joint and geometry names.
+
+Use `xl330.sessions.current_control_session` for a single-motor current-mode
+session, or `uniform_current_limit` for a temporary position-mode current cap.
+Sessions verify setting changes and restore the original state with torque off;
+they never replay an old position command. Applications own loop scheduling and
+session lifetime. Library diagnostics use Python logging.
 
 ## Simulation programs
 
-From the repository root with `teleglove_deployment` active:
-
 ```bash
-# Four-finger glove: sidebar controls, EF-horizontal reference pose
-python tests/simulation/view_teleglove_four_finger.py
-
-# Five-finger glove with thumb: mechanism preview only
-python tests/simulation/view_teleglove_five_finger.py
-
-# Single-index virtual-wall feedback demo, without hardware
+python tests/simulation/view_teleglove.py --fingers 4
+python tests/simulation/view_teleglove.py --fingers 5
+python tests/simulation/view_doglove.py
 python tests/simulation/haptic_demo.py
-
-# Imported Tiangong TG2 target model
 python -m mujoco.viewer --mjcf=asset/robots/tiangong/tg2_inspirehand.xml
 ```
 
-In the glove previews, Space pauses/resumes, Backspace resets the model, and
-Shift+Tab toggles the right panel. Expand **Control** for joint targets in radians.
-The four-finger model has eight controls: abduction and servo-horn rotation for
-each finger. Its remaining linkage joints follow through closed-loop constraints.
-Mass and inertia are approximate; these previews are for mechanism inspection.
+TeleGlove defaults to four fingers. Space pauses/resumes, Backspace resets, and
+Shift+Tab toggles the right panel. The four-finger model has eight controls; the
+five-finger model has 31 controls and viewer-specific follower behavior. DOGlove
+uses a kinematic 21-slider preview; add `--scene` for its alternate scene.
 
-See the [four-finger model and feedback guide](asset/teleglove/four_finger/README.md),
-[five-finger model guide](asset/teleglove/five_finger/README.md), and
-[Tiangong model notes](asset/robots/tiangong/README.md).
+The single-index virtual-wall geometry and sidebar interaction are experiments
+under `tests/simulation/`, separate from the reusable hardware controller and
+contact solver. Glove masses/inertias are approximate. The five-finger model is
+not calibrated for the hardware bridge; glove-to-Tiangong control remains future
+work. See the [simulation API](src/simulation/README.md) and model guides under
+`asset/`.
 
-## Hardware diagnostics and calibration
-
-Connect the serial adapter and close other applications using its port.
-The default diagnostics scan motor IDs 0–10 at 1,000,000 baud:
-
-```bash
-python tests/test_motor_connection.py --device /dev/ttyUSB0
-python tests/test_state_feedback.py --device /dev/ttyUSB0
-```
-
-Both diagnostics are read-only and accept `--simulate` for offline use. The
-reusable CLI is also available as `python -m driver check --simulate --ids 2 3 4 5`.
-If the Linux device cannot be opened, check serial group membership and device
-permissions; a common setup is `sudo usermod -aG dialout "$USER"`, followed by
-logging out and back in.
-
-To calibrate the physical glove:
+## Hardware diagnostics and zero calibration
 
 ```bash
-python tests/calibration.py
+python tests/hardware/test_motor_connection.py --device /dev/ttyUSB0
+python tests/hardware/test_state_feedback.py --device /dev/ttyUSB0
+python tests/hardware/glove_zero_calibration.py
 ```
 
-Calibration records the EF-horizontal zero and available motion limits in
-`asset/config/servos.json`, preserving configured motor IDs, joint mappings,
-and directions. The current flexion mapping is index ID 2, middle ID 3,
-ring ID 4, and little ID 5. Abduction is controlled only in simulation.
+Diagnostics are read-only and accept `--simulate`. The motor CLI also supports:
+
+```bash
+python -m xl330 check --simulate --ids 2 3 4 5
+```
+
+Close other serial-port users before hardware commands. On Linux, serial access
+usually requires membership in the device's owning group, often `dialout`.
+
+Zero calibration disables torque, captures the EF-horizontal encoder zero, then
+records observed travel while you move each finger. It writes
+`asset/config/servos.json`, preserving motor IDs, directions, and extension fields.
+The current flexion mapping is index 2, middle 3, ring 4, little 5. No-motion
+samples and ranges crossing an encoder wrap are rejected.
 
 ## Physical glove and simulation bridge
 
 ```bash
-# Torque off: physical glove motion drives the virtual glove
-python tests/simulation/servo_bridge.py real2sim
-
-# Torque on: home to the reference, then follow simulation sliders
-python tests/simulation/servo_bridge.py sim2real
-
-# Read settings only; no viewer or register writes
-python tests/simulation/servo_bridge.py sim2real --settings-only
-```
-
-The sim2real bridge uses calibrated motion limits, gradual homing, and a default
-70 mA current cap in current-based position mode. It releases torque and restores
-temporary current settings on normal exit. See the four-finger guide for tuning
-and recovery details.
-
-The feedback demo connects only to the index motor when explicitly requested:
-
-```bash
+python tests/hardware/teleglove_bridge.py real2sim
+python tests/hardware/teleglove_bridge.py sim2real
+python tests/hardware/teleglove_bridge.py sim2real --settings-only
 python tests/simulation/haptic_demo.py --hardware
 ```
 
-Space enables/releases feedback. This is an experimental geometric virtual wall,
-with a default 70 mA cap and 500 mA/rad stiffness; it is not calibrated finger-force
-measurement. The five-finger model is not calibrated for the hardware bridge.
-Tiangong assets are present; glove-to-robot-hand mapping and a combined control
-loop remain future work.
+`real2sim` leaves torque off. `sim2real` gradually homes the four calibrated
+motors, verifies arrival, then accepts sliders. Its default temporary current cap
+is 70 mA in current-based position mode. The feedback demo uses current mode for
+the index motor and defaults to a 70 mA cap and 500 mA/rad spring-current law.
 
-## Automated tests
+Motor current is not calibrated fingertip force. Fault handling and setting
+restoration are tested offline; physical performance must be checked on the
+assembled glove. See the [four-finger guide](asset/teleglove/four_finger/README.md)
+for current settings, homing behavior, and the wall experiment.
+
+## Validation
 
 ```bash
 python -m pytest -q
+ruff check src tests
+ruff format --check src tests
 ```
 
-Pytest discovers the automated tests under `tests/` and imports code from `src/`.
-The suite uses simulated motor buses and headless MuJoCo models; it does not
-connect to physical motors or launch interactive viewers.
+Tests use simulated buses, a fake SDK, and headless MuJoCo. They cover transport
+cleanup, torque lifecycle, configuration persistence, custom joint layouts,
+calibration, homing, current limiting, feedback faults, and model integrity.
+CI checks Python 3.11 and 3.12. No automated test commands physical motors.
 
-## DOGlove assets and attribution
+## Attribution
 
-The hardware layer was adapted from DOGlove. Downloaded DOGlove models are in
-`asset/doglove/`, with a single mesh set in `asset/doglove/meshes/`. Preview them with:
-
-```bash
-python -m mujoco.viewer --mjcf=asset/doglove/DOGlove-v3.xml
-```
-
-See [DOGlove model notes](asset/doglove/README.md) for the source commit, license,
-and layout changes. Tiangong likewise keeps its only mesh copies in
-`asset/robots/tiangong/meshes/`. Attribution is preserved in
-`src/driver/LICENSE.DOGlove` and the asset notes.
+Motor code was adapted from DOGlove; its license is preserved in
+`src/xl330/LICENSE.DOGlove`. Downloaded model provenance, licenses, and local
+mesh-layout modifications are documented in [DOGlove notes](asset/doglove/README.md)
+and [Tiangong notes](asset/robots/tiangong/README.md).

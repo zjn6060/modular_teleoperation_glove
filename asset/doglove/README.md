@@ -14,8 +14,13 @@ From the repository root:
 
 ```bash
 conda activate teleglove_deployment
-python -m mujoco.viewer --mjcf=asset/doglove/DOGlove-v3.xml
+python tests/simulation/view_doglove.py
 ```
+
+The viewer exposes all 21 joint controls in the right **Control** sidebar.
+Sliders set poses directly without running dynamics or connecting hardware. Space
+pauses/resumes pose updates, Backspace resets, and Shift+Tab toggles the right panel.
+Add `--scene` to preview the upstream scene variant.
 
 `DOGlove-v3-teleop-scene.xml` provides the upstream scene variant, and
 `DOGlove_Ver20241223.urdf` provides the upstream URDF representation. These are
