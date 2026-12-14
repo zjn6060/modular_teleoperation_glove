@@ -1,0 +1,27 @@
+<mujoco model="Tiangong - three-sphere contact test">
+  <include file="tg2_inspirehand.xml"/>
+  <compiler meshdir="meshes"/>
+
+  <statistic center="0.22 0.39 0.98" extent="1.05"/>
+  <visual>
+    <global azimuth="220" elevation="-10"/>
+    <map force="0.02"/>
+  </visual>
+
+  <worldbody>
+    <!-- Fixed targets, positioned on one vertical line in the right-hand workspace.
+         Use the original floor's contact masks so the targets collide with robot geometry. -->
+    <geom name="contact_ball_05cm" type="sphere" size="0.025" pos="0.40 0.74 1.145"
+          rgba="0.93 0.41 0.17 1" contype="2" conaffinity="1"/>
+    <geom name="contact_ball_10cm" type="sphere" size="0.050" pos="0.40 0.74 1.025"
+          rgba="0.11 0.63 0.68 1" contype="2" conaffinity="1"/>
+    <geom name="contact_ball_15cm" type="sphere" size="0.075" pos="0.40 0.74 0.860"
+          rgba="0.35 0.36 0.76 1" contype="2" conaffinity="1"/>
+  </worldbody>
+
+  <keyframe>
+    <key name="right_hand_horizontal"
+         qpos="-1.10 -0.42 0 -0.47 1.303204 0 0.065954  0 0 0 0 0 0 0 0  0.3 0 0 0"
+         ctrl="-1.10 -0.42 0 -0.47 1.303204 0 0.065954  0 0 0 0 0 0 0 0  0.3 0 0 0"/>
+  </keyframe>
+</mujoco>

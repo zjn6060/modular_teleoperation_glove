@@ -72,6 +72,8 @@ same baud rate, and each motor on the bus must have a unique ID.
   [`driver/README.md`](driver/README.md).
 - `simulation/glove/` — assembled MuJoCo glove model, mesh assets, and sidebar
   control preview; see [`simulation/glove/README.md`](simulation/glove/README.md).
+- `simulation/tiangong/` — three-sphere contact scene and DOGlove vibration
+  feedback test. See [`simulation/tiangong/README.md`](simulation/tiangong/README.md).
 - `reference/DOGlove/` — upstream reference code used during development.
 
 The `myglove` environment includes the core motor-driver dependencies, MuJoCo,
