@@ -56,3 +56,18 @@ slew limit regardless of policy output.
 Experiments and hardware setup are under `tests/hardware/`; viewers and wall
 scene construction are under `tests/simulation/`. Production modules never
 import them.
+
+## LRA vibration output
+
+`teleglove.lra` carries the serial protocol from `glove-servo-bridge` commit
+`44630f2`. `open_lra_port()` opens the MCU at 921600 baud without sending
+commands; `send_frame()` and `stop_all()` implement the proven command framing.
+`LraPulseSession` runs 150 ms pulses and explicit stops on a separate worker.
+Enter it inside the serial-port context, call `trigger(channel)` for a pulse,
+`stop()` to cancel pending/active pulses, and `check()` to surface write failures.
+Session entry and exit stop all five channels. `fd=None` records frames for
+offline simulation. Importing the module never opens a device.
+
+The MCU port is separate from the XL330 motor bus. Sidebar triggers in
+`tests/hardware/teleglove_bridge.py real2sim --lra-device /dev/ttyUSB1` control
+LRA output only; the physical motors continue to supply feedback with torque off.

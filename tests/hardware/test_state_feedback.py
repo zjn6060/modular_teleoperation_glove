@@ -1,6 +1,7 @@
-"""Read and plot live state feedback for every configured XL330 motor.
+"""Read and plot live XL330 state feedback in one figure with a pane per motor.
 
-This diagnostic is read-only: it does not enable torque or write registers.
+Startup disables torque on every selected motor and verifies it is off.
+After initialization, this diagnostic only reads telemetry and never enables torque.
 Close the figure or press Ctrl+C to stop.
 """
 
@@ -23,7 +24,7 @@ from xl330 import (
     SimulatedBus,
     XL330Driver,
 )
-from xl330.registers import XL330_MODEL_NUMBERS
+from xl330.registers import XL330_MODEL_NUMBERS, Register
 
 
 def parse_args(argv=None):
@@ -116,6 +117,17 @@ def main(argv=None):
     started = time.monotonic()
     try:
         models = driver.open()
+        failures = driver.disable_torque()
+        if failures:
+            raise DriverError("Could not disable torque: " + "; ".join(failures))
+        still_enabled = [
+            motor_id
+            for motor_id in motor_ids
+            if driver.read_register(motor_id, Register.TORQUE_ENABLE) != 0
+        ]
+        if still_enabled:
+            raise DriverError(f"Torque remains enabled on motor IDs {still_enabled}.")
+        print("Startup: torque OFF verified on motor IDs " + ", ".join(map(str, motor_ids)))
         for motor in motors:
             print(f"ID {motor.motor_id} ({motor.name}): connected, model={models[motor.motor_id]}")
         plot = RealtimeMotorPlot(motors, window_seconds=args.window)

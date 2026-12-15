@@ -1,11 +1,13 @@
 """Hardware connection report for every configured DYNAMIXEL motor.
 
 Run directly; this diagnostic never enables torque or writes motor registers.
+Optional LRA checks use a separate protocol after the motor port is closed.
 """
 
 from __future__ import annotations
 
 import argparse
+import math
 import sys
 import time
 from pathlib import Path
@@ -15,6 +17,12 @@ if __package__ in (None, ""):
 
 from xl330 import DriverError, DynamixelBus, Register, SimulatedBus
 from xl330.registers import REGISTER_SIZE
+
+if __package__:
+    from .lra_check import check_lra
+else:
+    from lra_check import check_lra
+from teleglove.lra import install_signal_handlers
 
 MODEL_NAMES = {
     1190: "XL330-M077",
@@ -35,11 +43,23 @@ def parse_args(argv=None):
     )
     parser.add_argument("--retries", type=int, default=2)
     parser.add_argument("--simulate", action="store_true")
+    parser.add_argument("--lra-device", help="Also check the DOGlove MCU port at 921600 baud")
+    parser.add_argument("--lra-channels", type=int, choices=range(5), nargs="+", default=[0, 1, 2])
+    lra_actions = parser.add_mutually_exclusive_group()
+    lra_actions.add_argument("--lra-pulse", action="store_true", help="Send 150 ms test pulses after verifying MCU telemetry")
+    lra_actions.add_argument("--lra-stop", action="store_true", help="Send stops to all LRA channels")
+    parser.add_argument("--lra-timeout", type=float, default=1.0)
     args = parser.parse_args(argv)
     if len(args.ids) != len(set(args.ids)) or any(not 0 <= value <= 252 for value in args.ids):
         parser.error("Motor IDs must be distinct values in 0..252.")
     if args.baud <= 0 or args.retries < 1:
         parser.error("Baud must be positive and retries must be at least one.")
+    if (args.lra_pulse or args.lra_stop) and not args.lra_device:
+        parser.error("--lra-pulse/--lra-stop require --lra-device.")
+    if len(set(args.lra_channels)) != len(args.lra_channels):
+        parser.error("LRA channels must be distinct.")
+    if not math.isfinite(args.lra_timeout) or args.lra_timeout <= 0:
+        parser.error("--lra-timeout must be finite and positive.")
     return args
 
 
@@ -122,8 +142,7 @@ def print_table(reports):
             print(f"   detail: {report['detail']}")
 
 
-def main(argv=None):
-    args = parse_args(argv)
+def check_motors(args):
     bus = SimulatedBus(args.ids) if args.simulate else DynamixelBus(args.device, args.baud)
     try:
         bus.open()
@@ -147,5 +166,23 @@ def main(argv=None):
     return 0 if failed == 0 else 1
 
 
+def main(argv=None):
+    args = parse_args(argv)
+    motor_result = check_motors(args)
+    if not args.lra_device:
+        print("\nLRA: NOT CHECKED (specify --lra-device for the MCU connection check).")
+        return motor_result
+    # Sequential access also permits an explicitly selected shared device path.
+    # Do not pulse unless a valid MCU stream identifies its current protocol.
+    lra_result = check_lra(
+        args.lra_device, channels=args.lra_channels, pulse=args.lra_pulse,
+        stop=args.lra_stop, timeout=args.lra_timeout, simulate=args.simulate,
+    )
+    if lra_result == 130:
+        return 130
+    return max(motor_result, lra_result)
+
+
 if __name__ == "__main__":
+    install_signal_handlers()
     raise SystemExit(main())

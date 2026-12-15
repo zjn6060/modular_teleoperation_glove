@@ -104,17 +104,24 @@ session lifetime. Library diagnostics use Python logging.
 ## Simulation programs
 
 ```bash
-python tests/simulation/view_teleglove.py --fingers 4
+python tests/simulation/view_teleglove.py --fingers 3
 python tests/simulation/view_teleglove.py --fingers 5
 python tests/simulation/view_doglove.py
 python tests/simulation/haptic_demo.py
 python -m mujoco.viewer --mjcf=asset/robots/tiangong/tg2_inspirehand.xml
 ```
 
-TeleGlove defaults to four fingers. Space pauses/resumes, Backspace resets, and
-Shift+Tab toggles the right panel. The four-finger model has eight controls; the
-five-finger model has 31 controls and viewer-specific follower behavior. DOGlove
-uses a kinematic 21-slider preview; add `--scene` for its alternate scene.
+The TeleGlove viewer accepts `--fingers 1` through `--fingers 5` (default: 4).
+It takes the first N fingers in **thumb, index, middle, ring, little** order:
+three shows thumb/index/middle; four adds ring; five adds little. Omitted finger
+geometry, joints, controls, and closed-loop constraints are removed in memory.
+Slider groups use the same order. Within each finger, the last edited linkage
+slider drives while the others follow. Space pauses/resumes, Backspace resets,
+and Shift+Tab toggles the right panel. This preview does not connect to motors.
+DOGlove uses a kinematic 21-slider preview; add `--scene` for its alternate scene.
+
+The existing hardware bridge separately uses the calibrated four-finger model
+(index/middle/ring/little, eight controls); its calibration and mapping are unchanged.
 
 The single-index virtual-wall geometry and sidebar interaction are experiments
 under `tests/simulation/`, separate from the reusable hardware controller and
@@ -131,7 +138,9 @@ python tests/hardware/test_state_feedback.py --device /dev/ttyUSB0
 python tests/hardware/glove_zero_calibration.py
 ```
 
-Diagnostics are read-only and accept `--simulate`. The motor CLI also supports:
+Both diagnostics accept `--simulate`. The connection report is read-only;
+the state-feedback viewer disables torque on the selected motors at startup,
+verifies it is off, and then only reads telemetry. The motor CLI also supports:
 
 ```bash
 python -m xl330 check --simulate --ids 2 3 4 5
@@ -150,12 +159,52 @@ samples and ranges crossing an encoder wrap are rejected.
 
 ```bash
 python tests/hardware/teleglove_bridge.py real2sim
+python tests/hardware/teleglove_bridge.py real2sim --fingers 3 --ids 5 3 4
 python tests/hardware/teleglove_bridge.py sim2real
 python tests/hardware/teleglove_bridge.py sim2real --settings-only
 python tests/simulation/haptic_demo.py --hardware
 ```
 
-`real2sim` leaves torque off. `sim2real` gradually homes the four calibrated
+`real2sim` now defaults to the current thumb/index/middle hardware (IDs 5/3/4)
+and the matching selectable preview. It disables and verifies torque OFF before
+opening the viewer. Encoder displacements drive thumb_A, j2, and j10 from the
+startup reference, without loading the old four-finger calibration. The overlay
+shows encoder position and relative motion. Put the glove in the pose shown by
+the model; Backspace resets the model and captures a new encoder reference.
+This is relative motion visualization, not calibrated absolute finger angles.
+Use `--directions -1 1 1` to reverse thumb motion, for example. `--fingers 1..5`
+uses thumb/index/middle/ring/little order; supply `--ids` for every selected
+finger, with explicit IDs required for counts above three. `--simulate` runs
+without hardware. To use the original calibrated real2sim bridge, explicitly
+pass `--config asset/config/servos.json`.
+
+For motor state feedback with sidebar-controlled LRA vibration on the current
+three-finger hardware:
+
+```bash
+python tests/hardware/teleglove_bridge.py real2sim \
+  --device /dev/ttyUSB0 --fingers 3 --ids 5 4 3 --directions -1 -1 -1 \
+  --lra-device /dev/ttyUSB1
+```
+
+The motors remain torque OFF; finger movement only updates the model. In the
+right **Control** panel, move `lra_thumb_pulse`, `lra_index_pulse`, or
+`lra_middle_pulse` to 1 to request a 150 ms vibration. Return that slider to 0
+before requesting another pulse. Holding it at 1 does not repeat the pulse.
+`lra_stop_all` stops all channels and clears the triggers; Backspace does the
+same before resetting the pose/reference. LRA timing uses a separate worker,
+so stops still run when MuJoCo is paused or motor reads delay the viewer.
+
+This uses the proven `glove-servo-bridge` protocol: 921600 baud, waveform 56,
+explicit per-pulse stops, and all-channel stops at startup and exit. The two
+serial ports must be different. LRA channels default to 0/1/2 for
+thumb/index/middle; use `--lra-channels` to change the wiring order, supplying
+one distinct channel per selected finger. Counts 1–5 use the same thumb-first
+sequence. Add `--simulate` to test the controls without opening either device.
+The LRA sidebar is available only in the relative real2sim preview, and requires
+`--lra-device`; no LRA port is opened when that option is omitted.
+
+`sim2real` still uses the original calibration and gradually homes the four calibrated
 motors, verifies arrival, then accepts sliders. Its default temporary current cap
 is 70 mA in current-based position mode. The feedback demo uses current mode for
 the index motor and defaults to a 70 mA cap and 500 mA/rad spring-current law.

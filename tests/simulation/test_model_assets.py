@@ -15,7 +15,7 @@ from utils.paths import ASSET_DIR, ROOT
     "path,controls",
     [
         ("teleglove/four_finger/scene.xml", 8),
-        ("teleglove/five_finger/scene.xml", 31),
+        ("teleglove/five_finger/scene.xml", 30),
         ("robots/tiangong/tg2_inspirehand.xml", 19),
         ("robots/tiangong/tg2_with_hands.urdf", 0),
         ("robots/tiangong/tg2_with_hands_no_legs.urdf", 0),
@@ -48,6 +48,7 @@ def test_meshes_have_one_directory_and_match_provenance(folder):
         "hardware/glove_zero_calibration.py",
         "hardware/test_motor_connection.py",
         "hardware/test_state_feedback.py",
+        "hardware/lra_check.py",
         "simulation/haptic_demo.py",
         "simulation/view_teleglove.py",
         "simulation/view_doglove.py",

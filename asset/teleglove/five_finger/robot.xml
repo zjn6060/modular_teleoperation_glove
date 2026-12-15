@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mujoco model="TeleGlove five-finger rear60">
+<mujoco model="TeleGlove legacy four fingers + 20261215 palm and dual-axis thumb">
   <compiler angle="radian" meshdir="assets" autolimits="true" />
   <option timestep="0.001" integrator="implicitfast" solver="Newton" iterations="100" tolerance="1e-10" gravity="0 0 0">
     <flag contact="disable" />
@@ -19,68 +19,59 @@
     <mesh name="part_02" file="part_02.stl" />
     <mesh name="part_03" file="part_03.stl" />
     <mesh name="part_04" file="part_04.stl" />
-    <mesh name="part_05" file="part_05.stl" />
-    <mesh name="part_06" file="part_06.stl" />
     <mesh name="part_07" file="part_07.stl" />
-    <mesh name="part_08" file="part_08.stl" />
     <mesh name="part_09" file="part_09.stl" />
-    <mesh name="part_10" file="part_10.stl" />
     <mesh name="part_11" file="part_11.stl" />
     <mesh name="part_12" file="part_12.stl" />
-    <mesh name="part_13" file="part_13.stl" />
-    <mesh name="part_14" file="part_14.stl" />
-    <mesh name="part_15" file="part_15.stl" />
     <mesh name="part_16" file="part_16.stl" />
-    <mesh name="part_17" file="part_17.stl" />
-    <mesh name="part_18" file="part_18.stl" />
-    <mesh name="part_19" file="part_19.stl" />
     <mesh name="part_20" file="part_20.stl" />
     <mesh name="part_21" file="part_21.stl" />
-    <mesh name="part_22" file="part_22.stl" />
-    <mesh name="part_23" file="part_23.stl" />
-    <mesh name="part_24" file="part_24.stl" />
-    <mesh name="part_25" file="part_25.stl" />
-    <mesh name="part_26" file="part_26.stl" />
-    <mesh name="part_27" file="part_27.stl" />
     <mesh name="part_28" file="part_28.stl" />
     <mesh name="part_29" file="part_29.stl" />
     <mesh name="part_30" file="part_30.stl" />
-    <mesh name="part_31" file="part_31.stl" />
     <mesh name="part_32" file="part_32.stl" />
-    <mesh name="part_33" file="part_33.stl" />
     <mesh name="part_34" file="part_34.stl" />
     <mesh name="part_35" file="part_35.stl" />
-    <mesh name="part_36" file="part_36.stl" />
     <mesh name="part_37" file="part_37.stl" />
     <mesh name="part_38" file="part_38.stl" />
-    <mesh name="part_39" file="part_39.stl" />
     <mesh name="part_40" file="part_40.stl" />
-    <mesh name="part_41" file="part_41.stl" />
-    <mesh name="part_42" file="part_42.stl" />
     <mesh name="part_43" file="part_43.stl" />
     <mesh name="part_44" file="part_44.stl" />
-    <mesh name="part_45" file="part_45.stl" />
     <mesh name="part_46" file="part_46.stl" />
     <mesh name="part_47" file="part_47.stl" />
     <mesh name="part_48" file="part_48.stl" />
-    <mesh name="part_49" file="part_49.stl" />
-    <mesh name="part_50" file="part_50.stl" />
     <mesh name="part_51" file="part_51.stl" />
-    <mesh name="part_52" file="part_52.stl" />
-    <mesh name="part_53" file="part_53.stl" />
     <mesh name="part_54" file="part_54.stl" />
-    <mesh name="part_55" file="part_55.stl" />
-    <mesh name="part_56" file="part_56.stl" />
     <mesh name="part_57" file="part_57.stl" />
-    <mesh name="part_58" file="part_58.stl" />
     <mesh name="part_59" file="part_59.stl" />
-    <mesh name="part_60" file="part_60.stl" />
     <mesh name="part_61" file="part_61.stl" />
     <mesh name="part_62" file="part_62.stl" />
-    <mesh name="part_63" file="part_63.stl" />
     <mesh name="part_64" file="part_64.stl" />
     <mesh name="part_65" file="part_65.stl" />
     <mesh name="part_66" file="part_66.stl" />
+    <mesh name="thumb_v2__01_SERVO_CARRIER_DOUBLE_EAR_M3" content_type="model/stl" file="thumb_v2__01_SERVO_CARRIER_DOUBLE_EAR_M3.stl" />
+    <mesh name="thumb_v2_AD01" content_type="model/stl" file="thumb_v2_AD01.stl" />
+    <mesh name="thumb_v2_AD02" content_type="model/stl" file="thumb_v2_AD02.stl" />
+    <mesh name="thumb_v2_AD03" content_type="model/stl" file="thumb_v2_AD03.stl" />
+    <mesh name="thumb_v2_B3B_EH" content_type="model/stl" file="thumb_v2_B3B_EH.stl" />
+    <mesh name="thumb_v2_BTS2_M2_6X8" content_type="model/stl" file="thumb_v2_BTS2_M2_6X8.stl" />
+    <mesh name="thumb_v2_BTS2_M2_6X8_1" content_type="model/stl" file="thumb_v2_BTS2_M2_6X8_1.stl" />
+    <mesh name="thumb_v2_C00_PALM_C01_INTEGRATED" content_type="model/stl" file="thumb_v2_C00_PALM_C01_INTEGRATED.stl" />
+    <mesh name="thumb_v2_DC15_A01_CASE_B_DUMMY" content_type="model/stl" file="thumb_v2_DC15_A01_CASE_B_DUMMY.stl" />
+    <mesh name="thumb_v2_DC15_A01_CASE_F_DUMMY" content_type="model/stl" file="thumb_v2_DC15_A01_CASE_F_DUMMY.stl" />
+    <mesh name="thumb_v2_DC15_A01_CASE_M_DUMMY" content_type="model/stl" file="thumb_v2_DC15_A01_CASE_M_DUMMY.stl" />
+    <mesh name="thumb_v2_DC15_A01_HORN_DUMMY" content_type="model/stl" file="thumb_v2_DC15_A01_HORN_DUMMY.stl" />
+    <mesh name="thumb_v2_DC15_A01_LED_CAP2_DUMMY" content_type="model/stl" file="thumb_v2_DC15_A01_LED_CAP2_DUMMY.stl" />
+    <mesh name="thumb_v2_DOGlove_lra_holder" content_type="model/stl" file="thumb_v2_DOGlove_lra_holder.stl" />
+    <mesh name="thumb_v2_DOGlove_Thumb_distal_M3" content_type="model/stl" file="thumb_v2_DOGlove_Thumb_distal_M3.stl" />
+    <mesh name="thumb_v2_M3_thin_nut___Thumb_Carrier_Yaw" content_type="model/stl" file="thumb_v2_M3_thin_nut___Thumb_Carrier_Yaw.stl" />
+    <mesh name="thumb_v2_M3_thin_nut___Thumb_H" content_type="model/stl" file="thumb_v2_M3_thin_nut___Thumb_H.stl" />
+    <mesh name="thumb_v2_M3x10_low_head___Thumb_Base_Pitch" content_type="model/stl" file="thumb_v2_M3x10_low_head___Thumb_Base_Pitch.stl" />
+    <mesh name="thumb_v2_M3x10_low_head___Thumb_Carrier_Yaw" content_type="model/stl" file="thumb_v2_M3x10_low_head___Thumb_Carrier_Yaw.stl" />
+    <mesh name="thumb_v2_M3x10_low_head___Thumb_H" content_type="model/stl" file="thumb_v2_M3x10_low_head___Thumb_H.stl" />
+    <mesh name="thumb_v2_PHS_1_7X20_5_DC10" content_type="model/stl" file="thumb_v2_PHS_1_7X20_5_DC10.stl" />
+    <mesh name="thumb_v2_PHS_1_7X20_5_DC10_1" content_type="model/stl" file="thumb_v2_PHS_1_7X20_5_DC10_1.stl" />
+    <mesh name="thumb_v2_THUMB_SHAFT_SINGLE_EYES_M3" content_type="model/stl" file="thumb_v2_THUMB_SHAFT_SINGLE_EYES_M3.stl" />
   </asset>
   <worldbody>
     <body name="palm_base">
@@ -105,6 +96,13 @@
           <joint name="j6" type="hinge" axis="-0.9961939372998 0.08716443820225 -1.339761634966e-13" />
           <body name="link_j7" pos="0.002405785332061 0.02749548797284 0.004973164291647">
             <joint name="j7" type="hinge" axis="0.9961939372998 -0.08716443820203 -1.549385619803e-13" />
+            <!-- Fixed preview attachment at the FGH end-pivot hole. -->
+            <body name="index_vibration_mount" pos="0.002771756635 0.04601884973 -0.02884483852" quat="-0.01653410765 0.737059451 0.6753846343 0.01804397034">
+              <geom name="index_distal_geom" mesh="thumb_v2_DOGlove_Thumb_distal_M3" pos="-0.0297123 0 0.0426753" quat="-0.462931 1.79028e-06 0.886395 1.79028e-06" rgba="0.290196 0.490196 0.639216 1" density="0" />
+              <body name="index_lra_holder" pos="0.01436878199 0 0.01000414832" quat="0.327339 0.626775 -0.626777 -0.327341">
+                <geom name="index_lra_holder_geom" mesh="thumb_v2_DOGlove_lra_holder" pos="0 0 -0.005" rgba="0.796078 0.823529 0.937255 1" density="0" />
+              </body>
+            </body>
             <geom name="geom_120" mesh="part_64" pos="-0.001028924881074 0.01692193860206 -0.002496141668761" quat="0.7163816970139 -0.1597124779435 0.1742971120946 0.65643712973" rgba="0.6156862745098 0.8117647058824 0.9294117647059 1" />
             <inertial pos="0.001522613360719 0.03174251169252 0.002421174667999" mass="0.002550840561672" fullinertia="1.355296689483e-06 6.058914668605e-07 7.636254742518e-07 -6.607692482723e-08 1.006417022271e-08 1.150224284894e-07" />
           </body>
@@ -153,6 +151,12 @@
           <joint name="j14" type="hinge" axis="0.9999275205423 0.01203967035161 1.688745257119e-19" />
           <body name="link_j15" pos="-0.0004005416729877 0.03326608040317 0.01513396385544">
             <joint name="j15" type="hinge" axis="-0.9999275205423 -0.01203967035161 -1.492369289739e-19" />
+            <body name="middle_vibration_mount" pos="0.0007287447568 0.043299195 -0.01041674888" quat="-0.1315661245 0.6907114926 0.6990781001 0.1299915335">
+              <geom name="middle_distal_geom" mesh="thumb_v2_DOGlove_Thumb_distal_M3" pos="-0.0297123 0 0.0426753" quat="-0.462931 1.79028e-06 0.886395 1.79028e-06" rgba="0.290196 0.490196 0.639216 1" density="0" />
+              <body name="middle_lra_holder" pos="0.01436878199 0 0.01000414832" quat="0.327339 0.626775 -0.626777 -0.327341">
+                <geom name="middle_lra_holder_geom" mesh="thumb_v2_DOGlove_lra_holder" pos="0 0 -0.005" rgba="0.796078 0.823529 0.937255 1" density="0" />
+              </body>
+            </body>
             <geom name="geom_112" mesh="part_00" pos="-0.0003729639860066 0.03097567814464 0.05657616909627" quat="0.7024742254583 0.02285958473241 -0.02258599988888 0.7109833152484" rgba="0.6470588235294 0.6470588235294 0.6470588235294 1" />
             <inertial pos="0.0009998132438156 0.0207862187915 0.008254194521508" mass="0.002030469050464" fullinertia="8.242016216479e-07 3.936878002611e-07 4.32753738618e-07 5.184371799918e-09 3.045072499202e-11 -2.529015915781e-09" />
           </body>
@@ -200,6 +204,12 @@
           <joint name="j22" type="hinge" axis="0.9998761242448 -0.01573963675661 2.893312820674e-18" />
           <body name="link_j24" pos="0.0006012757765059 0.0388319821141 0.002184076995747">
             <joint name="j24" type="hinge" axis="-0.9998761242448 0.01573963675661 -4.413860927196e-18" />
+            <body name="little_vibration_mount" pos="0.002205174773 0.04478512622 -0.01780665231" quat="-0.08049198792 0.707943249 0.6968868068 0.08176903177">
+              <geom name="little_distal_geom" mesh="thumb_v2_DOGlove_Thumb_distal_M3" pos="-0.0297123 0 0.0426753" quat="-0.462931 1.79028e-06 0.886395 1.79028e-06" rgba="0.290196 0.490196 0.639216 1" density="0" />
+              <body name="little_lra_holder" pos="0.01436878199 0 0.01000414832" quat="0.327339 0.626775 -0.626777 -0.327341">
+                <geom name="little_lra_holder_geom" mesh="thumb_v2_DOGlove_lra_holder" pos="0 0 -0.005" rgba="0.796078 0.823529 0.937255 1" density="0" />
+              </body>
+            </body>
             <geom name="geom_124" mesh="part_44" pos="0.00301184058685 0.0007285741723156 0.03083254725582" quat="-0.463952262209 0.5408544581056 0.4554958343907 -0.5336181203737" rgba="0.4980392156863 0.4980392156863 0.4980392156863 1" />
             <inertial pos="0.001884840458991 0.02443556855237 0.004232870865599" mass="0.002476159304965" fullinertia="1.046844677417e-06 4.290587825169e-07 6.218063814116e-07 -9.727340673382e-09 4.869064006792e-10 3.093121476115e-08" />
           </body>
@@ -247,6 +257,12 @@
           <joint name="j30" type="hinge" axis="-0.999965536642 -0.008302139979318 4.680312447777e-19" />
           <body name="link_j31" pos="-0.0002555856869889 0.03078445789695 0.01089040187263">
             <joint name="j31" type="hinge" axis="0.999965536642 0.008302139979318 -4.680313705537e-19" />
+            <body name="ring_vibration_mount" pos="-0.001988166613 0.05879183949 -0.006440953516" quat="-0.1753581403 0.6823524295 0.6880411271 0.1739082859">
+              <geom name="ring_distal_geom" mesh="thumb_v2_DOGlove_Thumb_distal_M3" pos="-0.0297123 0 0.0426753" quat="-0.462931 1.79028e-06 0.886395 1.79028e-06" rgba="0.290196 0.490196 0.639216 1" density="0" />
+              <body name="ring_lra_holder" pos="0.01436878199 0 0.01000414832" quat="0.327339 0.626775 -0.626777 -0.327341">
+                <geom name="ring_lra_holder_geom" mesh="thumb_v2_DOGlove_lra_holder" pos="0 0 -0.005" rgba="0.796078 0.823529 0.937255 1" density="0" />
+              </body>
+            </body>
             <geom name="geom_113" mesh="part_11" pos="8.525988917847e-06 -0.001026927407256 0.03978495801818" quat="0.4787806682067 -0.5163619183739 -0.4830842258377 0.520354755673" rgba="0.9176470588235 0.9176470588235 0.9176470588235 1" />
             <inertial pos="-0.001755095538416 0.03071919439635 0.01452929263236" mass="0.00304153658009" fullinertia="1.669257464302e-06 5.332774810779e-07 1.140698905725e-06 9.432040024952e-09 -3.804577771159e-10 4.582489167986e-08" />
           </body>
@@ -273,67 +289,137 @@
         <geom name="geom_088" mesh="part_48" pos="-0.01433345758172 -0.02011969176337 0" quat="0.9999913841234 -9.064235105554e-29 -3.866408825045e-27 0.004151105755074" rgba="0.9725490196078 0.5294117647059 0.003921568627451 1" />
         <inertial pos="-0.001309806393071 0.004714655133354 0.01669037753507" mass="0.0263305359198" fullinertia="7.456981507632e-06 2.762976384522e-06 7.623939097189e-06 -5.091293830338e-08 9.950766355566e-09 7.855507875222e-08" />
       </body>
-      <body name="link_thumb_mcp_abduction" pos="-0.07315715053509 -0.0537335946371 0.01439186532423">
-        <joint name="thumb_mcp_abduction" type="hinge" axis="7.346769960852e-17 -1.1901946542e-17 1" />
-        <body name="link_thumb_A" pos="-0.03551670132318 0.0215203723741 3.753941602014e-15">
-          <joint name="thumb_A" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-          <geom name="geom_028" mesh="part_42" pos="-0.008218373513866 0.02001842603169 -9.079542673263e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-          <geom name="geom_029" mesh="part_17" pos="-0.008218373513866 0.02001842603169 -9.079542673263e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.521568627451 0.5411764705882 0.5725490196078 1" />
-          <geom name="geom_030" mesh="part_53" pos="-0.008218373513866 0.02001842603169 -9.079542673263e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.5450980392157 0.6862745098039 0.8352941176471 1" />
-          <inertial pos="0.0010754938406 -0.0007694324218957 0.001589338207642" mass="0.001211557977408" fullinertia="6.245422931185e-08 4.865517585795e-08 4.234014111495e-08 6.354032056634e-09 2.933105456448e-09 1.086720740303e-08" />
-        </body>
-        <body name="link_thumb_D" pos="-0.04996063037364 0.03717961748953 1.066334520683e-14">
-          <joint name="thumb_D" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-          <body name="link_thumb_C" pos="-0.003813922148578 -0.008849418409732 0.008588964425146">
-            <joint name="thumb_C" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-            <geom name="geom_026" mesh="part_22" pos="0.01003947768517 0.013208599326 -0.008588964425162" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-            <geom name="geom_027" mesh="part_10" pos="0.01003947768517 0.013208599326 -0.008588964425162" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7058823529412 0.8196078431373 0.8588235294118 1" />
-            <inertial pos="0.003943784202562 -0.008072383096022 0.0002044378283922" mass="0.0007915626448141" fullinertia="5.522288758733e-08 3.95078637815e-08 4.041359495183e-08 1.747175228747e-08 -3.34597796645e-09 4.835152414938e-09" />
-          </body>
-          <geom name="geom_009" mesh="part_18" pos="0.006225555536597 0.004359180916268 -1.598894627808e-14" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.8588235294118 0.8156862745098 0.6980392156863 1" />
-          <geom name="geom_010" mesh="part_05" pos="0.006225555536597 0.004359180916268 -1.598894627808e-14" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-          <geom name="geom_011" mesh="part_13" pos="0.006225555536597 0.004359180916268 -1.598894627808e-14" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.9098039215686 0.921568627451 0.9372549019608 1" />
-          <inertial pos="-0.01288920575446 0.006455210212013 0.04555698760029" mass="0.002427813258246" fullinertia="1.837725191227e-06 1.618463148546e-06 7.074447442638e-07 3.303283915492e-07 3.937954684293e-07 -5.000174361847e-07" />
-        </body>
-        <body name="link_thumb_E" pos="-0.05171763550622 0.04509356593388 0.003000000000013">
-          <joint name="thumb_E" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-          <body name="link_thumb_F" pos="-0.03823627543875 0.0370854202571 0.06699765469353">
-            <joint name="thumb_F" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-            <body name="link_thumb_H" pos="0.001355042106461 -0.01623146440749 -0.04773931807205">
-              <joint name="thumb_H" type="hinge" axis="0.819152044289 0.573576436351 1.911097706334e-16" />
-              <geom name="geom_031" mesh="part_52" pos="0.04486379400146 -0.02440872337769 -0.02225833662149" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.8509803921569 0.7686274509804 0.8901960784314 1" />
-              <inertial pos="0.01243963191571 0.01134992596184 -0.00353162267309" mass="0.002764781391318" fullinertia="2.568537163553e-07 3.479270267019e-07 4.381903609482e-07 -1.251109318461e-07 -2.679163575966e-09 3.826242120752e-09" />
+      <geom pos="-0.01115715053509 -0.0337335946371 0.007391865324229" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.180392 0.278431 0.521569 1" density="0" mesh="thumb_v2_C00_PALM_C01_INTEGRATED" name="thumb_v2_geom_000" />
+      <body name="link_thumb_mcp_abduction" pos="-0.01115715053509 -0.0337335946371 0.007391865324229">
+        <body name="thumb_v2_thumb_shaft_single_eyes_m3" pos="-0.0575 0.011 -0.0035" quat="0.430587 -0.115375 0.231681 0.864643">
+          <inertial pos="0.00552123 0.0140387 0" quat="0.65318 0.270842 -0.65318 0.270842" mass="9.23995e-07" diaginertia="1.26623e-10 1.09477e-10 2.01533e-11" />
+          <joint name="thumb_base_pitch" range="-1.0472 0" actuatorfrcrange="-1 1" axis="0.602567 0.798068 0" damping="0.01" armature="0.00005" />
+          <geom pos="0.064137 -0.0164734 0.012" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="thumb_v2_THUMB_SHAFT_SINGLE_EYES_M3" name="thumb_v2_geom_001" />
+          <body name="thumb_v2_01_servo_carrier_double_ear_m3" pos="0.0169616 0.0191456 0" quat="0.999048 0 0 -0.0436194">
+            <inertial pos="0.0203923 -0.0154329 0.00944054" quat="0.243885 0.599171 -0.204762 0.734566" mass="5.47135e-06" diaginertia="2.49777e-09 2.42942e-09 3.38343e-10" />
+            <joint name="thumb_carrier_yaw" range="-0.610865 0" actuatorfrcrange="-1 1" axis="0 0 -1" damping="0.01" armature="0.00005" />
+            <geom pos="0.0471754 -0.035619 0.012" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="thumb_v2__01_SERVO_CARRIER_DOUBLE_EAR_M3" name="thumb_v2_geom_002" />
+            <body name="thumb_v2_m3x10_low_head___thumb_carrier_yaw" pos="0.0471754 -0.035619 0.012" quat="1 0 0 0">
+              <inertial pos="-0.0471754 0.035619 -0.0107391" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.631373 0.670588 1" density="0" mesh="thumb_v2_M3x10_low_head___Thumb_Carrier_Yaw" name="thumb_v2_geom_003" />
             </body>
-            <geom name="geom_022" mesh="part_55" pos="0.04621883610792 -0.04064018778518 -0.06999765469354" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-            <geom name="geom_023" mesh="part_19" pos="0.04621883610792 -0.04064018778518 -0.06999765469354" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.9098039215686 0.6980392156863 0.5843137254902 1" />
-            <inertial pos="0.006745619351947 -0.02140897196706 -0.01407007562956" mass="0.002546012049833" fullinertia="1.273473136041e-06 1.026004835532e-06 7.326106630922e-07 3.429041327842e-07 -6.769658145348e-08 8.861117201802e-08" />
+            <body name="thumb_v2_m3_thin_nut___thumb_carrier_yaw" pos="0 0 -0.004" quat="1.32679e-06 0 0 1">
+              <inertial pos="0 0 -0.0009" mass="3.44316e-08" diaginertia="1e-12 1e-12 1e-12" />
+              <geom pos="0.0471754 -0.035619 0.016" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.631373 0.670588 1" density="0" mesh="thumb_v2_M3_thin_nut___Thumb_Carrier_Yaw" name="thumb_v2_geom_004" />
+            </body>
+            <body name="thumb_v2_ad01" pos="0.0303266 -0.0228976 0.008" quat="1 0 0 0">
+              <inertial pos="6.88535e-05 -4.81572e-06 0.00202392" quat="0.0247634 0.704207 -0.0245912 0.709137" mass="9.84445e-07" diaginertia="5.74301e-11 3.04031e-11 2.9668e-11" />
+              <joint name="thumb_A" range="-0.175077 1.21899" actuatorfrcrange="-1 1" damping="0.01" armature="0.00005" />
+              <geom pos="-0.00613619 -0.0202006 0.004" quat="0.819937 0 0 -0.572453" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="thumb_v2_AD01" name="thumb_v2_geom_005" />
+              <body name="thumb_v2_dc15_a01_horn_dummy_2" pos="0 0 0.0069" quat="0.662328 -0.66233 -0.24763 0.247629">
+                <inertial pos="0 0.00109827 -3.55573e-06" quat="0.500053 0.499947 0.500053 0.499947" mass="5.77211e-07" diaginertia="1.81813e-11 9.92976e-12 9.8919e-12" />
+                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="thumb_v2_DC15_A01_HORN_DUMMY" name="thumb_v2_geom_006" />
+                <body name="thumb_v2_mate_connector_1" pos="-0.0911318 0.0173689 0.0256835" quat="0.0736765 0.127609 0.494543 -0.856571">
+                  <inertial pos="0 0 0" mass="1e-08" diaginertia="1e-12 1e-12 1e-12" />
+                </body>
+              </body>
+            </body>
+            <body name="thumb_v2_ad03" pos="0.0565213 -0.0430788 0.008" quat="1 0 0 0">
+              <inertial pos="0.00490332 -0.0173599 0.00199694" quat="0.383939 0.585246 -0.396452 0.594057" mass="1.59506e-06" diaginertia="3.43294e-10 3.31033e-10 1.65026e-11" />
+              <joint name="thumb_D" damping="0.01" armature="0.00005" />
+              <geom pos="0.00349836 0.0114349 0.004" quat="0.827012 0 0 -0.562185" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="thumb_v2_AD03" name="thumb_v2_geom_007" />
+              <body name="thumb_v2_ad02" pos="-0.00826296 -8.62481e-06 0" quat="0.999962 0 0 -0.00869794">
+                <inertial pos="-0.0132197 0.010111 -0.00194051" quat="0.226693 0.669982 -0.226844 0.669535" mass="1.13873e-06" diaginertia="1.37172e-10 1.32398e-10 7.80334e-12" />
+                <joint name="thumb_C" range="-0.306877 2.66018" actuatorfrcrange="-1 1" axis="0 0 -1" damping="0.01" armature="0.00005" />
+                <geom pos="-0.00631399 0.0151465 0.004" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.85098 0.356863 0.356863 1" density="0" mesh="thumb_v2_AD02" name="thumb_v2_geom_008" />
+              </body>
+              <body name="thumb_v2_doglove_thumb_distal_m3" pos="0.012755 -0.0385724 0.002" quat="0.584785 -0.584787 0.397525 -0.397524">
+                <inertial pos="0.00624384 1.16607e-05 0.00434722" quat="0.00082788 0.46293 -0.00158354 0.886393" mass="1.96612e-06" diaginertia="1.16306e-10 1.06659e-10 5.77849e-11" />
+                <joint name="thumb_H" axis="0 1 0" damping="0.01" armature="0.00005" />
+                <geom pos="-0.0297123 0 0.0426753" quat="-0.462931 1.79028e-06 0.886395 1.79028e-06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.290196 0.490196 0.639216 1" density="0" mesh="thumb_v2_DOGlove_Thumb_distal_M3" name="thumb_v2_geom_009" />
+                <body name="thumb_v2_m3x10_low_head___thumb_h" pos="0 0.0037 0" quat="0.886395 0 0.462931 0">
+                  <inertial pos="0 -0.00273906 0" quat="0.707107 0.707107 0 0" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+                  <geom pos="0.052 -0.0037 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.631373 0.670588 1" density="0" mesh="thumb_v2_M3x10_low_head___Thumb_H" name="thumb_v2_geom_010" />
+                </body>
+                <body name="thumb_v2_m3_thin_nut___thumb_h" pos="0 -0.0037 0" quat="0.886395 0 0.462931 0">
+                  <inertial pos="0 -0.0009 0" mass="3.44316e-08" diaginertia="1e-12 1e-12 1e-12" />
+                  <geom pos="0.052 0.0037 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.631373 0.670588 1" density="0" mesh="thumb_v2_M3_thin_nut___Thumb_H" name="thumb_v2_geom_011" />
+                </body>
+                <body name="thumb_v2_doglove_lra_holder_2" pos="0.01436878199 0 0.01000414832" quat="0.327339 0.626775 -0.626777 -0.327341">
+                  <inertial pos="1.90899e-09 -0.000146366 -0.00275499" quat="0.00546664 0.707086 0.00546664 0.707086" mass="7.11351e-07" diaginertia="2.93559e-11 2.08479e-11 1.12813e-11" />
+                  <geom pos="0 0 -0.005" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.796078 0.823529 0.937255 1" density="0" mesh="thumb_v2_DOGlove_lra_holder" name="thumb_v2_geom_012" />
+                </body>
+              </body>
+            </body>
+            <body name="thumb_v2_dc15_a01_case_f_dummy_2" pos="0.0243411 -0.0183783 0.0158" quat="1.18767e-06 0.895145 0.445776 5.91453e-07">
+              <inertial pos="3.28428e-05 -0.000584188 -0.00183177" quat="0.499355 0.500342 -0.498869 0.50143" mass="2.0715e-06" diaginertia="2.65791e-10 1.96541e-10 7.34416e-11" />
+              <geom pos="0 0.0075 -0.0035" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="thumb_v2_DC15_A01_CASE_F_DUMMY" name="thumb_v2_geom_013" />
+              <body name="thumb_v2_bts2_m2_6x8_4" pos="0 0.0075 0.0014" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105">
+                <inertial pos="0 -0.00220763 0" mass="6.88033e-08" diaginertia="1e-12 1e-12 1e-12" />
+                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.768627 0.886275 0.952941 1" density="0" mesh="thumb_v2_BTS2_M2_6X8" name="thumb_v2_geom_014" />
+                <body name="thumb_v2_phs_1_7x20_5_dc10_22" pos="0.0084 -0.0029 0.0045">
+                  <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10_1" name="thumb_v2_geom_015" />
+                  <body name="thumb_v2_phs_1_7x20_5_dc10_19" pos="-0.0133 0 -0.0274">
+                    <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10_1" name="thumb_v2_geom_016" />
+                  </body>
+                </body>
+              </body>
+              <body name="thumb_v2_b3b_eh_5" pos="0.0077 -0.0015 -0.0139" quat="0.499998 -0.5 0.500002 -0.5">
+                <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="thumb_v2_B3B_EH" name="thumb_v2_geom_017" />
+                <body name="thumb_v2_phs_1_7x20_5_dc10_16" pos="0.0104 -0.0124 -0.0161" quat="9.38184e-07 -0.707108 9.38187e-07 0.707105">
+                  <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10" name="thumb_v2_geom_018" />
+                  <body name="thumb_v2_phs_1_7x20_5_dc10_23" pos="0 0 0.0239">
+                    <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10" name="thumb_v2_geom_019" />
+                    <body name="thumb_v2_dc15_a01_case_m_dummy_2" pos="-0.0084 -0.002 -0.0045" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105">
+                      <inertial pos="1.10577e-05 -0.00737527 -0.0072204" quat="0.499233 0.500886 -0.500164 0.499715" mass="9.54609e-06" diaginertia="1.21078e-09 1.09542e-09 4.70499e-10" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.972549 0.529412 0.00392157 1" density="0" mesh="thumb_v2_DC15_A01_CASE_M_DUMMY" name="thumb_v2_geom_020" />
+                      <body name="thumb_v2_phs_1_7x20_5_dc10_17" pos="0.0084 0.0045 0.002" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105">
+                        <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10" name="thumb_v2_geom_021" />
+                        <body name="thumb_v2_phs_1_7x20_5_dc10_20" pos="0.0035 0 -0.0274">
+                          <inertial pos="0 -0.0184203 0" quat="0.707107 0.707107 0 0" mass="1.83233e-05" diaginertia="3.07941e-11 3.07941e-11 9.06335e-12" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.980392 0.713726 0.00392157 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10" name="thumb_v2_geom_022" />
+                          <body name="thumb_v2_dc15_a01_led_cap2_dummy_2" pos="0.0049 -0.0196 0.0304" quat="0.707105 0.707108 0 0">
+                            <inertial pos="0 0.000793529 4.24314e-05" mass="3.16406e-08" diaginertia="1e-12 1e-12 1e-12" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.647059 0.647059 0.647059 1" density="0" mesh="thumb_v2_DC15_A01_LED_CAP2_DUMMY" name="thumb_v2_geom_023" />
+                            <body name="thumb_v2_dc15_a01_case_b_dummy_2" pos="0 -0.0075 0.0019" quat="1.76042e-12 1.32679e-06 1 1.32679e-06">
+                              <inertial pos="1.51956e-05 -0.00769571 0.00246338" quat="0.49812 0.501359 -0.501374 0.499139" mass="2.59492e-06" diaginertia="3.38984e-10 2.6919e-10 8.08124e-11" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="thumb_v2_DC15_A01_CASE_B_DUMMY" name="thumb_v2_geom_024" />
+                              <body name="thumb_v2_phs_1_7x20_5_dc10_21" pos="-0.0084 -0.0194 0.0215" quat="9.38184e-07 9.38187e-07 -0.707108 -0.707105">
+                                <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10_1" name="thumb_v2_geom_025" />
+                                <body name="thumb_v2_dc15_a01_horn_dummy__1_" pos="0.0754413 0.0197689 -0.0245918" quat="0.499522 0.865202 -0.0218096 0.0377756">
+                                  <inertial pos="0 0 0" mass="1e-08" diaginertia="1e-12 1e-12 1e-12" />
+                                  <body name="thumb_v2_b3b_eh_4" pos="-0.0728018 0.05202 0.00711168" quat="0.638502 0.36864 0.585077 0.337793">
+                                    <inertial pos="0 0.001894 -4.96048e-06" quat="0.0938559 0.70085 0.0938559 0.70085" mass="1.0703e-07" diaginertia="1.44009e-12 1.20946e-12 1e-12" />
+                                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.231373 0.380392 0.705882 1" density="0" mesh="thumb_v2_B3B_EH" name="thumb_v2_geom_026" />
+                                    <body name="thumb_v2_phs_1_7x20_5_dc10_18" pos="0.0135 -0.0124 -0.0161" quat="9.38184e-07 0.707108 -9.38187e-07 0.707105">
+                                      <inertial pos="0 -0.00924728 0" quat="0.707107 0.707107 0 0" mass="4.03885e-08" diaginertia="1.95687e-12 1.95687e-12 1e-12" />
+                                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.615686 0.811765 0.929412 1" density="0" mesh="thumb_v2_PHS_1_7X20_5_DC10_1" name="thumb_v2_geom_027" />
+                                      <body name="thumb_v2_bts2_m2_6x8_5" pos="0.0084 0.0029 -0.0045">
+                                        <inertial pos="0 -0.004 0" quat="0.707107 0.707107 0 0" mass="5.40354e-05" diaginertia="3.19411e-10 3.19411e-10 6.24447e-11" />
+                                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.917647 0.917647 0.917647 1" density="0" mesh="thumb_v2_BTS2_M2_6X8_1" name="thumb_v2_geom_028" />
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
           </body>
-          <geom name="geom_024" mesh="part_23" pos="0.007982560669172 -0.003554767528082 -0.003000000000018" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-          <geom name="geom_025" mesh="part_14" pos="0.007982560669172 -0.003554767528082 -0.003000000000018" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.9529411764706 0.8392156862745 0.6549019607843 1" />
-          <inertial pos="-0.01989732636614 0.02134937715053 0.03701586386201" mass="0.002361123966201" fullinertia="1.673013112901e-06 1.507350582693e-06 7.313762602273e-07 3.412538365322e-07 5.679109876009e-07 -7.242435306781e-07" />
         </body>
-        <geom name="geom_012" mesh="part_36" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.8588235294118 0.8156862745098 0.6980392156863 1" />
-        <geom name="geom_013" mesh="part_56" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.8588235294118 0.8156862745098 0.6980392156863 1" />
-        <geom name="geom_014" mesh="part_33" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_015" mesh="part_41" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_016" mesh="part_25" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_017" mesh="part_24" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_018" mesh="part_31" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_019" mesh="part_15" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-        <geom name="geom_020" mesh="part_06" pos="-0.03768040525564 0.03876709293922 -0.0006196350001253" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.956862745098 0.8627450980392 0.4862745098039 1" />
-        <geom name="geom_021" mesh="part_49" pos="-0.04373507483705 0.04153879840579 -5.325601071249e-15" quat="0.1102867449956 -0.508881465748 -0.4909578941398 0.6984531722874" rgba="0.843137254902 0.8588235294118 0.878431372549 1" />
-        <inertial pos="-0.01556384572995 0.0225751753523 -0.0001465380658762" mass="0.02531297049119" fullinertia="6.964294496747e-06 7.423140948827e-06 7.144637160421e-06 1.563817714448e-06 -9.056264041249e-08 2.778915685275e-07" />
+        <body name="thumb_v2_m3x10_low_head___thumb_base_pitch">
+          <inertial pos="-0.0587609 0.011 -0.0035" quat="0.5 0.5 0.5 0.5" mass="1.13873e-07" diaginertia="1.68414e-12 1.68414e-12 1e-12" />
+          <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.631373 0.670588 1" density="0" mesh="thumb_v2_M3x10_low_head___Thumb_Base_Pitch" name="thumb_v2_geom_029" />
+        </body>
       </body>
-      <geom name="geom_000" mesh="part_60" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_001" mesh="part_08" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_002" mesh="part_63" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_003" mesh="part_50" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_004" mesh="part_45" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_005" mesh="part_58" pos="-0.01115715053509 -0.0937335946371 0.007391865324229" quat="1 0 0 0" rgba="0.8078431372549 0.8313725490196 0.8549019607843 1" />
-      <geom name="geom_006" mesh="part_26" pos="-0.08515715053508 0.005378405362809 0.01439186532423" quat="0.3152112577341 -0.6329627658857 -0.3152112577341 0.6329627658857" rgba="0.7686274509804 0.7921568627451 0.8156862745098 1" />
-      <geom name="geom_007" mesh="part_27" pos="-0.08515715053508 0.005378405362809 0.01439186532423" quat="0.3152112577341 -0.6329627658857 -0.3152112577341 0.6329627658857" rgba="0.843137254902 0.8588235294118 0.878431372549 1" />
-      <geom name="geom_008" mesh="part_39" pos="-0.01115715053509 -0.0337335946371 0.007391865324229" quat="1 0 0 0" rgba="0.2313725490196 0.3803921568627 0.7058823529412 1" />
-      <inertial pos="-0.02698356970675 -0.02604816849026 0.01809672435966" mass="0.03954581619357" fullinertia="5.062145272654e-05 6.211264226034e-05 0.0001075279865558 -9.120700367206e-06 -5.389191192841e-07 -3.535423332132e-07" />
     </body>
   </worldbody>
   <actuator>
@@ -341,7 +427,6 @@
     <position name="middle_mcp_abduction" joint="middle_mcp_abduction" />
     <position name="little_mcp_abduction" joint="little_mcp_abduction" />
     <position name="ring_mcp_abduction" joint="ring_mcp_abduction" />
-    <position name="thumb_mcp_abduction" joint="thumb_mcp_abduction" />
     <position name="j2" joint="j2" />
     <position name="j3" joint="j3" />
     <position name="j6" joint="j6" />
@@ -354,9 +439,6 @@
     <position name="j26" joint="j26" />
     <position name="j28" joint="j28" />
     <position name="j30" joint="j30" />
-    <position name="thumb_A" joint="thumb_A" />
-    <position name="thumb_D" joint="thumb_D" />
-    <position name="thumb_E" joint="thumb_E" />
     <position name="j5" joint="j5" />
     <position name="j7" joint="j7" />
     <position name="j13" joint="j13" />
@@ -365,9 +447,12 @@
     <position name="j24" joint="j24" />
     <position name="j29" joint="j29" />
     <position name="j31" joint="j31" />
-    <position name="thumb_C" joint="thumb_C" />
-    <position name="thumb_F" joint="thumb_F" />
-    <position name="thumb_H" joint="thumb_H" />
+    <position name="thumb_base_pitch" joint="thumb_base_pitch" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-1.0472 0" />
+    <position name="thumb_carrier_yaw" joint="thumb_carrier_yaw" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-0.610865 0" />
+    <position name="thumb_A" joint="thumb_A" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-0.175077 1.21899" />
+    <position name="thumb_D" joint="thumb_D" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-1.570796326795 1.570796326795" />
+    <position name="thumb_C" joint="thumb_C" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-0.306877 2.66018" />
+    <position name="thumb_H" joint="thumb_H" kp="5" dampratio="1" forcerange="-0.05 0.05" ctrlrange="-1.570796326795 1.570796326795" />
   </actuator>
   <equality>
     <connect name="closing_j4_1" body1="link_j5" body2="link_j2" anchor="-0.0007961420024208 -0.009099029976022 0.0146746392258" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
@@ -386,9 +471,7 @@
     <connect name="closing_j27_2" body1="link_j29" body2="link_j26" anchor="0.009283807643223 -0.0100561653074 0.01400341672201" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
     <connect name="closing_j32_1" body1="link_j31" body2="link_j28" anchor="-0.003022002344367 0.002637656805728 0.03549727704213" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
     <connect name="closing_j32_2" body1="link_j31" body2="link_j28" anchor="-0.01302165771079 0.002554635405935 0.03549727704213" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
-    <connect name="closing_thumb_B_1" body1="link_thumb_A" body2="link_thumb_C" anchor="-0.002810396982234 -0.007144396643643 0.009056448837337" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
-    <connect name="closing_thumb_B_2" body1="link_thumb_A" body2="link_thumb_C" anchor="0.005381123460656 -0.001408632280133 0.009056448837337" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
-    <connect name="closing_thumb_G_1" body1="link_thumb_F" body2="link_thumb_D" anchor="0.01868704537766 -0.03209255167443 0.01188926774447" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
-    <connect name="closing_thumb_G_2" body1="link_thumb_F" body2="link_thumb_D" anchor="0.02687856582055 -0.02635678731092 0.01188926774447" solref="0.01 1" solimp="0.99 0.999 0.001 0.5 2" />
+    <connect name="closing_thumb_B_1" body1="thumb_v2_ad01" body2="thumb_v2_ad02" anchor="-0.00826417 0.000578009 1.38778e-17" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
+    <connect name="closing_thumb_B_2" body1="thumb_v2_ad01" body2="thumb_v2_ad02" anchor="-0.00826417 0.000578009 0.01" solref="0.002 1" solimp="0.9999 0.99999 0.001 0.5 2" />
   </equality>
 </mujoco>

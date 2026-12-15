@@ -67,22 +67,27 @@ python tests/hardware/test_motor_connection.py \
 The default connection scan uses 1,000,000 baud and checks IDs 0 through 10.
 Use `--baud` or `--ids` only when you need to override those defaults.
 
-The state-feedback test opens one real-time figure for every motor. Each figure
-contains three stacked subplots for position, velocity, and estimated torque,
-and also shows current, voltage, temperature, PWM, torque state, motion state,
-and hardware errors:
+The state-feedback test opens one large real-time figure with a pane for each
+motor (up to three panes per row). Each pane contains stacked plots for position,
+velocity, and estimated torque. Current, voltage, temperature, PWM, torque state,
+motion state, and hardware errors appear below the plots without covering them.
+For the current three-finger assembly:
 
 ```bash
 python tests/hardware/test_state_feedback.py \
-  --device /dev/ttyUSB0
+  --device /dev/ttyUSB0 --ids 5 3 4 --names Thumb Index Middle
 ```
 
 By default it uses 1,000,000 baud, scans IDs 0 through 10, and plots every
 healthy XL330 it finds. Explicit `--ids` and `--names` remain available when a
 specific subset or custom labels are needed.
 
-Both programs are read-only and accept `--simulate`. The plotting implementation
-is reusable from `src/utils/debugging/realtime_motor_plot.py`. Torque is explicitly
+Both programs accept `--simulate`. The connection report is read-only. The
+state-feedback program disables torque on all selected motors at startup and
+verifies it is off before opening the figure; it aborts if this fails. It then
+only reads telemetry and leaves torque off on exit.
+The plotting implementation is reusable from
+`src/utils/debugging/realtime_motor_plot.py`. Torque is explicitly
 shown as an estimate derived from current and the model's 5 V stall rating;
 XL330 input-current feedback is not a calibrated torque measurement.
 

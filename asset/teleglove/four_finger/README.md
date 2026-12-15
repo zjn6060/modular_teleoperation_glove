@@ -6,8 +6,12 @@
 
 ```bash
 conda activate teleglove_deployment
-python3 tests/simulation/view_teleglove.py --fingers 4
+python -m mujoco.viewer --mjcf=asset/teleglove/four_finger/scene.xml
 ```
+
+本页描述保留的标定四指模型（食指、中指、无名指、小指）。通用预览
+`tests/simulation/view_teleglove.py --fingers N` 现在始终从拇指开始，
+按拇指、食指、中指、无名指、小指截取前 N 指，与此标定模型不同。
 
 - 启动后四根 EF 杆的端点连线与手掌平面平行，初始视角自动居中并拉近；空格切换暂停/运行。
 - Backspace 恢复 EF 水平参考姿态及其控制目标；Shift+Tab 显示右侧面板，展开 Control。
@@ -58,7 +62,8 @@ python3 tests/hardware/glove_zero_calibration.py
 然后选择方向启动：
 
 ```bash
-python3 tests/hardware/teleglove_bridge.py real2sim   # 扭矩关闭，动实物手指，MuJoCo 跟随
+python3 tests/hardware/teleglove_bridge.py real2sim --config asset/config/servos.json
+# 上面显式选择本页的旧四指标定。默认 real2sim 使用新版三指预览（ID 5/3/4）。
 python3 tests/hardware/teleglove_bridge.py sim2real   # 扭矩开启，拖 sidebar 滑块，舵机跟随
 ```
 

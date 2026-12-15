@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Run the TeleGlove real2sim or sim2real experiment.
 
-real2sim leaves torque off; sim2real homes the glove then follows the sliders.
+real2sim defaults to thumb/index/middle IDs 5/3/4 with verified torque off.
+Use --config for the legacy calibrated bridge. sim2real homes that calibrated
+glove then follows the sliders.
 """
 
 import argparse
 import logging
+import math
 import sys
+from contextlib import ExitStack
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -20,9 +24,12 @@ from simulation.teleglove.adapter import (
     SIM2REAL_CURRENT_MA,
     make_bridge,
 )
+from simulation.teleglove.feedback_view import RelativeMotorFeedback
+from simulation.teleglove.model import FINGER_ORDER
 from teleglove import CONFIG_PATH, load_config, motor_configs, open_driver
+from teleglove.lra import LraPulseSession, install_signal_handlers, open_lra_port
 from tests.simulation.view_teleglove import run
-from xl330 import Register
+from xl330 import DriverError, MotorConfig, Register, SafetyError
 from xl330.sessions import check_position_modes, temporary_current_limit, uniform_current_limit
 
 
@@ -52,15 +59,97 @@ def report_settings(driver):
         print(f"{motor_id} | " + " | ".join(map(str, values)))
 
 
+def run_feedback_preview(args, motor_ids, directions):
+    """Read the selected physical fingers into the uncalibrated preview."""
+    motors = [
+        MotorConfig(motor_id=i, name=finger, direction=direction)
+        for finger, i, direction in zip(FINGER_ORDER, motor_ids, directions)
+    ]
+    driver = open_driver(motors, args.device or "/dev/ttyUSB0", args.baud or 1_000_000, args.simulate)
+    try:
+        with driver:
+            if args.settings_only:
+                report_settings(driver)
+                return 0
+            try:
+                failures = driver.disable_torque()
+                if failures:
+                    raise SafetyError("Could not disable torque: " + "; ".join(failures))
+                enabled = [
+                    i for i in motor_ids if driver.read_register(i, Register.TORQUE_ENABLE) != 0
+                ]
+                if enabled:
+                    raise SafetyError(f"Torque remains enabled on motor IDs {enabled}.")
+                print(
+                    "Torque OFF verified. Mapping: "
+                    + ", ".join(f"{m.name}={m.motor_id}" for m in motors)
+                )
+                print("Relative preview: startup finger positions become the model reference.")
+                print("No old calibration is loaded. Backspace re-zeros the current pose.")
+                hook = RelativeMotorFeedback(
+                    driver, motors, rate=args.rate, diagnostics=args.diagnostics
+                )
+                with ExitStack() as resources:
+                    viewer_options = {
+                        "fingers": len(motors), "preview": True, "status_text": hook.status_text
+                    }
+                    if args.lra_device:
+                        fd = None
+                        if not args.simulate:
+                            fd = resources.enter_context(open_lra_port(args.lra_device))
+                        channels = args.lra_channels or list(range(len(motors)))
+                        pulses = resources.enter_context(LraPulseSession(fd, channels))
+                        viewer_options.update(lra=pulses, lra_channels=channels)
+                        print(f"LRA sidebar enabled: {args.lra_device}; channels {channels}.")
+                    run(hook.bind, **viewer_options)
+            finally:
+                failures = driver.disable_torque()
+                if failures:
+                    raise SafetyError("Could not release torque on exit: " + "; ".join(failures))
+    except KeyboardInterrupt:
+        return 130
+    except (DriverError, OSError) as exc:
+        print(f"Glove feedback failed: {exc}", file=sys.stderr)
+        return 1
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     parser.add_argument("mode", choices=("real2sim", "sim2real"))
-    parser.add_argument("--config", type=Path, default=CONFIG_PATH)
+    parser.add_argument(
+        "--config",
+        type=Path,
+        help="Use the legacy calibrated bridge with this config; sim2real defaults to servos.json",
+    )
+    parser.add_argument(
+        "--fingers", type=int, choices=range(1, 6),
+        help="real2sim preview count (default: 3)",
+    )
+    parser.add_argument(
+        "--ids", type=int, nargs="+",
+        help="Motor IDs in thumb-first order (default for 3 fingers: 5 3 4)",
+    )
+    parser.add_argument(
+        "--directions", type=int, choices=(-1, 1), nargs="+",
+        help="Encoder signs in finger order (default: all +1)",
+    )
+    parser.add_argument(
+        "--rate", type=float, default=20.0,
+        help="real2sim preview read rate in Hz (default: 20)",
+    )
     parser.add_argument("--device", help="default: value in the config")
     parser.add_argument("--baud", type=int, help="default: value in the config")
     parser.add_argument("--simulate", action="store_true")
+    parser.add_argument(
+        "--lra-device", help="Enable LRA sidebar output on this MCU port (for example /dev/ttyUSB1)"
+    )
+    parser.add_argument(
+        "--lra-channels", type=int, nargs="+", choices=range(5),
+        help="LRA channels in selected finger order (default: 0 1 2 for three fingers)",
+    )
     parser.add_argument(
         "--settings-only",
         action="store_true",
@@ -101,6 +190,21 @@ def main(argv=None):
     )
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(message)s")
+    if args.lra_channels is not None and not args.lra_device:
+        parser.error("--lra-channels requires --lra-device.")
+    if args.lra_device:
+        if args.mode != "real2sim" or args.config is not None or args.settings_only:
+            parser.error("--lra-device requires the real2sim preview without --config/--settings-only.")
+        if Path(args.lra_device).resolve() == Path(args.device or "/dev/ttyUSB0").resolve():
+            parser.error("Motor feedback and LRA output require different serial ports.")
+    if args.baud is not None and args.baud <= 0:
+        parser.error("--baud must be positive.")
+    if not math.isfinite(args.rate) or not 0 < args.rate <= 100:
+        parser.error("--rate must be finite and in (0, 100].")
+    if (args.mode != "real2sim" or args.config is not None) and any(
+        value is not None for value in (args.fingers, args.ids, args.directions)
+    ):
+        parser.error("--fingers, --ids and --directions require real2sim without --config.")
     if args.current_ma is not None:
         if args.mode != "sim2real" or args.settings_only or args.test_current_ma is not None:
             parser.error(
@@ -118,7 +222,23 @@ def main(argv=None):
         if not 1 <= args.test_current_ma <= 1750:
             parser.error("--test-current-ma must be in 1..1750.")
 
-    config = load_config(args.config)
+    if args.mode == "real2sim" and args.config is None:
+        count = args.fingers if args.fingers is not None else 3
+        if args.ids is None and count > 3:
+            parser.error("Supply --ids in thumb/index/middle/ring/little order for 4 or 5 fingers.")
+        motor_ids = args.ids if args.ids is not None else [5, 3, 4][:count]
+        directions = args.directions if args.directions is not None else [1] * count
+        if len(motor_ids) != count or len(directions) != count:
+            parser.error("--ids and --directions must each contain one value per selected finger.")
+        if len(set(motor_ids)) != count or any(not 0 <= i <= 252 for i in motor_ids):
+            parser.error("Motor IDs must be distinct values in 0..252.")
+        if args.lra_channels is not None and (
+            len(args.lra_channels) != count or len(set(args.lra_channels)) != count
+        ):
+            parser.error("--lra-channels must contain one distinct channel per selected finger.")
+        return run_feedback_preview(args, motor_ids, directions)
+
+    config = load_config(args.config or CONFIG_PATH)
     motors = motor_configs(config)
     driver = open_driver(
         motors, args.device or config["device"], args.baud or config["baudrate"], args.simulate
@@ -159,4 +279,5 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    install_signal_handlers()
+    raise SystemExit(main())
