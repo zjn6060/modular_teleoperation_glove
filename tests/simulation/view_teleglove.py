@@ -15,8 +15,8 @@ if __package__:
     from .view_controls import FingerControls
 else:
     from view_controls import FingerControls
-from simulation.teleglove.model import FINGER_ORDER, model_spec, preview_spec
 from simulation.teleglove.lra_sidebar import LraSidebar
+from simulation.teleglove.model import FINGER_ORDER, model_spec, preview_spec
 
 
 def run(make_hook=None, *, fingers=4, preview=False, status_text=None, lra=None, lra_channels=None):
@@ -52,7 +52,9 @@ def run(make_hook=None, *, fingers=4, preview=False, status_text=None, lra=None,
             print("Motor feedback drives flexion; the sidebar controls the unsensed axes.")
             print("Backspace resets the model and captures a new physical reference pose.")
         else:
-            print("Within each finger, the last edited linkage slider drives; the other joints follow.")
+            print(
+                "Within each finger, the last edited linkage slider drives; the other joints follow."
+            )
         print(
             "thumb_base_pitch and thumb_carrier_yaw control the dual-axis base; "
             "thumb_H controls the fingertip saddle."

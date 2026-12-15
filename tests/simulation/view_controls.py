@@ -1,7 +1,7 @@
 """TeleGlove preview actuator groups and follower control mapping."""
 
-import numpy as np
 import mujoco
+import numpy as np
 
 from simulation.teleglove.model import FINGER_CONTROLS
 
@@ -18,9 +18,7 @@ def control_groups(names):
         lateral.add(indices["thumb_H"])
     if "thumb_carrier_yaw" in indices:
         lateral.add(indices["thumb_carrier_yaw"])
-    groups = {
-        indices[name]: finger for finger, controls in selected.items() for name in controls
-    }
+    groups = {indices[name]: finger for finger, controls in selected.items() for name in controls}
     defaults = {finger: indices[controls[1]] for finger, controls in selected.items()}
     if "thumb_A" in indices:
         defaults["thumb"] = indices["thumb_A"]
@@ -49,7 +47,8 @@ class FingerControls:
     def read_targets(self, data):
         changed = self.joint_actuators[
             np.flatnonzero(
-                np.abs(data.ctrl[self.joint_actuators] - self.displayed[self.joint_actuators]) > 1e-5
+                np.abs(data.ctrl[self.joint_actuators] - self.displayed[self.joint_actuators])
+                > 1e-5
             )
         ]
         for i in changed:

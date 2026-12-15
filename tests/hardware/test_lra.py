@@ -41,7 +41,7 @@ def read_frames(master, count):
         data.extend(os.read(master, count * 7 - len(data)))
     frames = []
     for offset in range(0, len(data), 7):
-        frame = data[offset:offset + 7]
+        frame = data[offset : offset + 7]
         assert frame[:2] == b"\x55\xaa"
         assert frame[6] == sum(frame[2:6]) & 0xFF
         frames.append((frame[2], frame[3], int.from_bytes(frame[4:6], "big")))
@@ -53,7 +53,9 @@ def test_wire_format_matches_glove_servo_bridge():
     assert lra.encode_frame(2, 0, 0) == bytes.fromhex("55 aa 02 00 00 00 02")
 
 
-@pytest.mark.parametrize("values", [(-1, 0, 0), (5, 0, 0), (0, 256, 0), (0, 0, 65536), (True, 0, 0)])
+@pytest.mark.parametrize(
+    "values", [(-1, 0, 0), (5, 0, 0), (0, 256, 0), (0, 0, 65536), (True, 0, 0)]
+)
 def test_invalid_commands_are_rejected_before_io(values):
     with pytest.raises(ValueError):
         lra.encode_frame(*values)
@@ -158,7 +160,8 @@ def test_system_check_continues_after_motor_failure_and_closes_shared_port(monke
     )
     monkeypatch.setattr(test_motor_connection, "DynamixelBus", lambda *a: bus)
     monkeypatch.setattr(
-        test_motor_connection, "inspect_motor",
+        test_motor_connection,
+        "inspect_motor",
         lambda *a: test_motor_connection.failed_report(5, "No motor response"),
     )
 
@@ -169,9 +172,12 @@ def test_system_check_continues_after_motor_failure_and_closes_shared_port(monke
         return 0
 
     monkeypatch.setattr(test_motor_connection, "check_lra", check_lra)
-    assert test_motor_connection.main(
-        ["--device", "/dev/shared", "--ids", "5", "--lra-device", "/dev/shared"]
-    ) == 1
+    assert (
+        test_motor_connection.main(
+            ["--device", "/dev/shared", "--ids", "5", "--lra-device", "/dev/shared"]
+        )
+        == 1
+    )
     assert events == ["motor open", "motor closed", "LRA checked"]
 
 
@@ -181,7 +187,9 @@ def test_lra_error_affects_system_check_exit_status(monkeypatch):
 
 
 def test_simulation_never_opens_lra_hardware(monkeypatch):
-    monkeypatch.setattr(lra_check, "open_lra_port", lambda *a: pytest.fail("No hardware in simulation"))
+    monkeypatch.setattr(
+        lra_check, "open_lra_port", lambda *a: pytest.fail("No hardware in simulation")
+    )
     assert lra_check.main(["--device", "MCU", "--pulse", "--simulate"]) == 0
 
 

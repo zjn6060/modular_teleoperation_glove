@@ -43,7 +43,9 @@ def test_encoders_update_correct_finger_without_motor_commands():
             actuator = model.actuator(actuator_name).id
             changed = np.flatnonzero(data.ctrl != previous)
             assert list(changed) == [actuator]
-            assert data.ctrl[actuator] - reference[actuator] == pytest.approx(32 * 2 * math.pi / 4096)
+            assert data.ctrl[actuator] - reference[actuator] == pytest.approx(
+                32 * 2 * math.pi / 4096
+            )
         assert not bus.writes
         assert "Thumb ID 5" in hook.status_text()
         assert "Index ID 3" in hook.status_text()
@@ -207,7 +209,8 @@ def test_real_viewer_loop_keeps_motor_feedback_in_control(monkeypatch):
 
     monkeypatch.setattr(bridge, "open_driver", lambda motors, *a: XL330Driver(bus, motors))
     monkeypatch.setattr(
-        bridge, "RelativeMotorFeedback",
+        bridge,
+        "RelativeMotorFeedback",
         lambda driver, motors, **kwargs: RelativeMotorFeedback(
             driver, motors, clock=lambda: now[0], **kwargs
         ),
@@ -218,8 +221,12 @@ def test_real_viewer_loop_keeps_motor_feedback_in_control(monkeypatch):
     assert bridge.main(["real2sim", "--simulate"]) == 0
     viewer = viewers[0]
     thumb = viewer.model.actuator("thumb_A").id
-    assert viewer.data.ctrl[thumb] - viewer.reference[thumb] == pytest.approx(20 * 2 * math.pi / 4096)
+    assert viewer.data.ctrl[thumb] - viewer.reference[thumb] == pytest.approx(
+        20 * 2 * math.pi / 4096
+    )
     assert controllers[0].drivers == controllers[0].defaults
     assert "encoder 2068" in viewer.status[-1][2]
     assert not bus.is_open
-    assert all(address == Register.TORQUE_ENABLE and value == 0 for _, address, _, value in bus.writes)
+    assert all(
+        address == Register.TORQUE_ENABLE and value == 0 for _, address, _, value in bus.writes
+    )

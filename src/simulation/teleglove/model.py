@@ -68,14 +68,19 @@ class FingerPreviewSpec(ModelSpec):
         if self.lra:
             # Zero-force site transmissions provide native sidebar sliders only.
             # They are not joints and must never drive the mechanism or motors.
-            ET.SubElement(
-                palm, "site", name="lra_sidebar_anchor", size="0.0001", rgba="0 0 0 0"
-            )
+            ET.SubElement(palm, "site", name="lra_sidebar_anchor", size="0.0001", rgba="0 0 0 0")
             for name in [*(f"lra_{finger}_pulse" for finger in self.fingers), "lra_stop_all"]:
                 ET.SubElement(
-                    actuators, "general", name=name, site="lra_sidebar_anchor",
-                    gear="0 0 0 0 0 0", gaintype="fixed", gainprm="0", biastype="none",
-                    ctrllimited="true", ctrlrange="0 1",
+                    actuators,
+                    "general",
+                    name=name,
+                    site="lra_sidebar_anchor",
+                    gear="0 0 0 0 0 0",
+                    gaintype="fixed",
+                    gainprm="0",
+                    biastype="none",
+                    ctrllimited="true",
+                    ctrlrange="0 1",
                 )
         scene.remove(include)
         scene[:0] = list(robot)

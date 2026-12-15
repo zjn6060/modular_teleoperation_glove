@@ -62,7 +62,9 @@ def open_lra_port(port):
 def encode_frame(channel, wave, interval_ms):
     """Encode the branch's seven-byte command, including the byte-sum checksum."""
     for name, value, maximum in (
-        ("channel", channel, 4), ("wave", wave, 255), ("interval_ms", interval_ms, 65535)
+        ("channel", channel, 4),
+        ("wave", wave, 255),
+        ("interval_ms", interval_ms, 65535),
     ):
         if type(value) is not int or not 0 <= value <= maximum:
             raise ValueError(f"{name} must be an integer in 0..{maximum}.")
@@ -298,6 +300,7 @@ class LraPulseSession:
 
 def install_signal_handlers():
     """Let CLI pulse cleanup run on Ctrl+C, SIGTERM and terminal hangup."""
+
     def interrupt(_signum, _frame):
         raise KeyboardInterrupt
 

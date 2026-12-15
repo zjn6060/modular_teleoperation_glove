@@ -6,7 +6,6 @@ from tests.hardware import test_state_feedback as feedback
 from xl330 import CommunicationError, SimulatedBus
 from xl330.registers import Register
 
-
 ARGS = ["--simulate", "--ids", "5", "3", "4", "--names", "Thumb", "Index", "Middle"]
 
 

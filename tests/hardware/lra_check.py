@@ -35,19 +35,27 @@ def check_lra(device, *, channels=(0,), pulse=False, stop=False, timeout=1.0, si
                 return 0
             packet = probe_mcu(fd, timeout)
             if packet is None:
-                print("UNVERIFIED: port opened, but no checksum-valid DOGlove MCU telemetry received.")
+                print(
+                    "UNVERIFIED: port opened, but no checksum-valid DOGlove MCU telemetry received."
+                )
                 print("No LRA commands sent. Check the MCU port, firmware and 921600 baud wiring.")
                 return 1
             print(f"MCU CONNECTED: valid sensor packet, timestamp {packet.timestamp}.")
             if pulse:
                 pulse_channels(fd, channels)
-                print("PULSE/STOP SENT. Confirm vibration by touch; there is no per-LRA acknowledgement.")
+                print(
+                    "PULSE/STOP SENT. Confirm vibration by touch; there is no per-LRA acknowledgement."
+                )
             else:
                 print("PASSIVE CHECK: no commands sent; use --pulse to test vibration.")
             for channel in channels:
                 print(
                     f"  channel {channel} ({FINGERS[channel]}): "
-                    + ("PULSE SENT, physical response unverified" if pulse else "NOT ACTUATION-TESTED")
+                    + (
+                        "PULSE SENT, physical response unverified"
+                        if pulse
+                        else "NOT ACTUATION-TESTED"
+                    )
                 )
         return 0
     except KeyboardInterrupt:
@@ -56,7 +64,10 @@ def check_lra(device, *, channels=(0,), pulse=False, stop=False, timeout=1.0, si
     except (OSError, ValueError) as exc:
         print(f"LRA FAILED: {exc}", file=sys.stderr)
         if pulse or stop:
-            print("If vibration continues after a failed stop, disconnect controller power.", file=sys.stderr)
+            print(
+                "If vibration continues after a failed stop, disconnect controller power.",
+                file=sys.stderr,
+            )
         return 1
 
 
@@ -65,8 +76,12 @@ def main(argv=None):
     parser.add_argument("--device", required=True, help="MCU serial port, at 921600 baud")
     parser.add_argument("--channels", type=int, nargs="+", choices=CHANNELS, default=[0])
     actions = parser.add_mutually_exclusive_group()
-    actions.add_argument("--pulse", action="store_true", help="Send one 150 ms pulse per selected channel")
-    actions.add_argument("--stop", action="store_true", help="Send stops to all five channels immediately")
+    actions.add_argument(
+        "--pulse", action="store_true", help="Send one 150 ms pulse per selected channel"
+    )
+    actions.add_argument(
+        "--stop", action="store_true", help="Send stops to all five channels immediately"
+    )
     parser.add_argument("--timeout", type=float, default=1.0)
     parser.add_argument("--simulate", action="store_true")
     args = parser.parse_args(argv)
@@ -75,8 +90,12 @@ def main(argv=None):
     if not math.isfinite(args.timeout) or args.timeout <= 0:
         parser.error("--timeout must be finite and positive.")
     return check_lra(
-        args.device, channels=args.channels, pulse=args.pulse, stop=args.stop,
-        timeout=args.timeout, simulate=args.simulate,
+        args.device,
+        channels=args.channels,
+        pulse=args.pulse,
+        stop=args.stop,
+        timeout=args.timeout,
+        simulate=args.simulate,
     )
 
 

@@ -65,7 +65,9 @@ def run_feedback_preview(args, motor_ids, directions):
         MotorConfig(motor_id=i, name=finger, direction=direction)
         for finger, i, direction in zip(FINGER_ORDER, motor_ids, directions)
     ]
-    driver = open_driver(motors, args.device or "/dev/ttyUSB0", args.baud or 1_000_000, args.simulate)
+    driver = open_driver(
+        motors, args.device or "/dev/ttyUSB0", args.baud or 1_000_000, args.simulate
+    )
     try:
         with driver:
             if args.settings_only:
@@ -91,7 +93,9 @@ def run_feedback_preview(args, motor_ids, directions):
                 )
                 with ExitStack() as resources:
                     viewer_options = {
-                        "fingers": len(motors), "preview": True, "status_text": hook.status_text
+                        "fingers": len(motors),
+                        "preview": True,
+                        "status_text": hook.status_text,
                     }
                     if args.lra_device:
                         fd = None
@@ -125,19 +129,28 @@ def main(argv=None):
         help="Use the legacy calibrated bridge with this config; sim2real defaults to servos.json",
     )
     parser.add_argument(
-        "--fingers", type=int, choices=range(1, 6),
+        "--fingers",
+        type=int,
+        choices=range(1, 6),
         help="real2sim preview count (default: 3)",
     )
     parser.add_argument(
-        "--ids", type=int, nargs="+",
+        "--ids",
+        type=int,
+        nargs="+",
         help="Motor IDs in thumb-first order (default for 3 fingers: 5 3 4)",
     )
     parser.add_argument(
-        "--directions", type=int, choices=(-1, 1), nargs="+",
+        "--directions",
+        type=int,
+        choices=(-1, 1),
+        nargs="+",
         help="Encoder signs in finger order (default: all +1)",
     )
     parser.add_argument(
-        "--rate", type=float, default=20.0,
+        "--rate",
+        type=float,
+        default=20.0,
         help="real2sim preview read rate in Hz (default: 20)",
     )
     parser.add_argument("--device", help="default: value in the config")
@@ -147,7 +160,10 @@ def main(argv=None):
         "--lra-device", help="Enable LRA sidebar output on this MCU port (for example /dev/ttyUSB1)"
     )
     parser.add_argument(
-        "--lra-channels", type=int, nargs="+", choices=range(5),
+        "--lra-channels",
+        type=int,
+        nargs="+",
+        choices=range(5),
         help="LRA channels in selected finger order (default: 0 1 2 for three fingers)",
     )
     parser.add_argument(
@@ -194,7 +210,9 @@ def main(argv=None):
         parser.error("--lra-channels requires --lra-device.")
     if args.lra_device:
         if args.mode != "real2sim" or args.config is not None or args.settings_only:
-            parser.error("--lra-device requires the real2sim preview without --config/--settings-only.")
+            parser.error(
+                "--lra-device requires the real2sim preview without --config/--settings-only."
+            )
         if Path(args.lra_device).resolve() == Path(args.device or "/dev/ttyUSB0").resolve():
             parser.error("Motor feedback and LRA output require different serial ports.")
     if args.baud is not None and args.baud <= 0:

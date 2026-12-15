@@ -122,28 +122,50 @@ def test_live_viewer_sidebar_keeps_motors_passive_and_works_while_paused(monkeyp
 
     monkeypatch.setattr(bridge, "open_driver", lambda motors, *args: XL330Driver(bus, motors))
     monkeypatch.setattr(bridge, "LraPulseSession", pulse_session)
-    monkeypatch.setattr(bridge, "open_lra_port", lambda *a: pytest.fail("No hardware in simulation"))
+    monkeypatch.setattr(
+        bridge, "open_lra_port", lambda *a: pytest.fail("No hardware in simulation")
+    )
     monkeypatch.setattr(view_teleglove.mujoco.viewer, "launch_passive", Viewer)
-    assert bridge.main([
-        "real2sim", "--simulate", "--ids", "5", "4", "3",
-        "--directions", "-1", "-1", "-1", "--lra-device", "/dev/ttyUSB1",
-    ]) == 0
+    assert (
+        bridge.main(
+            [
+                "real2sim",
+                "--simulate",
+                "--ids",
+                "5",
+                "4",
+                "3",
+                "--directions",
+                "-1",
+                "-1",
+                "-1",
+                "--lra-device",
+                "/dev/ttyUSB1",
+            ]
+        )
+        == 0
+    )
     assert [frame for frame in sessions[0].frames if frame[1]] == [(1, 56, 60_000)]
     assert sessions[0].frames[-5:] == [(i, 0, 0) for i in range(5)]
     assert not sessions[0].thread.is_alive()
     assert not bus.is_open
-    assert all(address == Register.TORQUE_ENABLE and value == 0 for _, address, _, value in bus.writes)
+    assert all(
+        address == Register.TORQUE_ENABLE and value == 0 for _, address, _, value in bus.writes
+    )
     assert "LRA SIMULATED" in viewers[0].status[-1][2]
     assert viewers[0].data.time == 0  # Pulse was handled even while physics stayed paused.
 
 
-@pytest.mark.parametrize("args", [
-    ["--lra-device", "/dev/ttyUSB0"],
-    ["--lra-channels", "0", "1", "2"],
-    ["--lra-device", "/dev/ttyUSB1", "--lra-channels", "0", "1"],
-    ["--lra-device", "/dev/ttyUSB1", "--lra-channels", "0", "1", "1"],
-    ["--lra-device", "/dev/ttyUSB1", "--settings-only"],
-])
+@pytest.mark.parametrize(
+    "args",
+    [
+        ["--lra-device", "/dev/ttyUSB0"],
+        ["--lra-channels", "0", "1", "2"],
+        ["--lra-device", "/dev/ttyUSB1", "--lra-channels", "0", "1"],
+        ["--lra-device", "/dev/ttyUSB1", "--lra-channels", "0", "1", "1"],
+        ["--lra-device", "/dev/ttyUSB1", "--settings-only"],
+    ],
+)
 def test_invalid_lra_setup_is_rejected_before_hardware(monkeypatch, args):
     monkeypatch.setattr(bridge, "open_driver", lambda *a: pytest.fail("No motor connection"))
     with pytest.raises(SystemExit) as exc:

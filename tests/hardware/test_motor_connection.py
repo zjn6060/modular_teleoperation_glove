@@ -46,8 +46,14 @@ def parse_args(argv=None):
     parser.add_argument("--lra-device", help="Also check the DOGlove MCU port at 921600 baud")
     parser.add_argument("--lra-channels", type=int, choices=range(5), nargs="+", default=[0, 1, 2])
     lra_actions = parser.add_mutually_exclusive_group()
-    lra_actions.add_argument("--lra-pulse", action="store_true", help="Send 150 ms test pulses after verifying MCU telemetry")
-    lra_actions.add_argument("--lra-stop", action="store_true", help="Send stops to all LRA channels")
+    lra_actions.add_argument(
+        "--lra-pulse",
+        action="store_true",
+        help="Send 150 ms test pulses after verifying MCU telemetry",
+    )
+    lra_actions.add_argument(
+        "--lra-stop", action="store_true", help="Send stops to all LRA channels"
+    )
     parser.add_argument("--lra-timeout", type=float, default=1.0)
     args = parser.parse_args(argv)
     if len(args.ids) != len(set(args.ids)) or any(not 0 <= value <= 252 for value in args.ids):
@@ -175,8 +181,12 @@ def main(argv=None):
     # Sequential access also permits an explicitly selected shared device path.
     # Do not pulse unless a valid MCU stream identifies its current protocol.
     lra_result = check_lra(
-        args.lra_device, channels=args.lra_channels, pulse=args.lra_pulse,
-        stop=args.lra_stop, timeout=args.lra_timeout, simulate=args.simulate,
+        args.lra_device,
+        channels=args.lra_channels,
+        pulse=args.lra_pulse,
+        stop=args.lra_stop,
+        timeout=args.lra_timeout,
+        simulate=args.simulate,
     )
     if lra_result == 130:
         return 130
