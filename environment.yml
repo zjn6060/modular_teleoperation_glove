@@ -9,8 +9,8 @@ dependencies:
   - pip
   - numpy
   - pyserial
-  - mujoco
   - matplotlib
   - pytest
   - pip:
-      - dynamixel-sdk
+      - mujoco==3.5.0
+      - dynamixel-sdk==4.1.0

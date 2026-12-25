@@ -22,9 +22,9 @@ conda-forge, create the same environment with an explicit channel override:
 
 ```bash
 conda create --name myglove --override-channels --channel conda-forge \
-  python=3.11 pip numpy pyserial pytest mujoco matplotlib
+  python=3.11 pip numpy pyserial pytest matplotlib
 conda activate myglove
-python -m pip install dynamixel-sdk
+python -m pip install mujoco==3.5.0 dynamixel-sdk==4.1.0
 ```
 
 Confirm that Python and the motor communication library are available:
