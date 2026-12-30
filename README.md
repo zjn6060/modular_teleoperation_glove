@@ -95,6 +95,10 @@ limits must not be reused for the new geometry without recalibration. Use
 The historical model description below applies to this **legacy** selection;
 see the simulation README for the latest-model details.
 
+For live visualization with the current TactiVector model, see the
+[Real2Sim setup](simulation/glove/README.md#tactivector-real2sim) for ten
+external encoder channels and calibrated XL330 feedback.
+
 From the repository root, use an environment with MuJoCo and NumPy installed:
 
 ```bash

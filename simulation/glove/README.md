@@ -305,3 +305,54 @@ ring_mcp_abduction, ring_motor。
 
 寄存器行为参考 [ROBOTIS XL330 手册](https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/)，
 模型接口参考 [MuJoCo 文档](https://mujoco.readthedocs.io/en/stable/XMLreference.html)。
+
+## TactiVector Real2Sim
+
+`real2sim.py` 使用仓库内的 TactiVector 五指闭链模型。当前模型由本机保存的 2026-12-15
+Onshape 完整装配导出重建。源工作区和文件哈希见 [provenance.json](latest/provenance.json)。
+
+```bash
+conda activate myglove
+python simulation/glove/real2sim.py                # 预览当前模型
+python simulation/glove/real2sim.py --list-joints  # 查看可绑定的转轴
+python simulation/glove/real2sim.py --config config/real2sim.local.json --dev /dev/ttyUSB0
+```
+
+沿用 DOGlove 原厂 PCB 和固件时，可通过 `--encoder-dev` 直接读取 STM32。将 USB 转串口接到
+主板的 `CN1` UART，原理图上的 `CN4` 是舵机总线。`U21` 对应 `ENC7`，在标定项中写
+`"adc_channel": 7`。可以先单独检查这一通道，边运行边转动编码器，查看有效帧数和角度变化。
+
+```bash
+python simulation/glove/real2sim.py --encoder-dev /dev/ttyUSB0 --probe-encoder 7
+python simulation/glove/real2sim.py --config config/real2sim.local.json --encoder-dev /dev/ttyUSB0
+```
+
+标定文件中的 `encoder_channels` 记录 10 个逻辑输入。`null` 表示暂不绑定；
+其余项包含当前模型的 `joint`、实物处于 `cad_reference` 姿态时的 `zero_deg`，以及 `direction`
+（`1` 或 `-1`）。UDP 按数组顺序读取。STM32 直连可以在任意逻辑输入上用 `adc_channel` 选择
+PCB 的 `ENC0`–`ENC15`。省略时依次使用 `ENC0`–`ENC9`，对应 `U12`–`U15`、`U18`–`U21`、
+`U24`–`U25`。单独测试编码器时将 `servos` 设为 `[]`。同时使用舵机时，`--dev` 指向独立的
+XL330 转接器。`servos` 按实际接线配置，每项记录
+`joint`、`motor_id`、同一姿态下的
+`zero_position`（XL330 ticks）和 `direction`。省略一类输入的配置即可只用另一类。
+下例中的通道、零点和方向是填写示例。
+
+```json
+{
+  "reference_pose": "cad_reference",
+  "encoder_channels": [
+    {"joint": "revolute_1_1", "zero_deg": 180.0, "direction": 1, "adc_channel": 7},
+    null, null, null, null, null, null, null, null, null
+  ],
+  "servos": [
+    {"joint": "index_motor", "motor_id": 2, "zero_position": 2048, "direction": -1}
+  ]
+}
+```
+
+UDP 模式监听 `127.0.0.1:5009`（可用 `--encoder-port` 调整）。采集程序须将每帧 10 个角度（度）
+打包成小端 `struct.pack("<10f", *angles)`，每帧 40 字节。STM32 直连以 921600 baud
+读取原厂固件的 76 字节数据帧并校验校验和。XL330 直连使用独立串口，启动时关闭配置中舵机的
+扭矩，随后同步读取位置。
+反馈通过仿真位置目标驱动，保留闭链约束。若两路都绑定同一转轴，优先使用新鲜的外部编码器读数，
+编码器超时后使用该轴的舵机读数。
