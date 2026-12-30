@@ -9,7 +9,7 @@
 - 5 个 ROBOTIS DYNAMIXEL XL330-M288-T、5 个 LRA0825、RDC506 编码器（数量按实际安装记录）及 DOGlove 原版 PCB。
 - [舵机驱动](../driver/xl330.py)和[旧版四指标定](../config/servos.json)可供参考。新版手套需重新标定，并补齐拇指映射。
 - [三球场景与新电脑配置](../simulation/tiangong/README.md)、[碰撞点振](../simulation/tiangong/contact_lra.py)和[单指阻力原型](../simulation/glove/haptic_demo.py)可分开测试。
-- 编写清单时，`simulation/glove/encoder_uart.py` 和 `simulation/glove/real2sim.py` 仍在原开发机上，尚未提交到此分支。
+- [编码器读取](../simulation/glove/encoder_uart.py)和 [Real2Sim](../simulation/glove/real2sim.py) 已支持 TactiVector 手套模型。按[标定与启动说明](../simulation/glove/README.md#tactivector-real2sim)配置后，可验证手套跟随。Tiangong 灵巧手的关节映射仍待开发。
 
 以下复选框记录整套系统的集成与实测进度。
 
