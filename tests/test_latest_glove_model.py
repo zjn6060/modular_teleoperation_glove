@@ -44,7 +44,9 @@ def test_idle_endpoints_and_combined_commands_are_stable(validation_report):
     scenarios = [dynamics["idle"], *dynamics["endpoints"], *dynamics["combined"],
                  dynamics["return_to_reference"]]
     assert len(dynamics["combined"]) == 3
-    assert len(dynamics["endpoints"]) >= 10
+    expected_endpoints = sum(abs(limit) >= 1e-12
+                             for limits in validation_report["structure"]["ctrlrange_rad"] for limit in limits)
+    assert len(dynamics["endpoints"]) == expected_endpoints
     assert all(item["motor_tracking_error_rad"] < 2e-3 for item in scenarios)
     assert all(item["cad_limit_violation_rad"] < 1e-4 for item in scenarios)
     assert all(item["equality"]["connect_m"] < 5e-6 for item in scenarios)

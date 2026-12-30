@@ -46,13 +46,6 @@ FINGER_BASE_JOINTS = {
     "小指_底座对手掌_转动",
 }
 
-HOUSINGS = {
-    "little": "dc15_a01_horn_dummy_1",
-    "index": "dc15_a01_horn_dummy_2",
-    "ring": "dc15_a01_horn_dummy_3",
-    "middle": "dc15_a01_horn_dummy",
-}
-
 # Conservative simulation envelopes, independently swept against the exported
 # passive-joint limits. These are NOT physical-servo calibration/limits.
 PREVIEW_RANGES = {
@@ -63,7 +56,7 @@ PREVIEW_RANGES = {
 }
 
 
-def split_rotating_horns(robot: ET.Element) -> None:
+def split_rotating_horns(robot: ET.Element) -> dict[str, str]:
     """The native rigid servo library incorrectly groups horns with housings.
 
     Keep the exported A joint and all reference transforms. Move only the horn
@@ -71,10 +64,16 @@ def split_rotating_horns(robot: ET.Element) -> None:
     welded to its carrier in MJCF to restore the missing A-D loop.
     """
     links = {e.get("name"): e for e in robot.findall("link")}
-    for finger, housing_name in HOUSINGS.items():
+    joints = {joint.get("name"): joint for joint in robot.findall("joint")}
+    housings = {}
+    for source_name, name in RENAME_JOINTS.items():
+        if not source_name.startswith("joint_a___motor_input"):
+            continue
+        finger = name.removesuffix("_motor")
+        joint = joints[source_name]
+        housing_name = joint.find("child").get("link")
+        housings[finger] = housing_name
         housing = links[housing_name]
-        joint = next(j for j in robot.findall("joint")
-                     if j.find("child").get("link") == housing_name)
         rotating_name = f"{finger}_rotating_servo_horn"
         rotating = ET.SubElement(robot, "link", {"name": rotating_name})
         for item in list(housing):
@@ -91,6 +90,7 @@ def split_rotating_horns(robot: ET.Element) -> None:
             screw = next(j for j in robot.findall("joint")
                          if j.get("name") == "fastened_1_3")
             screw.find("parent").set("link", rotating_name)
+    return housings
 
 
 def numbers(text: str | None, count: int) -> list[float]:
@@ -191,7 +191,7 @@ def remove_loop_closures(robot: ET.Element) -> list[dict[str, object]]:
     return closures
 
 
-def prepare_urdf() -> tuple[Path, list[dict[str, object]], list[str]]:
+def prepare_urdf() -> tuple[Path, list[dict[str, object]], list[str], dict[str, str]]:
     urdf_path = OUTPUT / "pkg_01_full_glove/urdf/pkg_01_full_glove.urdf"
     urdf_path.parent.mkdir(parents=True, exist_ok=True)
     tree = ET.parse(SOURCE_URDF)
@@ -199,7 +199,7 @@ def prepare_urdf() -> tuple[Path, list[dict[str, object]], list[str]]:
 
     collapsed = collapse_cylindrical_mates(robot)
     closures = remove_loop_closures(robot)
-    split_rotating_horns(robot)
+    housings = split_rotating_horns(robot)
 
     for joint in robot.findall("joint"):
         original_name = joint.get("name")
@@ -250,17 +250,17 @@ def prepare_urdf() -> tuple[Path, list[dict[str, object]], list[str]]:
     with urdf_path.open("wb") as stream:
         tree.write(stream, encoding="utf-8", xml_declaration=True)
         stream.write(b"\n")
-    return urdf_path, closures, collapsed
+    return urdf_path, closures, collapsed, housings
 
 
-def build_mjcf(urdf_path: Path, closures: list[dict[str, object]]) -> Path:
+def build_mjcf(urdf_path: Path, closures: list[dict[str, object]], housings: dict[str, str]) -> Path:
     model = mujoco.MjModel.from_xml_path(str(urdf_path))
     base_path = OUTPUT / "robot_imported.xml"
     mujoco.mj_saveLastXML(str(base_path), model)
 
     tree = ET.parse(base_path)
     root = tree.getroot()
-    root.set("model", "tactivector_latest_20261130")
+    root.set("model", "tactivector_latest")
     compiler = root.find("compiler")
     if compiler is None:
         compiler = ET.Element("compiler")
@@ -322,7 +322,7 @@ def build_mjcf(urdf_path: Path, closures: list[dict[str, object]]) -> Path:
                 },
             )
 
-    for finger, housing_name in HOUSINGS.items():
+    for finger, housing_name in housings.items():
         ET.SubElement(equality, "weld", {
             "name": f"{finger}_motor_housing_mount",
             "body1": housing_name,
@@ -381,8 +381,8 @@ def main() -> None:
     SOURCE_URDF, OUTPUT = args.source_urdf.resolve(), args.output.resolve()
     if not (OUTPUT / "pkg_01_full_glove/meshes").is_dir():
         parser.error("The output must already contain pkg_01_full_glove/meshes from the STL export.")
-    urdf_path, closures, collapsed = prepare_urdf()
-    output_path = build_mjcf(urdf_path, closures)
+    urdf_path, closures, collapsed, housings = prepare_urdf()
+    output_path = build_mjcf(urdf_path, closures, housings)
     model = mujoco.MjModel.from_xml_path(str(output_path))
     print(f"wrote {output_path}")
     print(f"collapsed cylindrical helpers: {len(collapsed)}")

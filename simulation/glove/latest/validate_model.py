@@ -26,14 +26,9 @@ ACTUATORS = (
 # These are reference-relative simulation ranges, not hardware servo angles.
 VALIDATED_RANGES = np.array([
     [-0.90, 0.0], [0.0, 0.70], [-0.90, 0.0], [-0.09, 0.55],
-    [-0.799778, 0.247420], [-0.0106762, 0.600189], [-0.694179, 0.699885],
+    [-1.0472, 0.0], [-0.610865, 0.0], [-0.175077, 1.21899],
 ])
-HORNS = {
-    "index": "dc15_a01_horn_dummy_2",
-    "middle": "dc15_a01_horn_dummy",
-    "ring": "dc15_a01_horn_dummy_3",
-    "little": "dc15_a01_horn_dummy_1",
-}
+FINGERS = ("index", "middle", "ring", "little")
 TOLERANCES = {
     "rest_equality": 1e-8,
     "rest_geometry_position_m": 1e-6,
@@ -57,6 +52,14 @@ def _id(model: mujoco.MjModel, kind: mujoco.mjtObj, name: str) -> int:
     result = mujoco.mj_name2id(model, kind, name)
     _require(result >= 0, f"Missing {kind.name}: {name}")
     return result
+
+
+def _housing_weld(model: mujoco.MjModel, finger: str) -> tuple[int, int]:
+    weld = _id(model, mujoco.mjtObj.mjOBJ_EQUALITY, f"{finger}_motor_housing_mount")
+    carrier = _id(model, mujoco.mjtObj.mjOBJ_BODY, f"{finger}___motor_carrier_ade___native_blueprint")
+    _require(model.eq_type[weld] == mujoco.mjtEq.mjEQ_WELD and model.eq_obj2id[weld] == carrier,
+             f"{finger}: motor housing must be welded to its carrier")
+    return int(model.eq_obj1id[weld]), carrier
 
 
 def _angle(rotation: np.ndarray) -> float:
@@ -162,7 +165,10 @@ def validate_rest_geometry(model: mujoco.MjModel, source_path: Path,
         body_errors.append((float(np.linalg.norm(expected[:3, 3] - actual[:3, 3])),
                             _angle(expected[:3, :3].T @ actual[:3, :3])))
 
-    horn_destinations = {old: f"{finger}_rotating_servo_horn" for finger, old in HORNS.items()}
+    horn_destinations = {
+        mujoco.mj_id2name(model, mujoco.mjtObj.mjOBJ_BODY, _housing_weld(model, finger)[0]):
+        f"{finger}_rotating_servo_horn" for finger in FINGERS
+    }
     for link in source.findall("link"):
         name = link.get("name")
         for visual in link.findall("visual"):
@@ -229,10 +235,8 @@ def _check_numeric_state(data: mujoco.MjData, scenario: str) -> None:
 
 def _housing_poses(model: mujoco.MjModel, data: mujoco.MjData) -> dict[str, np.ndarray]:
     result = {}
-    for finger, housing_name in HORNS.items():
-        housing = _id(model, mujoco.mjtObj.mjOBJ_BODY, housing_name)
-        carrier = _id(model, mujoco.mjtObj.mjOBJ_BODY,
-                      f"{finger}___motor_carrier_ade___native_blueprint")
+    for finger in FINGERS:
+        housing, carrier = _housing_weld(model, finger)
         result[finger] = np.linalg.inv(_pose(data.xpos[carrier], data.xmat[carrier])) @ \
             _pose(data.xpos[housing], data.xmat[housing])
     return result
@@ -347,7 +351,7 @@ def validate_dynamics(model: mujoco.MjModel) -> dict:
     combined.append(result)
     returned, data = _scenario(model, zero, "return_to_cad_reference", data=flexed)
     return_error = 0.0
-    for finger in (*HORNS, "thumb"):
+    for finger in (*FINGERS, "thumb"):
         tip = _id(model, mujoco.mjtObj.mjOBJ_BODY, f"doglove_{finger}_distal_m3")
         return_error = max(return_error, float(np.linalg.norm(data.xpos[tip] - reference.xpos[tip])))
     _require(return_error < 5e-6, f"Fingertip pivots did not return to CAD pose: {return_error:g} m")
